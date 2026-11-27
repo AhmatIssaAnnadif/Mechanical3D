@@ -1,0 +1,43 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environnements
+.venv/
+venv/
+env/
+
+# Donnees locales volumineuses
+/data/
+/uco3d/
+
+# Modeles et checkpoints volumineux
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets et configurations locales
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/

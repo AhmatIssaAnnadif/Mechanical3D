@@ -1,0 +1,3 @@
+frame,valid_depth_pixels,projected_depth_pixels,comparable_pixels,coverage_percent,raw_mae_all_comparable,raw_rmse_all_comparable,visualization
+39,358099,17988,17988,5.023191910616896,0.6696797013282776,1.0845136642456055,outputs\depth_visualizations_selected\motor_frame_039_comparison.png
+47,353414,17611,17582,4.974901956345815,1.4084672927856445,2.685150384902954,outputs\depth_visualizations_selected\motor_frame_047_comparison.png
