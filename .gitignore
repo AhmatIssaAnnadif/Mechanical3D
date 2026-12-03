@@ -41,3 +41,25 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# BEGIN Mechanical3D workspace policy v1
+# Local data, experiment outputs, model weights and archived research.
+/data/
+/outputs/
+/archive/
+/models/
+/uco3d/
+/research/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.env.*
+!.env.example
+/Mechanical3D_cleanup_inventory_*.json
+# END Mechanical3D workspace policy v1

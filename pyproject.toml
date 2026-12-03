@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mechanical3d"
+version = "0.1.0"
+description = "Experimental mechanical-part multi-view reconstruction research"
+requires-python = ">=3.11"
+# Runtime dependencies will be declared when implemented and tested.
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mechanical3d*"]
