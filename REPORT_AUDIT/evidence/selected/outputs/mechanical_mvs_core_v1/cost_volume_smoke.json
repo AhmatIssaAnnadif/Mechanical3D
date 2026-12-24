@@ -1,0 +1,198 @@
+{
+  "status": "cost_volume_real_input_smoke_complete",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 2026,
+  "cnn_parameters": 33056,
+  "cost_volume_parameters": 0,
+  "file_sha256": {
+    "src/mechanical3d/models/cost_volume.py": "a63ef612d6b24a6feae66978baa8b95f3c7ae48e614b1afdd5a3e7178a907c25",
+    "src/mechanical3d/models/feature_extractor.py": "8b2eaf3d19d29edb9faed6fa857a09fec9808944a8529286086ea3543ec40d56",
+    "src/mechanical3d/geometry/plane_sweep.py": "07e9302b9a52de7f250db27edb44d4369778769a79174508672b8eeec21f409f",
+    "tests/test_cost_volume.py": "f94a09fc89b9510b9039ba51227d961dbeaeae95b5869ed8524ce2e13115a40f",
+    "scripts/smoke_cost_volume.py": "58cacfe7dbd2825c601bde3f2a0c44c1f8634fc6123df01227060510c380c69e"
+  },
+  "samples": [
+    {
+      "sample": "uco3d_train_base",
+      "precision": "fp32",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 73147,
+        "1": 3115,
+        "2": 22042
+      },
+      "valid_voxel_fraction": 0.2559102376302083,
+      "valid_source_projections": 47199,
+      "reference_supported_pixels": 902,
+      "reference_pixels_with_any_hypothesis": 798,
+      "reference_coverage": 0.88470066518847,
+      "mean_valid_cost": 0.8871639966964722,
+      "gradient_l1_by_stage": {
+        "half_stage": 250.3340852856636,
+        "quarter_stage": 285.3968850374222,
+        "eighth_stage": 407.4356619119644,
+        "fusion": 242.07178300619125
+      },
+      "peak_cuda_allocated_bytes": 115599872
+    },
+    {
+      "sample": "uco3d_train_base",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 73147,
+        "1": 3115,
+        "2": 22042
+      },
+      "valid_voxel_fraction": 0.2559102376302083,
+      "valid_source_projections": 47199,
+      "reference_supported_pixels": 902,
+      "reference_pixels_with_any_hypothesis": 798,
+      "reference_coverage": 0.88470066518847,
+      "mean_valid_cost": 0.8871080279350281,
+      "gradient_l1_by_stage": {
+        "half_stage": 250.43504175543785,
+        "quarter_stage": 285.38156804442406,
+        "eighth_stage": 407.39710277318954,
+        "fusion": 242.06628665328026
+      },
+      "peak_cuda_allocated_bytes": 111992320
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "fp32",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 4660,
+        "1": 32136,
+        "2": 61508
+      },
+      "valid_voxel_fraction": 0.9525960286458334,
+      "valid_source_projections": 155152,
+      "reference_supported_pixels": 3072,
+      "reference_pixels_with_any_hypothesis": 3072,
+      "reference_coverage": 1.0,
+      "mean_valid_cost": 0.5050585865974426,
+      "gradient_l1_by_stage": {
+        "half_stage": 79.59788250923157,
+        "quarter_stage": 110.41622030735016,
+        "eighth_stage": 152.19963815808296,
+        "fusion": 136.0996860563755
+      },
+      "peak_cuda_allocated_bytes": 88025600
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 4660,
+        "1": 32136,
+        "2": 61508
+      },
+      "valid_voxel_fraction": 0.9525960286458334,
+      "valid_source_projections": 155152,
+      "reference_supported_pixels": 3072,
+      "reference_pixels_with_any_hypothesis": 3072,
+      "reference_coverage": 1.0,
+      "mean_valid_cost": 0.5050489902496338,
+      "gradient_l1_by_stage": {
+        "half_stage": 79.63091415166855,
+        "quarter_stage": 110.41218584775925,
+        "eighth_stage": 152.17561748623848,
+        "fusion": 136.09439033269882
+      },
+      "peak_cuda_allocated_bytes": 83566080
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "fp32",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 24011,
+        "1": 2734,
+        "2": 71559
+      },
+      "valid_voxel_fraction": 0.7557474772135416,
+      "valid_source_projections": 145852,
+      "reference_supported_pixels": 2400,
+      "reference_pixels_with_any_hypothesis": 2399,
+      "reference_coverage": 0.9995833333333334,
+      "mean_valid_cost": 0.07222811132669449,
+      "gradient_l1_by_stage": {
+        "half_stage": 42.558239579200745,
+        "quarter_stage": 60.1521153151989,
+        "eighth_stage": 69.27954601496458,
+        "fusion": 37.98513149097562
+      },
+      "peak_cuda_allocated_bytes": 88025600
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        17,
+        32,
+        48,
+        64
+      ],
+      "source_count_histogram": {
+        "0": 24011,
+        "1": 2734,
+        "2": 71559
+      },
+      "valid_voxel_fraction": 0.7557474772135416,
+      "valid_source_projections": 145852,
+      "reference_supported_pixels": 2400,
+      "reference_pixels_with_any_hypothesis": 2399,
+      "reference_coverage": 0.9995833333333334,
+      "mean_valid_cost": 0.07222315669059753,
+      "gradient_l1_by_stage": {
+        "half_stage": 42.563795387744904,
+        "quarter_stage": 60.12202963232994,
+        "eighth_stage": 69.23224717378616,
+        "fusion": 37.976362362504005
+      },
+      "peak_cuda_allocated_bytes": 83566080
+    }
+  ],
+  "weights_and_buffers_unchanged": true,
+  "pretrained_weights_used": false,
+  "skoltech_reference_targets_loaded": false,
+  "training_performed": false,
+  "caveats": "Three inputs; random features and artificial scalar for gradient test. uCO3D loader reads pseudo targets, not passed into CNN or cost volume. Counts indicate geometric support, not visibility. Zero cost with zero support is invalid. Peak allocated memory is not full training VRAM."
+}

@@ -1,0 +1,319 @@
+{
+  "status": "mechanical_mvs_losses_smoke_complete",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 2026,
+  "total_trainable_parameters": 40241,
+  "coefficients": {
+    "supervised": 1.0,
+    "geometry": 0.1,
+    "smoothness": 0.01
+  },
+  "file_sha256": {
+    "src/mechanical3d/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/mechanical3d/training/losses.py": "841d43545e1a4da1938b80a2d64132f9769b85eb212aa86259257668a4ba39b3",
+    "src/mechanical3d/models/mvs.py": "97e45021541a82d623bf6e07810d6cb49f63a4fae5dddd37488e182412b5e484",
+    "src/mechanical3d/models/feature_extractor.py": "8b2eaf3d19d29edb9faed6fa857a09fec9808944a8529286086ea3543ec40d56",
+    "src/mechanical3d/models/cost_volume.py": "a63ef612d6b24a6feae66978baa8b95f3c7ae48e614b1afdd5a3e7178a907c25",
+    "src/mechanical3d/models/cost_regularizer.py": "001e2e2241a7f9e95e898dcb2c238511abc617164a19df95bac7a92435629c68",
+    "src/mechanical3d/models/depth_decoder.py": "59697aa49132f34f978e834462950f6e06996652326fb7c28fc2c2098b4807f1",
+    "src/mechanical3d/models/uncertainty.py": "0db3f0cc87c945edf8f7f32226cd8acbfb001c7d021e16a0abc411b2ed11ac59",
+    "src/mechanical3d/geometry/plane_sweep.py": "07e9302b9a52de7f250db27edb44d4369778769a79174508672b8eeec21f409f",
+    "tests/test_losses.py": "02b880f586de80857448d9c2cc821d10924c3fa1b781d6a047f0397bc5dd6819",
+    "scripts/smoke_losses.py": "a5ee25e1740c4bdf0d6fed8e0d8e2a1095f7ddf11388de78450320116e1aabe5"
+  },
+  "samples": [
+    {
+      "sample": "uco3d_train_base",
+      "precision": "fp32",
+      "total_loss": 0.017177654430270195,
+      "terms": {
+        "supervised": {
+          "loss": 0.015720542520284653,
+          "numerator": 165.63949584960938,
+          "denominator": 10536.5,
+          "count": 12111,
+          "gradient_l1": 13.141591434914972
+        },
+        "geometry": {
+          "loss": 0.013594083487987518,
+          "numerator": 20.200807571411133,
+          "denominator": 1486.0,
+          "count": 1486,
+          "gradient_l1": 14.711257084458055
+        },
+        "smoothness": {
+          "loss": 0.009770390577614307,
+          "numerator": 14.978008270263672,
+          "denominator": 1533.0,
+          "count": 1533,
+          "gradient_l1": 20.632440497386597
+        }
+      },
+      "supervised_target_pixels": 12584,
+      "supervised_target_weight": 10900.5,
+      "supervised_pixel_coverage": 0.9624125874125874,
+      "supervised_weight_coverage": 0.9666070363744782,
+      "geometry_pairs": [
+        {
+          "source": 1,
+          "count": 777,
+          "eligible_samples": 1,
+          "near": [
+            4.4822678565979
+          ],
+          "far": [
+            7.534915924072266
+          ]
+        },
+        {
+          "source": 2,
+          "count": 709,
+          "eligible_samples": 1,
+          "near": [
+            3.837026357650757
+          ],
+          "far": [
+            7.73380708694458
+          ]
+        }
+      ],
+      "gradient_l1_by_stage": {
+        "half_stage": 1.8890918779652566,
+        "quarter_stage": 2.829493900295347,
+        "eighth_stage": 3.4179804902523756,
+        "fusion": 2.2972555754240602,
+        "stem": 1.7523099204991013,
+        "context1": 0.6930651352740824,
+        "context2": 0.5870026737684384,
+        "head": 0.02683043680899022
+      },
+      "peak_cuda_allocated_bytes": 303359488,
+      "elapsed_seconds_including_diagnostic_backwards": 2.075770099996589
+    },
+    {
+      "sample": "uco3d_train_base",
+      "precision": "amp_fp16",
+      "total_loss": 0.01717733033001423,
+      "terms": {
+        "supervised": {
+          "loss": 0.015720291063189507,
+          "numerator": 165.6368408203125,
+          "denominator": 10536.5,
+          "count": 12111,
+          "gradient_l1": 13.016345294890925
+        },
+        "geometry": {
+          "loss": 0.013593416661024094,
+          "numerator": 20.199817657470703,
+          "denominator": 1486.0,
+          "count": 1486,
+          "gradient_l1": 14.741905381786637
+        },
+        "smoothness": {
+          "loss": 0.009769805707037449,
+          "numerator": 14.97711181640625,
+          "denominator": 1533.0,
+          "count": 1533,
+          "gradient_l1": 20.723980204435065
+        }
+      },
+      "supervised_target_pixels": 12584,
+      "supervised_target_weight": 10900.5,
+      "supervised_pixel_coverage": 0.9624125874125874,
+      "supervised_weight_coverage": 0.9666070363744782,
+      "geometry_pairs": [
+        {
+          "source": 1,
+          "count": 777,
+          "eligible_samples": 1,
+          "near": [
+            4.4822678565979
+          ],
+          "far": [
+            7.534915924072266
+          ]
+        },
+        {
+          "source": 2,
+          "count": 709,
+          "eligible_samples": 1,
+          "near": [
+            3.837026357650757
+          ],
+          "far": [
+            7.73380708694458
+          ]
+        }
+      ],
+      "gradient_l1_by_stage": {
+        "half_stage": 1.9127753782086074,
+        "quarter_stage": 2.8117113723419607,
+        "eighth_stage": 3.309741204837337,
+        "fusion": 2.2582480569835752,
+        "stem": 1.705317661864683,
+        "context1": 0.6768201023805887,
+        "context2": 0.5658368731383234,
+        "head": 0.026848137378692627
+      },
+      "peak_cuda_allocated_bytes": 266404864,
+      "elapsed_seconds_including_diagnostic_backwards": 1.512028600089252,
+      "reference_support_identical_to_fp32": true,
+      "loss_abs_diff_vs_fp32": {
+        "supervised": 2.514570951461792e-07,
+        "geometry": 6.668269634246826e-07,
+        "smoothness": 5.848705768585205e-07
+      }
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "fp32",
+      "total_loss": 0.062022075057029724,
+      "terms": {
+        "supervised": {
+          "loss": 0.052699651569128036,
+          "numerator": 331.0592041015625,
+          "denominator": 6282.0,
+          "count": 10601,
+          "gradient_l1": 29.923208576663157
+        },
+        "geometry": {
+          "loss": 0.0926208421587944,
+          "numerator": 520.2512817382812,
+          "denominator": 5617.0,
+          "count": 5617,
+          "gradient_l1": 14.245472930038822
+        },
+        "smoothness": {
+          "loss": 0.006034004967659712,
+          "numerator": 36.397117614746094,
+          "denominator": 6032.0,
+          "count": 6032,
+          "gradient_l1": 9.996341882439793
+        }
+      },
+      "supervised_target_pixels": 10601,
+      "supervised_target_weight": 6282.0,
+      "supervised_pixel_coverage": 1.0,
+      "supervised_weight_coverage": 1.0,
+      "geometry_pairs": [
+        {
+          "source": 1,
+          "count": 2884,
+          "eligible_samples": 1,
+          "near": [
+            8.303062438964844
+          ],
+          "far": [
+            25.465370178222656
+          ]
+        },
+        {
+          "source": 2,
+          "count": 2733,
+          "eligible_samples": 1,
+          "near": [
+            8.994884490966797
+          ],
+          "far": [
+            25.875547409057617
+          ]
+        }
+      ],
+      "gradient_l1_by_stage": {
+        "half_stage": 2.205932220444083,
+        "quarter_stage": 5.145755099132657,
+        "eighth_stage": 5.9350219601765275,
+        "fusion": 5.353543270844966,
+        "stem": 5.967441078275442,
+        "context1": 3.1629345938563347,
+        "context2": 2.693241300061345,
+        "head": 0.10780294340989238
+      },
+      "peak_cuda_allocated_bytes": 302966272,
+      "elapsed_seconds_including_diagnostic_backwards": 0.36364679993130267
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "amp_fp16",
+      "total_loss": 0.06202459707856178,
+      "terms": {
+        "supervised": {
+          "loss": 0.0527021586894989,
+          "numerator": 331.074951171875,
+          "denominator": 6282.0,
+          "count": 10601,
+          "gradient_l1": 29.059698193334043
+        },
+        "geometry": {
+          "loss": 0.09262091666460037,
+          "numerator": 520.251708984375,
+          "denominator": 5617.0,
+          "count": 5617,
+          "gradient_l1": 14.427785640233196
+        },
+        "smoothness": {
+          "loss": 0.006034501828253269,
+          "numerator": 36.400115966796875,
+          "denominator": 6032.0,
+          "count": 6032,
+          "gradient_l1": 9.78985959093552
+        }
+      },
+      "supervised_target_pixels": 10601,
+      "supervised_target_weight": 6282.0,
+      "supervised_pixel_coverage": 1.0,
+      "supervised_weight_coverage": 1.0,
+      "geometry_pairs": [
+        {
+          "source": 1,
+          "count": 2884,
+          "eligible_samples": 1,
+          "near": [
+            8.303062438964844
+          ],
+          "far": [
+            25.465370178222656
+          ]
+        },
+        {
+          "source": 2,
+          "count": 2733,
+          "eligible_samples": 1,
+          "near": [
+            8.994884490966797
+          ],
+          "far": [
+            25.875547409057617
+          ]
+        }
+      ],
+      "gradient_l1_by_stage": {
+        "half_stage": 2.0868044598028064,
+        "quarter_stage": 5.068544116802514,
+        "eighth_stage": 5.862726343795657,
+        "fusion": 5.076735870912671,
+        "stem": 5.8027337566018105,
+        "context1": 3.170271466486156,
+        "context2": 2.686900658067316,
+        "head": 0.107791006565094
+      },
+      "peak_cuda_allocated_bytes": 266404864,
+      "elapsed_seconds_including_diagnostic_backwards": 0.16007129999343306,
+      "reference_support_identical_to_fp32": true,
+      "loss_abs_diff_vs_fp32": {
+        "supervised": 2.507120370864868e-06,
+        "geometry": 7.450580596923828e-08,
+        "smoothness": 4.968605935573578e-07
+      }
+    }
+  ],
+  "weights_and_buffers_unchanged": true,
+  "pretrained_weights_used": false,
+  "skoltech_reference_targets_loaded": false,
+  "validation_or_test_targets_loaded": false,
+  "optimizer_steps": 0,
+  "training_performed": false,
+  "caveats": "Two uCO3D train samples with pseudo-depth, random weights. Source depth predictions use input-derived reference frustum bounds with a positive floor, not a complete source depth range. Geometry is one-way per source and not occlusion-aware; robust penalty does not guarantee visibility. Geometry masks depend on predicted depths; report counts, no error-based censoring. Native-grid smoothness and geometry. Full-grid supervision uses replicated depth cells. Empty overlap is explicitly reported; trainer must skip empty supervision. Provisional loss coefficients; no validation tuning. Diagnostic backward memory/time not training benchmark."
+}

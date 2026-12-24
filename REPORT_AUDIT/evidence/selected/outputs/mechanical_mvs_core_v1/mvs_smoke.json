@@ -1,0 +1,290 @@
+{
+  "status": "mechanical_mvs_real_input_smoke_complete",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 2026,
+  "total_trainable_parameters": 40241,
+  "full_resolution_policy": "aligned_4x4_cell_replication_intersect_image_support",
+  "file_sha256": {
+    "src/mechanical3d/models/mvs.py": "97e45021541a82d623bf6e07810d6cb49f63a4fae5dddd37488e182412b5e484",
+    "src/mechanical3d/models/feature_extractor.py": "8b2eaf3d19d29edb9faed6fa857a09fec9808944a8529286086ea3543ec40d56",
+    "src/mechanical3d/models/cost_volume.py": "a63ef612d6b24a6feae66978baa8b95f3c7ae48e614b1afdd5a3e7178a907c25",
+    "src/mechanical3d/models/cost_regularizer.py": "001e2e2241a7f9e95e898dcb2c238511abc617164a19df95bac7a92435629c68",
+    "src/mechanical3d/models/depth_decoder.py": "59697aa49132f34f978e834462950f6e06996652326fb7c28fc2c2098b4807f1",
+    "src/mechanical3d/models/uncertainty.py": "0db3f0cc87c945edf8f7f32226cd8acbfb001c7d021e16a0abc411b2ed11ac59",
+    "src/mechanical3d/geometry/plane_sweep.py": "07e9302b9a52de7f250db27edb44d4369778769a79174508672b8eeec21f409f",
+    "tests/test_mvs.py": "a8f5c1817da0b9dc5f43c9443d38700e8674ebc0e51a537cd5ff9b355c1deea2",
+    "scripts/smoke_mvs.py": "b3f9458d660037da221bcadd52792a789cdd1663125780da272f6ba0a2d6e02f"
+  },
+  "samples": [
+    {
+      "sample": "uco3d_train_base",
+      "precision": "fp32",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 798,
+      "full_valid_pixels": 12768,
+      "full_reference_supported_pixels": 15272,
+      "full_reference_coverage": 0.8360398114195914,
+      "full_singleton_pixels": 16,
+      "probability_sum_max_error": 2.384185791015625e-07,
+      "depth_min": 4.89857292175293,
+      "depth_max": 7.143670082092285,
+      "gradient_l1_by_stage": {
+        "half_stage": 7.153061119839549,
+        "quarter_stage": 10.114387293346226,
+        "eighth_stage": 13.232421522028744,
+        "fusion": 6.765587872825563,
+        "stem": 6.692955675534904,
+        "context1": 3.0189959974959493,
+        "context2": 1.9764830684289336,
+        "head": 0.13018506806338337
+      },
+      "peak_cuda_allocated_bytes": 104936960
+    },
+    {
+      "sample": "uco3d_train_base",
+      "precision": "amp_fp16",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 798,
+      "full_valid_pixels": 12768,
+      "full_reference_supported_pixels": 15272,
+      "full_reference_coverage": 0.8360398114195914,
+      "full_singleton_pixels": 16,
+      "probability_sum_max_error": 2.384185791015625e-07,
+      "depth_min": 4.898848056793213,
+      "depth_max": 7.143670082092285,
+      "gradient_l1_by_stage": {
+        "half_stage": 7.145117202308029,
+        "quarter_stage": 10.114688928239048,
+        "eighth_stage": 13.20495607983321,
+        "fusion": 6.771487636491656,
+        "stem": 6.695767180528492,
+        "context1": 3.0204122457653284,
+        "context2": 1.9770841463468969,
+        "head": 0.13017010688781738
+      },
+      "peak_cuda_allocated_bytes": 95904768,
+      "support_identical_to_fp32": true,
+      "depth_mae_vs_fp32": 0.0002567600749898702,
+      "depth_mean_relative_difference_vs_fp32": 4.5806809794157743e-05
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "fp32",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 3072,
+      "full_valid_pixels": 49152,
+      "full_reference_supported_pixels": 49152,
+      "full_reference_coverage": 1.0,
+      "full_singleton_pixels": 32,
+      "probability_sum_max_error": 3.5762786865234375e-07,
+      "depth_min": 10.914684295654297,
+      "depth_max": 18.9932861328125,
+      "gradient_l1_by_stage": {
+        "half_stage": 2.8990238662809134,
+        "quarter_stage": 5.539579180069268,
+        "eighth_stage": 6.286250066943467,
+        "fusion": 4.808130844030529,
+        "stem": 5.377895231358707,
+        "context1": 2.6977373836562037,
+        "context2": 2.1045192778110504,
+        "head": 0.125198125842644
+      },
+      "peak_cuda_allocated_bytes": 106182144
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "amp_fp16",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 3072,
+      "full_valid_pixels": 49152,
+      "full_reference_supported_pixels": 49152,
+      "full_reference_coverage": 1.0,
+      "full_singleton_pixels": 32,
+      "probability_sum_max_error": 3.5762786865234375e-07,
+      "depth_min": 10.913961410522461,
+      "depth_max": 18.99323844909668,
+      "gradient_l1_by_stage": {
+        "half_stage": 2.8944025114178658,
+        "quarter_stage": 5.537753068841994,
+        "eighth_stage": 6.324416544754058,
+        "fusion": 4.771947294939309,
+        "stem": 5.333802952431142,
+        "context1": 2.7018819856457412,
+        "context2": 2.1019455706700683,
+        "head": 0.12518280744552612
+      },
+      "peak_cuda_allocated_bytes": 95904768,
+      "support_identical_to_fp32": true,
+      "depth_mae_vs_fp32": 0.0003114392457064241,
+      "depth_mean_relative_difference_vs_fp32": 2.3128222892410122e-05
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "fp32",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 2399,
+      "full_valid_pixels": 38384,
+      "full_reference_supported_pixels": 38400,
+      "full_reference_coverage": 0.9995833333333334,
+      "full_singleton_pixels": 0,
+      "probability_sum_max_error": 3.5762786865234375e-07,
+      "depth_min": 0.583303689956665,
+      "depth_max": 0.8241625428199768,
+      "gradient_l1_by_stage": {
+        "half_stage": 5.691325265914202,
+        "quarter_stage": 12.979963634163141,
+        "eighth_stage": 10.416276648640633,
+        "fusion": 9.143019677139819,
+        "stem": 9.534917127341032,
+        "context1": 4.17068631760776,
+        "context2": 3.339922421146184,
+        "head": 0.20613221845684393
+      },
+      "peak_cuda_allocated_bytes": 106182144
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "amp_fp16",
+      "depth_shape": [
+        1,
+        1,
+        192,
+        256
+      ],
+      "native_depth_shape": [
+        1,
+        1,
+        48,
+        64
+      ],
+      "probability_shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "native_valid_pixels": 2399,
+      "full_valid_pixels": 38384,
+      "full_reference_supported_pixels": 38400,
+      "full_reference_coverage": 0.9995833333333334,
+      "full_singleton_pixels": 0,
+      "probability_sum_max_error": 3.5762786865234375e-07,
+      "depth_min": 0.583303689956665,
+      "depth_max": 0.8240525722503662,
+      "gradient_l1_by_stage": {
+        "half_stage": 5.645466493442655,
+        "quarter_stage": 12.916159117594361,
+        "eighth_stage": 10.382899351418018,
+        "fusion": 9.13732407335192,
+        "stem": 9.569723915308714,
+        "context1": 4.186194769106805,
+        "context2": 3.3594719120301306,
+        "head": 0.20602399110794067
+      },
+      "peak_cuda_allocated_bytes": 95904768,
+      "support_identical_to_fp32": true,
+      "depth_mae_vs_fp32": 3.9346967241726816e-05,
+      "depth_mean_relative_difference_vs_fp32": 5.532884824788198e-05
+    }
+  ],
+  "weights_and_buffers_unchanged": true,
+  "pretrained_weights_used": false,
+  "skoltech_reference_targets_loaded": false,
+  "uncertainty_calibrated": false,
+  "training_performed": false,
+  "caveats": "Random weights; three samples; artificial gradient objective; native 48x64 prediction replicated, no learned full-resolution detail; support not visibility. No target loss or accuracy estimate. CUDA allocated peak not training benchmark."
+}

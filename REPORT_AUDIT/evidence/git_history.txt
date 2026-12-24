@@ -1,0 +1,239 @@
+fa12117 2026-12-03T15:22:30+03:00 Complete Asama 1: frozen datasets and structured workspace
+
+ .gitattributes                            |    1 +
+ .gitignore                                |   22 +
+ audit_mechanical_mvs_dataset.py           |  266 +
+ audit_skoltech3d_inputs.py                |  223 +
+ audit_skoltech3d_mvs_dataset.py           |  148 +
+ audit_skoltech3d_reference_geometry.py    |  143 +
+ audit_uco3d_debug_extension_v2.py         |  362 ++
+ audit_uco3d_distortion.py                 |  175 +
+ audit_uco3d_training.py                   |  276 +
+ build_skoltech3d_sparse_tracks.py         |  230 +
+ build_uco3d_debug_mvs_index.py            |  191 +
+ build_uco3d_mvs_eval_index.py             |  257 +
+ build_uco3d_mvs_index.py                  |  284 +
+ compare_uco3d_depth_domains.py            |  245 +
+ configs/README.md                         |    5 +
+ diagnose_uco3d_mvs_resume.py              |  178 +
+ documentation/ARCHITECTURE.md             |   51 +
+ documentation/GIT_POLICY.md               |   10 +
+ download_skoltech3d_full.py               |  232 +
+ download_skoltech3d_pilot.py              |  168 +
+ download_uco3d_training.py                |  354 ++
+ estimate_uco3d_debug_depth_ranges.py      |  186 +
+ estimate_uco3d_depth_ranges.py            |  270 +
+ estimate_uco3d_depth_ranges_all.py        |  157 +
+ extend_skoltech3d_sparse_pilot.py         |  114 +
+ filter_uco3d_training.py                  |  113 +
+ finalize_skoltech3d_foreground.py         |  214 +
+ freeze_audit_skoltech3d_depths.py         |  140 +
+ freeze_mechanical_mvs_skoltech3d.py       |  206 +
+ freeze_mechanical_mvs_uco3d.py            |  246 +
+ freeze_skoltech3d_selection.py            |   96 +
+ freeze_skoltech3d_sprinkler_foreground.py |  164 +
+ inventory_mechanical3d_cleanup.py         |  223 +
+ inventory_skoltech3d_remote_zip.py        |  203 +
+ mechanical3d_cleanup_plan_v1.json         | 8678 +++++++++++++++++++++++++++++
+ mechanical_mvs_dataset_v2.py              |  455 ++
+ merge_uco3d_train_extended_v2.py          |  201 +
+ outputs/depth_relationship.png            |  Bin 278096 -> 0 bytes
+ outputs/motor_camera_trajectory.png       |  Bin 228745 -> 0 bytes
+ outputs/motor_cameras_pointcloud.png      |  Bin 340274 -> 0 bytes
+ outputs/motor_depth_error_map.png         |  Bin 704091 -> 0 bytes
+ outputs/motor_reprojection_frame0.png     |  Bin 520844 -> 0 bytes
+ outputs/motor_sequence_preview.png        |  Bin 1428164 -> 0 bytes
+ pilot_skoltech3d_auto_foreground.py       |  158 +
+ pilot_skoltech3d_foreground.py            |  195 +
+ pilot_skoltech3d_hybrid_foreground.py     |  214 +
+ pilot_skoltech3d_sparse.py                |  200 +
+ pilot_skoltech3d_white_box_v2.py          |  172 +
+ preflight_uco3d_debug_extension.py        |  170 +
+ prepare_skoltech3d_mvs_triplets.py        |  235 +
+ prepare_skoltech3d_roi_fallback.py        |  222 +
+ prepare_uco3d_mvs_geometry.py             |  231 +
+ prepare_uco3d_mvs_triplets.py             |  242 +
+ pyproject.toml                            |   14 +
+ reorganize_mechanical3d_v1.py             |  217 +
+ review_skoltech3d_anchors.py              |  133 +
+ review_skoltech3d_foreground.py           |  224 +
+ scripts/README.md                         |    5 +
+ scripts/prepare_mechanical3d_workspace.py |  326 ++
+ skoltech3d_mvs_dataset.py                 |  180 +
+ src/mechanical3d/__init__.py              |    2 +
+ src/mechanical3d/geometry/__init__.py     |    1 +
+ tests/test_workspace.py                   |   15 +
+ 63 files changed, 18643 insertions(+)
+8c52fb6 2026-11-27T20:15:26+03:00 Initial commit: Mechanical3D research project
+
+ .gitignore                                         |   43 +
+ README.md                                          |   58 +
+ environment_test.py                                |   20 +
+ gpu_test.py                                        |   26 +
+ outputs/depth_relationship.png                     |  Bin 0 -> 278096 bytes
+ outputs/motor_camera_trajectory.png                |  Bin 0 -> 228745 bytes
+ outputs/motor_cameras_pointcloud.png               |  Bin 0 -> 340274 bytes
+ outputs/motor_depth_error_map.png                  |  Bin 0 -> 704091 bytes
+ outputs/motor_reprojection_frame0.png              |  Bin 0 -> 520844 bytes
+ outputs/motor_sequence_preview.png                 |  Bin 0 -> 1428164 bytes
+ requirements.txt                                   |  Bin 0 -> 1498 bytes
+ .../csv/motor_depth_calibration_holdout.csv        |    7 +
+ .../csv/motor_depth_calibration_spatial.csv        |    7 +
+ .../csv/motor_depth_consistency_results.csv        |    7 +
+ .../results/csv/motor_multiview_consistency.csv    |   16 +
+ .../results/csv/motor_visibility_frame_results.csv |    7 +
+ .../results/csv/motor_visibility_pair_results.csv  |   16 +
+ .../outputs/depth_diagnostics/frame_000.png        |  Bin 0 -> 977928 bytes
+ .../outputs/depth_diagnostics/frame_020.png        |  Bin 0 -> 876891 bytes
+ .../outputs/depth_diagnostics/frame_050.png        |  Bin 0 -> 1125074 bytes
+ .../outputs/depth_diagnostics/frame_100.png        |  Bin 0 -> 1143547 bytes
+ .../outputs/depth_diagnostics/frame_150.png        |  Bin 0 -> 1006626 bytes
+ .../outputs/depth_diagnostics/frame_199.png        |  Bin 0 -> 1005115 bytes
+ .../coverage_all_frames.png                        |  Bin 0 -> 103686 bytes
+ .../depth_diagnostics_200frames/mae_all_frames.png |  Bin 0 -> 137046 bytes
+ .../motor_200_frames_metrics.csv                   |  201 ++
+ .../depth_diagnostics_200frames/r2_all_frames.png  |  Bin 0 -> 94420 bytes
+ .../best_10_frames.csv                             |   11 +
+ .../coverage_group_analysis.csv                    |    6 +
+ .../coverage_vs_mae_scatter.png                    |  Bin 0 -> 79457 bytes
+ .../motor_200_frames_metrics_v2.csv                |  201 ++
+ .../motor_reliable_frames.csv                      |   78 +
+ .../object_correlation_200frames.png               |  Bin 0 -> 92889 bytes
+ .../object_coverage_200frames.png                  |  Bin 0 -> 95450 bytes
+ .../object_mae_200frames.png                       |  Bin 0 -> 98144 bytes
+ .../object_median_ae_200frames.png                 |  Bin 0 -> 108919 bytes
+ .../object_rmse_200frames.png                      |  Bin 0 -> 96715 bytes
+ .../selected_frame_images/motor_frame_044.png      |  Bin 0 -> 594270 bytes
+ .../selected_frame_images/motor_frame_045.png      |  Bin 0 -> 618982 bytes
+ .../selected_frame_images/motor_frame_046.png      |  Bin 0 -> 616175 bytes
+ .../selected_frame_images/motor_frame_047.png      |  Bin 0 -> 613458 bytes
+ .../selected_frame_images/motor_frame_049.png      |  Bin 0 -> 621952 bytes
+ .../selected_frame_images/motor_frame_098.png      |  Bin 0 -> 614093 bytes
+ .../selected_frame_images/motor_frame_099.png      |  Bin 0 -> 621035 bytes
+ .../selected_frame_images/motor_frame_148.png      |  Bin 0 -> 582943 bytes
+ .../selected_frame_images/motor_frame_163.png      |  Bin 0 -> 454953 bytes
+ .../selected_frame_images/motor_frame_164.png      |  Bin 0 -> 452559 bytes
+ .../selected_frame_images/motor_frame_165.png      |  Bin 0 -> 461663 bytes
+ .../selected_frame_images/motor_frame_166.png      |  Bin 0 -> 445972 bytes
+ .../selected_frame_images/motor_frame_167.png      |  Bin 0 -> 453219 bytes
+ .../selected_frame_images/motor_frame_169.png      |  Bin 0 -> 455181 bytes
+ .../selected_frame_images/motor_frame_170.png      |  Bin 0 -> 465023 bytes
+ .../selected_frame_images/motor_frame_173.png      |  Bin 0 -> 451362 bytes
+ .../selected_frame_images/motor_frame_174.png      |  Bin 0 -> 463604 bytes
+ .../selected_frame_images/motor_frame_175.png      |  Bin 0 -> 465729 bytes
+ .../selected_frame_images/motor_frame_198.png      |  Bin 0 -> 471153 bytes
+ .../selected_frame_images/motor_frame_199.png      |  Bin 0 -> 502462 bytes
+ .../worst_10_frames.csv                            |   11 +
+ .../depth_diagnostics_zbuffer/frame_000.png        |  Bin 0 -> 983376 bytes
+ .../depth_diagnostics_zbuffer/frame_020.png        |  Bin 0 -> 881883 bytes
+ .../depth_diagnostics_zbuffer/frame_050.png        |  Bin 0 -> 1130272 bytes
+ .../depth_diagnostics_zbuffer/frame_100.png        |  Bin 0 -> 1147759 bytes
+ .../depth_diagnostics_zbuffer/frame_150.png        |  Bin 0 -> 1012969 bytes
+ .../depth_diagnostics_zbuffer/frame_199.png        |  Bin 0 -> 1011104 bytes
+ .../zbuffer_depth_comparison_summary.csv           |    7 +
+ .../motor_frame_039_comparison.png                 |  Bin 0 -> 888268 bytes
+ .../motor_frame_047_comparison.png                 |  Bin 0 -> 933020 bytes
+ .../selected_frames_summary.csv                    |    3 +
+ .../depth_visualizations_v2/motor_frame_039_v2.png |  Bin 0 -> 673839 bytes
+ .../depth_visualizations_v2/motor_frame_047_v2.png |  Bin 0 -> 788065 bytes
+ .../selected_frames_v2_metrics.csv                 |    3 +
+ .../geometry_audit/geometry_audit_frame_047.png    |  Bin 0 -> 867016 bytes
+ .../geometry_audit/geometry_audit_frame_099.png    |  Bin 0 -> 891016 bytes
+ .../geometry_audit/geometry_audit_frame_167.png    |  Bin 0 -> 678574 bytes
+ .../geometry_audit/geometry_audit_global.csv       |    4 +
+ .../geometry_audit/geometry_audit_regions.csv      |   49 +
+ .../selected_camera_positions_3d.png               |  Bin 0 -> 247377 bytes
+ .../view_diversity/selected_diverse_views.csv      |   13 +
+ .../selected_rgb_views/frame_019.png               |  Bin 0 -> 243797 bytes
+ .../selected_rgb_views/frame_060.png               |  Bin 0 -> 263959 bytes
+ .../selected_rgb_views/frame_065.png               |  Bin 0 -> 260693 bytes
+ .../selected_rgb_views/frame_082.png               |  Bin 0 -> 212232 bytes
+ .../selected_rgb_views/frame_117.png               |  Bin 0 -> 277389 bytes
+ .../selected_rgb_views/frame_128.png               |  Bin 0 -> 262073 bytes
+ .../selected_rgb_views/frame_160.png               |  Bin 0 -> 197516 bytes
+ .../selected_rgb_views/frame_165.png               |  Bin 0 -> 272246 bytes
+ .../selected_rgb_views/frame_174.png               |  Bin 0 -> 277623 bytes
+ .../selected_rgb_views/frame_176.png               |  Bin 0 -> 260642 bytes
+ .../selected_rgb_views/frame_179.png               |  Bin 0 -> 282690 bytes
+ .../selected_rgb_views/frame_184.png               |  Bin 0 -> 281351 bytes
+ .../view_diversity/selected_view_matrices.png      |  Bin 0 -> 88179 bytes
+ .../view_diversity/view_camera_positions_77.csv    |   78 +
+ .../view_diversity/view_pair_diversity_77.csv      | 2927 ++++++++++++++++++++
+ .../outputs/view_diversity/view_selection_log.csv  |   12 +
+ .../scripts/analyze_depth_relationship.py          |  349 +++
+ .../scripts/analyze_view_diversity.py              |  971 +++++++
+ .../scripts/audit_geometry_selected_frames.py      |  624 +++++
+ .../scripts/calculate_rotation_angles.py           |   62 +
+ .../scripts/compare_projected_depth.py             |  196 ++
+ .../uco3d-analysis/scripts/diagnose_motor_masks.py |   81 +
+ .../scripts/evaluate_depth_calibration_holdout.py  |  443 +++
+ .../scripts/evaluate_depth_calibration_spatial.py  |  500 ++++
+ .../scripts/evaluate_motor_200_frames.py           |  666 +++++
+ .../scripts/evaluate_motor_200_frames_v2.py        |  830 ++++++
+ .../scripts/evaluate_motor_all_depths.py           |  289 ++
+ .../scripts/evaluate_motor_all_views.py            |  139 +
+ .../scripts/evaluate_motor_reprojection.py         |  133 +
+ .../scripts/evaluate_multiview_consistency.py      |  285 ++
+ .../scripts/evaluate_multiview_visibility.py       |  541 ++++
+ .../scripts/inspect_camera_centers.py              |   82 +
+ .../scripts/inspect_camera_methods.py              |   55 +
+ research/uco3d-analysis/scripts/inspect_cameras.py |   53 +
+ .../scripts/inspect_depth_consistency.py           |   85 +
+ .../scripts/inspect_depth_mapping.py               |   49 +
+ .../scripts/inspect_frame_mapping.py               |   42 +
+ .../uco3d-analysis/scripts/inspect_intrinsics.py   |   54 +
+ .../uco3d-analysis/scripts/inspect_loader_api.py   |   14 +
+ .../scripts/inspect_motor_geometry.py              |   54 +
+ .../scripts/inspect_motor_pointcloud.py            |   77 +
+ .../uco3d-analysis/scripts/inspect_motor_poses.py  |   82 +
+ .../scripts/inspect_setlist_content.py             |   67 +
+ .../uco3d-analysis/scripts/inspect_setlists.py     |   33 +
+ .../scripts/inspect_supercategories.py             |   38 +
+ .../uco3d-analysis/scripts/load_motor_sequence.py  |   64 +
+ .../scripts/reproject_motor_frame.py               |  197 ++
+ .../uco3d-analysis/scripts/test_uco3d_loader.py    |  107 +
+ .../scripts/validate_camera_centers.py             |   79 +
+ .../scripts/visualize_camera_trajectory.py         |   88 +
+ .../scripts/visualize_depth_diagnostics.py         |  543 ++++
+ .../scripts/visualize_depth_diagnostics_zbuffer.py |  251 ++
+ .../scripts/visualize_depth_errors.py              |  179 ++
+ .../scripts/visualize_motor_cameras_pointcloud.py  |  160 ++
+ .../scripts/visualize_motor_sequence.py            |  101 +
+ .../scripts/visualize_selected_frames.py           |  533 ++++
+ .../scripts/visualize_selected_frames_v2.py        |  705 +++++
+ 135 files changed, 13712 insertions(+)
+
+?? REPORT_AUDIT/
+?? configs/overfit_v1.json
+?? configs/train_v1.json
+?? configs/trainer_smoke_v1.json
+?? scripts/preview_datasets.py
+?? scripts/run_overfit.py
+?? scripts/smoke_cost_regularizer.py
+?? scripts/smoke_cost_volume.py
+?? scripts/smoke_depth_decoder.py
+?? scripts/smoke_feature_extractor.py
+?? scripts/smoke_losses.py
+?? scripts/smoke_mvs.py
+?? scripts/smoke_plane_sweep.py
+?? scripts/smoke_trainer.py
+?? scripts/smoke_uncertainty.py
+?? scripts/train_mvs.py
+?? src/mechanical3d/geometry/plane_sweep.py
+?? src/mechanical3d/models/
+?? src/mechanical3d/training/
+?? tests/test_cost_regularizer.py
+?? tests/test_cost_volume.py
+?? tests/test_depth_decoder.py
+?? tests/test_feature_extractor.py
+?? tests/test_losses.py
+?? tests/test_mvs.py
+?? tests/test_overfit.py
+?? tests/test_plane_sweep.py
+?? tests/test_train_mvs.py
+?? tests/test_trainer.py
+?? tests/test_uncertainty.py
+
+b17b2af Thu Nov 13 15:19:38 2025 +0000 Merge pull request #17 from facebookresearch/xingchenliu/hf-download
+
+2557b8a Sat Dec 30 18:45:39 2023 +0300 v1.1.0 2023-12-30

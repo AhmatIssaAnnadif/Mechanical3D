@@ -1,0 +1,221 @@
+{
+  "status": "cost_regularizer_real_input_smoke_complete",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 2026,
+  "cnn_parameters": 33056,
+  "regularizer_parameters": 7185,
+  "total_trainable_parameters": 40241,
+  "file_sha256": {
+    "src/mechanical3d/models/cost_regularizer.py": "001e2e2241a7f9e95e898dcb2c238511abc617164a19df95bac7a92435629c68",
+    "src/mechanical3d/models/cost_volume.py": "a63ef612d6b24a6feae66978baa8b95f3c7ae48e614b1afdd5a3e7178a907c25",
+    "src/mechanical3d/models/feature_extractor.py": "8b2eaf3d19d29edb9faed6fa857a09fec9808944a8529286086ea3543ec40d56",
+    "src/mechanical3d/geometry/plane_sweep.py": "07e9302b9a52de7f250db27edb44d4369778769a79174508672b8eeec21f409f",
+    "tests/test_cost_regularizer.py": "59d6af7e4c4f78ceeed18e4fe69b36d4a6c5b595fe59fb4f17919a143643adf7",
+    "scripts/smoke_cost_regularizer.py": "453f49a15074a5c608ea61bba2f35f3fbc8707d2d5993f64690b8c381cdea3b1"
+  },
+  "samples": [
+    {
+      "sample": "uco3d_train_base",
+      "precision": "fp32",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 25157,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 902,
+      "reference_pixels_with_any_hypothesis": 798,
+      "reference_pixels_without_hypothesis": 104,
+      "reference_coverage": 0.88470066518847,
+      "logit_min": -6.550022602081299,
+      "logit_max": 3.8555867671966553,
+      "logit_std": 0.7430590987205505,
+      "gradient_l1_by_stage": {
+        "half_stage": 275.06160375475883,
+        "quarter_stage": 491.4973106980324,
+        "eighth_stage": 689.7374869287014,
+        "fusion": 430.0083058774471,
+        "stem": 648.8225862979889,
+        "context1": 292.1439460515976,
+        "context2": 228.9521588087082,
+        "head": 16.8276509642601
+      },
+      "peak_cuda_allocated_bytes": 107493888
+    },
+    {
+      "sample": "uco3d_train_base",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 25157,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 902,
+      "reference_pixels_with_any_hypothesis": 798,
+      "reference_pixels_without_hypothesis": 104,
+      "reference_coverage": 0.88470066518847,
+      "logit_min": -6.55078125,
+      "logit_max": 3.859375,
+      "logit_std": 0.7431785464286804,
+      "gradient_l1_by_stage": {
+        "half_stage": 275.53855806589127,
+        "quarter_stage": 492.04196268320084,
+        "eighth_stage": 690.7797095179558,
+        "fusion": 430.7024559378624,
+        "stem": 649.5342589020729,
+        "context1": 292.31023120880127,
+        "context2": 229.01893573999405,
+        "head": 16.835693359375
+      },
+      "peak_cuda_allocated_bytes": 96103424,
+      "support_identical_to_fp32": true,
+      "logit_mae_vs_fp32": 0.0012581321643665433,
+      "logit_max_abs_difference_vs_fp32": 0.021821647882461548
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "fp32",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 93644,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 3072,
+      "reference_pixels_with_any_hypothesis": 3072,
+      "reference_pixels_without_hypothesis": 0,
+      "reference_coverage": 1.0,
+      "logit_min": -7.815247058868408,
+      "logit_max": 2.786794424057007,
+      "logit_std": 0.34595996141433716,
+      "gradient_l1_by_stage": {
+        "half_stage": 42.31965632736683,
+        "quarter_stage": 84.96650011092424,
+        "eighth_stage": 103.2164765149355,
+        "fusion": 79.67286644876003,
+        "stem": 113.22916916012764,
+        "context1": 57.086865454912186,
+        "context2": 49.8775309920311,
+        "head": 3.6977201104164124
+      },
+      "peak_cuda_allocated_bytes": 108739072
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 93644,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 3072,
+      "reference_pixels_with_any_hypothesis": 3072,
+      "reference_pixels_without_hypothesis": 0,
+      "reference_coverage": 1.0,
+      "logit_min": -7.8203125,
+      "logit_max": 2.787109375,
+      "logit_std": 0.3459460139274597,
+      "gradient_l1_by_stage": {
+        "half_stage": 42.250083304941654,
+        "quarter_stage": 84.88458333909512,
+        "eighth_stage": 103.1256637275219,
+        "fusion": 79.50858397781849,
+        "stem": 113.06064227223396,
+        "context1": 57.08950883150101,
+        "context2": 49.87397862970829,
+        "head": 3.6974048614501953
+      },
+      "peak_cuda_allocated_bytes": 96103424,
+      "support_identical_to_fp32": true,
+      "logit_mae_vs_fp32": 0.00047631305642426014,
+      "logit_max_abs_difference_vs_fp32": 0.01657247543334961
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "fp32",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 74293,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 2400,
+      "reference_pixels_with_any_hypothesis": 2399,
+      "reference_pixels_without_hypothesis": 1,
+      "reference_coverage": 0.9995833333333334,
+      "logit_min": -12.278779029846191,
+      "logit_max": 2.273716688156128,
+      "logit_std": 0.6040377616882324,
+      "gradient_l1_by_stage": {
+        "half_stage": 295.09038758277893,
+        "quarter_stage": 461.6782621741295,
+        "eighth_stage": 500.650226354599,
+        "fusion": 302.0083595216274,
+        "stem": 335.288077712059,
+        "context1": 209.11675971746445,
+        "context2": 184.78698432445526,
+        "head": 12.382498860359192
+      },
+      "peak_cuda_allocated_bytes": 108739072
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "precision": "amp_fp16",
+      "shape": [
+        1,
+        1,
+        32,
+        48,
+        64
+      ],
+      "supported_hypotheses": 74293,
+      "total_hypotheses": 98304,
+      "reference_supported_pixels": 2400,
+      "reference_pixels_with_any_hypothesis": 2399,
+      "reference_pixels_without_hypothesis": 1,
+      "reference_coverage": 0.9995833333333334,
+      "logit_min": -12.3046875,
+      "logit_max": 2.287109375,
+      "logit_std": 0.6041502952575684,
+      "gradient_l1_by_stage": {
+        "half_stage": 295.4548410773277,
+        "quarter_stage": 461.9425765275955,
+        "eighth_stage": 500.94258248806,
+        "fusion": 302.20060405135155,
+        "stem": 335.57902151346207,
+        "context1": 209.08940052986145,
+        "context2": 184.75857746601105,
+        "head": 12.384033203125
+      },
+      "peak_cuda_allocated_bytes": 96103424,
+      "support_identical_to_fp32": true,
+      "logit_mae_vs_fp32": 0.0008713827701285481,
+      "logit_max_abs_difference_vs_fp32": 0.03383350372314453
+    }
+  ],
+  "weights_and_buffers_unchanged": true,
+  "pretrained_weights_used": false,
+  "skoltech_reference_targets_loaded": false,
+  "training_performed": false,
+  "caveats": "Random logits, three samples, artificial squared-logit objective. uCO3D train loader reads pseudo-targets but never passes them to model. Invalid logits are zero placeholders: decoder must explicitly mask them. GroupNorm includes zero-filled cells. Geometric support is not visibility or accuracy. CUDA peak is not full training VRAM."
+}

@@ -1,0 +1,72 @@
+{
+  "total": 65293,
+  "by_inspection": {
+    "metadata": 64898,
+    "text indexed": 24,
+    "AST": 247,
+    "JSON parsed": 113,
+    "SHA256 and container": 11
+  },
+  "by_area": {
+    "(root)": {
+      "metadata": 4,
+      "text indexed": 3,
+      "AST": 47
+    },
+    ".git": {
+      "metadata": 299
+    },
+    ".github": {
+      "metadata": 5
+    },
+    ".venv": {
+      "metadata": 49788
+    },
+    ".vscode": {
+      "metadata": 1
+    },
+    "archive": {
+      "metadata": 1591,
+      "text indexed": 1,
+      "AST": 33,
+      "JSON parsed": 15
+    },
+    "configs": {
+      "text indexed": 1,
+      "metadata": 2,
+      "JSON parsed": 1
+    },
+    "data": {
+      "metadata": 6390
+    },
+    "documentation": {
+      "text indexed": 2
+    },
+    "outputs": {
+      "JSON parsed": 97,
+      "metadata": 6563,
+      "text indexed": 5,
+      "SHA256 and container": 11
+    },
+    "research": {
+      "metadata": 119,
+      "text indexed": 4,
+      "AST": 50
+    },
+    "scripts": {
+      "text indexed": 1,
+      "AST": 13
+    },
+    "src": {
+      "AST": 15
+    },
+    "tests": {
+      "AST": 12
+    },
+    "uco3d": {
+      "text indexed": 7,
+      "metadata": 136,
+      "AST": 77
+    }
+  }
+}

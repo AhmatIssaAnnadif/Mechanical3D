@@ -1,0 +1,3281 @@
+[
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/auto_foreground_pilot_v1/config.json",
+    "sha256": "e0e52bd2e6bef157647f89d0d2b2248a80eb7f3b9c248875ce641dc0c2a675b2",
+    "scalars": {
+      "neighbor_radius_px": 40.0,
+      "min_neighbors": 3,
+      "min_distinct_points": 4,
+      "margin_fraction_per_side": 0.25,
+      "min_margin_px": 32,
+      "grabcut_iterations": 5,
+      "dilation_radius_px": 5,
+      "reference_media_read": false,
+      "automatic_approval": false
+    },
+    "keys": [
+      "source_sha256",
+      "camera_audit_sha256",
+      "scenes",
+      "views",
+      "working_size",
+      "neighbor_radius_px",
+      "min_neighbors",
+      "min_distinct_points",
+      "margin_fraction_per_side",
+      "min_margin_px",
+      "grabcut_iterations",
+      "dilation_radius_px",
+      "reference_media_read",
+      "automatic_approval",
+      "opencv",
+      "numpy"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/auto_foreground_pilot_v1/report.json",
+    "sha256": "323b1635c7bd805c8f9dcaec3bc80b005cc64f8c560e485c74c163c752e261dc",
+    "scalars": {
+      "status": "auto_foreground_candidates_complete",
+      "views_processed": 80,
+      "candidates_generated": 77,
+      "no_candidate": 3,
+      "manual_comparisons_attempted": 12,
+      "manual_comparisons_available": 11,
+      "manual_iou_median": 0.9940431164901664,
+      "manual_iou_min": 0.12254208315881228,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "points_3d_filtered": false,
+      "depth_ranges_generated": false,
+      "caveats": "ROI from dense pairwise RGB observations, not guaranteed object extent. Manual GrabCut masks are comparison proxies, not ground truth. All candidates require review; no model tuning or scene exclusion, no reference media read. Dilated masks are diagnostic only."
+    },
+    "keys": [
+      "status",
+      "views_processed",
+      "candidates_generated",
+      "no_candidate",
+      "manual_comparisons_attempted",
+      "manual_comparisons_available",
+      "manual_iou_median",
+      "manual_iou_min",
+      "auto_masks_approved",
+      "scenes",
+      "reference_media_read",
+      "points_3d_filtered",
+      "depth_ranges_generated",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v2_pilot/config.json",
+    "sha256": "062d8f48948ff798e5873810093d274415ef8d033d5c85cd11637255afdd9e45",
+    "scalars": {
+      "reference_media_read": false
+    },
+    "keys": [
+      "v1_report_sha256",
+      "v1_config_sha256",
+      "anchor_config_sha256",
+      "runner_sha256",
+      "params",
+      "gate",
+      "opencv",
+      "numpy",
+      "working_size",
+      "scenes",
+      "reference_media_read",
+      "phase"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v2_pilot/report.json",
+    "sha256": "f41f23c3f5346acf065a23eb8b573079548e0d9dd0e37c8f90fa49b577022787",
+    "scalars": {
+      "status": "v2_development_loo_complete",
+      "scenes_processed": 13,
+      "views_processed": 78,
+      "scenes_gate_passed": 8,
+      "new_candidates": 0,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "caveats": "Development LOO on previously inspected views, not independent validation. Flow is approximate; expanded warped support may clip parts or include background. No propagation or source changes."
+    },
+    "keys": [
+      "status",
+      "scenes_processed",
+      "views_processed",
+      "scenes_gate_passed",
+      "scenes_gate_failed",
+      "new_candidates",
+      "auto_masks_approved",
+      "reference_media_read",
+      "config_sha256",
+      "caveats",
+      "scenes"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/foreground_combined_diagnostic_v1/report.json",
+    "sha256": "b29c8c749826862286a465a796a29948606297b7a9570f616b44f1e29d08fe7c",
+    "scalars": {
+      "status": "combined_candidate_diagnostic_complete",
+      "source_candidates_verified": 1208,
+      "unique_candidates": 1196,
+      "scenes": 13,
+      "flagged": 545,
+      "auto_masks_approved": 0,
+      "reference_media_read": false
+    },
+    "keys": [
+      "status",
+      "source_candidates_verified",
+      "unique_candidates",
+      "scenes",
+      "flagged",
+      "auto_masks_approved",
+      "reference_media_read",
+      "details"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/foreground_pilot_v1/config.json",
+    "sha256": "7904eaee6ac45162d1eb53827be5ad22539df34e1a41259b431ebaffd3755512",
+    "scalars": {
+      "dilation_radius_px": 5,
+      "reference_media_read": false
+    },
+    "keys": [
+      "sparse_report_sha256",
+      "camera_audit_sha256",
+      "runner_sha256",
+      "scenes",
+      "views",
+      "working_size",
+      "dilation_radius_px",
+      "method",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/foreground_pilot_v1/report.json",
+    "sha256": "6324c4fd48a647cce00c35459341a7a79e6107f7501bb30f10b401bbce799f13",
+    "scalars": {
+      "status": "foreground_pilot_complete",
+      "views_processed": 12,
+      "accepted_masks": 12,
+      "review_required": 0,
+      "observations": 3207,
+      "in_mask": 2929,
+      "in_dilated_mask": 3146,
+      "reference_media_read": false,
+      "points_3d_filtered": false,
+      "depth_ranges_generated": false,
+      "caveats": "Manual RGB ROIs and GrabCut pilot only. Observation counts include duplicates and unresolved views; not unique 3D points. Dilated mask is diagnostic, not validated silhouette. No scanner data used."
+    },
+    "keys": [
+      "status",
+      "views_processed",
+      "accepted_masks",
+      "review_required",
+      "observations",
+      "in_mask",
+      "in_dilated_mask",
+      "reference_media_read",
+      "points_3d_filtered",
+      "depth_ranges_generated",
+      "rows",
+      "preview_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/hybrid_foreground_pilot_v1/config.json",
+    "sha256": "b246708972c455aa163b1f3cd0339c07ecce8d103a01a2703b4eb47b4a15b805",
+    "scalars": {
+      "robust_margin": 0.35,
+      "robust_min_margin_px": 48,
+      "reference_media_read": false,
+      "automatic_approval": false,
+      "notes": "Robust GrabCut first for new scenes; V1 fallback then contrast. Alternatives and neighbor checks are diagnostics, not validated mask selection."
+    },
+    "keys": [
+      "source_sha256",
+      "scenes",
+      "views",
+      "working_size",
+      "reuse",
+      "robust_quantiles",
+      "robust_margin",
+      "robust_min_margin_px",
+      "reference_media_read",
+      "automatic_approval",
+      "opencv",
+      "numpy",
+      "notes"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/hybrid_foreground_pilot_v1/report.json",
+    "sha256": "c46c7cfff362d5165c45207da61ffbbd1d12c24c24d9ba6ca5006a98980e9333",
+    "scalars": {
+      "status": "hybrid_foreground_candidates_complete",
+      "views_processed": 400,
+      "scenes_processed": 20,
+      "candidates_generated": 400,
+      "no_candidate": 0,
+      "flagged_views": 223,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "points_3d_filtered": false,
+      "depth_ranges_generated": false,
+      "caveats": "All masks are candidates; flags are heuristic and unflagged masks may be wrong. Neighbor area uses official camera axes. Sparse retention is not accuracy. Reused methods selected after RGB inspection; no independent ground-truth masks. No scanner media read or scene excluded."
+    },
+    "keys": [
+      "status",
+      "views_processed",
+      "scenes_processed",
+      "candidates_generated",
+      "no_candidate",
+      "flagged_views",
+      "flag_counts",
+      "methods",
+      "auto_masks_approved",
+      "scenes",
+      "reference_media_read",
+      "points_3d_filtered",
+      "depth_ranges_generated",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/sparse_pilot_20scenes_v1/config.json",
+    "sha256": "322719c163fd3380347e31bdefea0386659132c197bce765d8ef75dae9ec48cb",
+    "scalars": {
+      "reference_media_read": false,
+      "foreground_filtered": false,
+      "depth_ranges_generated": false
+    },
+    "keys": [
+      "source_sha256",
+      "scenes",
+      "views",
+      "working_size",
+      "reuse_scenes",
+      "opencv",
+      "numpy",
+      "reference_media_read",
+      "foreground_filtered",
+      "depth_ranges_generated"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/sparse_pilot_20scenes_v1/report.json",
+    "sha256": "8727f5762906ce630ef1b884af074964d5d8b40a9d56ef93dc06cc0da4ca0a82",
+    "scalars": {
+      "status": "complete_sparse_extension_pilot",
+      "scenes_processed": 20,
+      "views_total": 400,
+      "reused_scenes": 4,
+      "new_scenes": 16,
+      "pairs_total": 815,
+      "pairwise_points": 72560,
+      "scenes_with_points": 20,
+      "reference_media_read": false,
+      "foreground_filtered": false,
+      "depth_ranges_generated": false,
+      "poses_estimated": false,
+      "metric_calibration_validated": false,
+      "training_performed": false,
+      "caveats": "Complete processing does not imply every view has support. Pairwise triangulations may duplicate points or include background. Official poses may be scanner-refined. No reference media, no masks, no bundle adjustment. Reused previews remain in original sparse_pilot_v1/preview.jpg."
+    },
+    "keys": [
+      "status",
+      "scenes_processed",
+      "views_total",
+      "reused_scenes",
+      "new_scenes",
+      "pairs_total",
+      "pairwise_points",
+      "scenes_with_points",
+      "scenes",
+      "reference_media_read",
+      "foreground_filtered",
+      "depth_ranges_generated",
+      "poses_estimated",
+      "metric_calibration_validated",
+      "training_performed",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/sparse_pilot_v1/config.json",
+    "sha256": "7b25e5309c591768ee5d3ffa533d1604aa1e5feb2d33b6e432768abf06b0702d",
+    "scalars": {
+      "sift_features": 2500,
+      "ratio": 0.75,
+      "sampson_max_px": 2.0,
+      "reprojection_max_px": 2.0,
+      "parallax_min_deg": 1.0,
+      "reference_media_read": false
+    },
+    "keys": [
+      "audit_report_sha256",
+      "runner_sha256",
+      "scenes",
+      "views",
+      "working_size",
+      "sift_features",
+      "ratio",
+      "sampson_max_px",
+      "reprojection_max_px",
+      "parallax_min_deg",
+      "pair_policy",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/sparse_pilot_v1/report.json",
+    "sha256": "202fd73ffb8333f88b8cb07e53d68bfcb00eba224b8f60be7945bb9d9180c332",
+    "scalars": {
+      "status": "complete_sparse_pilot",
+      "scenes_with_points": 4,
+      "pairwise_points": 13140,
+      "reference_media_read": false,
+      "foreground_filtered": false,
+      "depth_ranges_generated": false,
+      "poses_estimated": false,
+      "metric_calibration_validated": false,
+      "training_performed": false,
+      "caveats": "Supplied poses may be scanner refined. Pairwise points are not unique tracks; no bundle adjustment, no foreground masks, no depth ranges. Pixel errors are at half resolution and conditioned on acceptance; not independent accuracy. Pilot diagnostics only, no external scene exclusion or model tuning."
+    },
+    "keys": [
+      "status",
+      "scenes",
+      "scenes_with_points",
+      "pairwise_points",
+      "reference_media_read",
+      "foreground_filtered",
+      "depth_ranges_generated",
+      "poses_estimated",
+      "metric_calibration_validated",
+      "training_performed",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/white_box_foreground_v2/config.json",
+    "sha256": "fa4aeb1cb768ff218bc9e6c551ff6b4d8e2b9116ee218938c128237915771b2d",
+    "scalars": {
+      "gaussian_kernel": 5,
+      "closing_kernel": 7,
+      "manual_comparison_only": true,
+      "reference_media_read": false,
+      "automatic_approval": false
+    },
+    "keys": [
+      "source_sha256",
+      "scene",
+      "views",
+      "working_size",
+      "method",
+      "gaussian_kernel",
+      "closing_kernel",
+      "area_fraction_gate",
+      "manual_comparison_only",
+      "reference_media_read",
+      "automatic_approval",
+      "opencv",
+      "numpy"
+    ]
+  },
+  {
+    "path": "archive/asama1_20261203/files/outputs/skoltech3d_preflight_v1/white_box_foreground_v2/report.json",
+    "sha256": "4e0cc59685ead08fd37874b3766dc543a3cf9996acf9a100628892745c989f8b",
+    "scalars": {
+      "status": "white_box_v2_candidates_complete",
+      "views_processed": 20,
+      "candidates_generated": 20,
+      "no_candidate": 0,
+      "border_touch_candidates": 0,
+      "manual_comparisons_available": 3,
+      "manual_iou_median": 0.9867776251309341,
+      "manual_iou_min": 0.9377837146382603,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "points_3d_filtered": false,
+      "depth_ranges_generated": false,
+      "caveats": "Targeted RGB-only white_box method developed after visual review of V1. Manual masks are comparison proxies, not independent ground truth. Filled recesses are appropriate only if they are not through-holes. All masks require review. No reference geometry, model training, scene exclusion or modification of V1."
+    },
+    "keys": [
+      "status",
+      "views_processed",
+      "candidates_generated",
+      "no_candidate",
+      "border_touch_candidates",
+      "manual_comparisons_available",
+      "manual_iou_median",
+      "manual_iou_min",
+      "comparisons",
+      "auto_masks_approved",
+      "reference_media_read",
+      "points_3d_filtered",
+      "depth_ranges_generated",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "configs/trainer_smoke_v1.json",
+    "sha256": "6ebd7e1d134a31e975ab98d7fa6745dc75ff95478f8323ea0a95ecd58d41acee",
+    "scalars": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "accumulation": 2,
+      "clip_norm": 1.0,
+      "lambda_geo": 0.1,
+      "lambda_smooth": 0.01,
+      "seed": 2026
+    },
+    "keys": [
+      "lr",
+      "weight_decay",
+      "accumulation",
+      "clip_norm",
+      "lambda_geo",
+      "lambda_smooth",
+      "seed"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_dataloader_smoke_v2_extended_all.json",
+    "sha256": "c97c77fc302355842a6c3c5befc2c21d804831631f38d85d4f04bc08e526b482",
+    "scalars": {
+      "status": "smoke_complete",
+      "batch_size": 2,
+      "num_workers": 0,
+      "depth_planes": 32,
+      "test_targets_loaded": false,
+      "caveats": "Smoke only; not full tensor audit. H2 provisional. Val pseudo-depth reference only, no target-based selection. Test input only. No calibrated metric GT. No training or data modifications."
+    },
+    "keys": [
+      "status",
+      "variant",
+      "manifest_hashes",
+      "runner_sha256",
+      "index_counts",
+      "smoke",
+      "batch_size",
+      "num_workers",
+      "depth_planes",
+      "image_size",
+      "test_targets_loaded",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_crop_report_batch_10.json",
+    "sha256": "a3035a26e769da54fa98eee6342877e3a465529c06a4eef2a6b7861805e29363",
+    "scalars": {
+      "status": "crop_coordinate_test_only",
+      "expected_frames": 30,
+      "successful_frames": 30,
+      "zero_distortion_frames": 0,
+      "median_output_valid_pixels": 17436.5,
+      "median_occupancy_ratio": 1.2756107803891705,
+      "max_crop_projection_error_px": 4.301446231218598e-05,
+      "caveats": "No optical undistortion, no multi-view triplet validation, no metric accuracy claim. Depth nearest-neighbour; RGB bilinear; occupancy gain is not new detail."
+    },
+    "keys": [
+      "status",
+      "expected_frames",
+      "successful_frames",
+      "zero_distortion_frames",
+      "median_output_valid_pixels",
+      "median_occupancy_ratio",
+      "max_crop_projection_error_px",
+      "caveats",
+      "frames"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_depth_domain_report_batch_10.json",
+    "sha256": "b4b30abe484d5a570ea20e78488e8eda6d8ef027aad52f15edfd6037cf99c906",
+    "scalars": {
+      "status": "paired_diagnostic_not_proof",
+      "expected_frames": 90,
+      "loaded_frames": 90,
+      "expected_pairs": 120,
+      "pairs_compared": 120,
+      "cloud_comparisons": 30,
+      "median_mask_map_iou": 0.9986565283356958,
+      "min_mask_map_iou": 0.9866977053541736,
+      "caveats": "Axial Z assumed; approximate canvas remap; nearest depth sampling; no exact visibility; cloud not independent of SfM depth alignment; shift subset is model-based at 800px; no metric claim or automatic decision."
+    },
+    "keys": [
+      "status",
+      "expected_frames",
+      "loaded_frames",
+      "expected_pairs",
+      "pairs_compared",
+      "cloud_comparisons",
+      "errors",
+      "median_mask_map_iou",
+      "min_mask_map_iou",
+      "cloud",
+      "cloud_shift_ge_0p5",
+      "multiview",
+      "multiview_shift_ge_0p5",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_depth_ranges_report_development_v1.json",
+    "sha256": "db59d65a5028bd9418f29f086414ea628097825abc766d0b5cfcc37f8ad38963",
+    "scalars": {
+      "status": "development_only",
+      "triplets": 107,
+      "ranges_available": 107,
+      "evaluated": 107,
+      "median_weighted_coverage": 1.0,
+      "median_valid_coverage": 1.0,
+      "ranges_with_coverage_ge_95pct": 104,
+      "ranges_with_coverage_ge_99pct": 100,
+      "median_relative_range_width": 0.7306359502499364,
+      "median_linear_nearest_rel_p95": 0.012776772972538765,
+      "median_inverse_nearest_rel_p95": 0.011291838225026666,
+      "caveats": "Training development only. SfM and silhouettes required at inference; full-sequence SfM, not three-view-only SfM. H2 provisional. Sparse mask membership approximate, no true visibility test. Pseudo-depth coverage not independent metric ground truth. Nearest-plane error conditional on in-range pixels; not model prediction error. No target-derived bounds or holdout processing."
+    },
+    "keys": [
+      "status",
+      "triplets",
+      "ranges_available",
+      "evaluated",
+      "range_modes",
+      "median_weighted_coverage",
+      "median_valid_coverage",
+      "ranges_with_coverage_ge_95pct",
+      "ranges_with_coverage_ge_99pct",
+      "median_relative_range_width",
+      "median_linear_nearest_rel_p95",
+      "median_inverse_nearest_rel_p95",
+      "errors",
+      "thresholds",
+      "caveats",
+      "index_sha256",
+      "split_sha256",
+      "development_sequence_ids"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_distortion_report_batch_10.json",
+    "sha256": "199997ca9c6c7815c91da0f802560a8aba82c6a149b9ce255ea596a908b2acad",
+    "scalars": {
+      "status": "diagnostic_only_depth_coordinate_domain_not_established",
+      "expected_frames": 30,
+      "successful_frames": 30,
+      "identical_depth_frames": 30,
+      "identical_depth_mask_frames": 30,
+      "frames_with_shift_estimate": 30,
+      "median_frame_p95_crop_shift_px": 0.14172757302944433,
+      "max_frame_p95_crop_shift_px": 0.8152985217563745
+    },
+    "keys": [
+      "status",
+      "expected_frames",
+      "successful_frames",
+      "identical_depth_frames",
+      "identical_depth_mask_frames",
+      "frames_with_shift_estimate",
+      "median_frame_p95_crop_shift_px",
+      "max_frame_p95_crop_shift_px",
+      "frames"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_triplet_report_batch_10.json",
+    "sha256": "84e4cd74255a2f56825f74f9b3bc3bc0e988678a225ac85c80c51d1f2e2c0a40",
+    "scalars": {
+      "status": "development_only_H2_provisional",
+      "sequences": 10,
+      "expected_frames": 210,
+      "loaded_frames": 210,
+      "expected_anchors": 30,
+      "directional_pairs": 360,
+      "accepted_directional_pairs": 191,
+      "accepted_triplets": 18,
+      "rejected_anchors": 12,
+      "sequences_with_triplets": 9,
+      "median_confidence_fraction": 0.9265667024513727,
+      "median_domain_stable_fraction": 0.9797537731125088,
+      "caveats": "H2 provisional; H1/H2 agreement and pseudo-depth cycles not independent GT; temporal source diversity, not guaranteed angular diversity; no exact occlusion handling; thresholds development only; no depth range yet; no final split."
+    },
+    "keys": [
+      "status",
+      "sequences",
+      "development_sequence_ids",
+      "expected_frames",
+      "loaded_frames",
+      "expected_anchors",
+      "directional_pairs",
+      "accepted_directional_pairs",
+      "accepted_triplets",
+      "rejected_anchors",
+      "sequences_with_triplets",
+      "median_confidence_fraction",
+      "median_domain_stable_fraction",
+      "thresholds",
+      "errors",
+      "examples",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_pilot_download_report.json",
+    "sha256": "330078f310bd331e45f349a6211f2c09bcb3fd4a4264ede1cefdd4ad718291bd",
+    "scalars": {
+      "selected_sequences": 500,
+      "metadata_check_ok": true,
+      "frame_check_ok": true,
+      "sequences_in_local_metadata": 0,
+      "sequences_with_frame_annotations": 0,
+      "pilot_in_local_metadata": false,
+      "files_verified": 5,
+      "expected_files": 5,
+      "download_success": true
+    },
+    "keys": [
+      "sequence_id",
+      "super_category",
+      "category",
+      "selected_sequences",
+      "metadata_check_ok",
+      "frame_check_ok",
+      "sequences_in_local_metadata",
+      "sequences_with_frame_annotations",
+      "pilot_in_local_metadata",
+      "pilot_annotated_frames",
+      "files_verified",
+      "expected_files",
+      "download_success",
+      "files",
+      "errors"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_training_metadata_report.json",
+    "sha256": "814b5ed50308d04ccda147a907cb85447f67453d61421e44c776be56e94dddb4",
+    "scalars": {
+      "selected_sequences": 500,
+      "sequences_with_metadata": 498,
+      "sequences_with_frame_annotations": 498,
+      "total_annotated_frames": 99597,
+      "pilot_annotated_frames": 200,
+      "pilot_frames_tested": 3,
+      "pilot_successful_tests": 3
+    },
+    "keys": [
+      "selected_sequences",
+      "sequences_with_metadata",
+      "sequences_with_frame_annotations",
+      "total_annotated_frames",
+      "missing_metadata",
+      "missing_frames",
+      "pilot_sequence",
+      "pilot_annotated_frames",
+      "pilot_frames_tested",
+      "pilot_successful_tests",
+      "pilot_results"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/cost_regularizer_smoke.json",
+    "sha256": "d223fa345cba7162e6d1f1f812374d5857ade2725f105c821b6b8c446a832605",
+    "scalars": {
+      "status": "cost_regularizer_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "cnn_parameters": 33056,
+      "regularizer_parameters": 7185,
+      "total_trainable_parameters": 40241,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Random logits, three samples, artificial squared-logit objective. uCO3D train loader reads pseudo-targets but never passes them to model. Invalid logits are zero placeholders: decoder must explicitly mask them. GroupNorm includes zero-filled cells. Geometric support is not visibility or accuracy. CUDA peak is not full training VRAM."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "cnn_parameters",
+      "regularizer_parameters",
+      "total_trainable_parameters",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/cost_volume_smoke.json",
+    "sha256": "e1dbee36a95cc051b0bbabd95e5e548d5ebe458bde2de299c95c72c7f8091c2d",
+    "scalars": {
+      "status": "cost_volume_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "cnn_parameters": 33056,
+      "cost_volume_parameters": 0,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Three inputs; random features and artificial scalar for gradient test. uCO3D loader reads pseudo targets, not passed into CNN or cost volume. Counts indicate geometric support, not visibility. Zero cost with zero support is invalid. Peak allocated memory is not full training VRAM."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "cnn_parameters",
+      "cost_volume_parameters",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/depth_decoder_smoke.json",
+    "sha256": "fd6475c55b16c5ddcae57f6b5cd8b6bf0280a5924b6c921b96f66caf02641cb1",
+    "scalars": {
+      "status": "depth_decoder_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "cnn_parameters": 33056,
+      "decoder_parameters": 0,
+      "regularizer_parameters": 7185,
+      "total_trainable_parameters": 40241,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Random weights, three samples, artificial dimensionless gradient objective. uCO3D train loader reads pseudo-targets but never passes them to model. Native quarter-resolution inverse-depth regression; supported envelope is not a guarantee of visibility or accuracy. Probabilities are uncalibrated. No full-resolution upsampling. CUDA peak is not full training VRAM."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "cnn_parameters",
+      "decoder_parameters",
+      "regularizer_parameters",
+      "total_trainable_parameters",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/feature_extractor_smoke.json",
+    "sha256": "ac141b61a0a786219e393600354f9a8db36c5bab7d1f29dc39e17226d905cfe1",
+    "scalars": {
+      "status": "feature_extractor_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "parameters": 33056,
+      "trainable_parameters": 33056,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Three samples, random weights, float32 smoke, synthetic gradient objective only. uCO3D train loader reads pseudo-targets for its own checks but CNN/warp receive only explicit inputs. Support denotes valid pooling cells/projections, not visibility or complete receptive field. Peak CUDA allocated memory is for this smoke only, not complete MVS training."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "parameters",
+      "trainable_parameters",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/losses_smoke.json",
+    "sha256": "2bdf97a8278929567e030964f740d9409ff1cfb6e65b80c6a9b26751da51e70b",
+    "scalars": {
+      "status": "mechanical_mvs_losses_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "total_trainable_parameters": 40241,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "validation_or_test_targets_loaded": false,
+      "optimizer_steps": 0,
+      "training_performed": false,
+      "caveats": "Two uCO3D train samples with pseudo-depth, random weights. Source depth predictions use input-derived reference frustum bounds with a positive floor, not a complete source depth range. Geometry is one-way per source and not occlusion-aware; robust penalty does not guarantee visibility. Geometry masks depend on predicted depths; report counts, no error-based censoring. Native-grid smoothness and geometry. Full-grid supervision uses replicated depth cells. Empty overlap is explicitly reported; trainer must skip empty supervision. Provisional loss coefficients; no validation tuning. Diagnostic backward memory/time not training benchmark."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "gpu",
+      "seed",
+      "total_trainable_parameters",
+      "coefficients",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "validation_or_test_targets_loaded",
+      "optimizer_steps",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/mvs_smoke.json",
+    "sha256": "e46cd7929b15ad0c7f834362677c3aae17caa6e901528a3063717fcf1eafaafa",
+    "scalars": {
+      "status": "mechanical_mvs_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "total_trainable_parameters": 40241,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "uncertainty_calibrated": false,
+      "training_performed": false,
+      "caveats": "Random weights; three samples; artificial gradient objective; native 48x64 prediction replicated, no learned full-resolution detail; support not visibility. No target loss or accuracy estimate. CUDA allocated peak not training benchmark."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "total_trainable_parameters",
+      "full_resolution_policy",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "uncertainty_calibrated",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/plane_sweep_smoke.json",
+    "sha256": "8b6cc84a99c5f926de5eda394e2d956152e5596da8790ad8fdfb2c0476d706e1",
+    "scalars": {
+      "status": "plane_sweep_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Three samples only; pooled RGB proxy, not learned features. uCO3D train loader reads pseudo-targets for its own checks; warp receives only explicit inputs. Validity is projection support, not visibility or depth accuracy. No model VRAM benchmark."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "module_sha256",
+      "samples",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/uncertainty_smoke.json",
+    "sha256": "eb5fefb00c6f770c89d429fa2641cac53161920f93346a37f3bbf84cbc24ed16",
+    "scalars": {
+      "status": "uncertainty_real_input_smoke_complete",
+      "device": "cuda",
+      "torch": "2.14.1+cu130",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "seed": 2026,
+      "cnn_parameters": 33056,
+      "uncertainty_parameters": 0,
+      "uncertainty_calibrated": false,
+      "decoder_parameters": 0,
+      "regularizer_parameters": 7185,
+      "total_trainable_parameters": 40241,
+      "weights_and_buffers_unchanged": true,
+      "pretrained_weights_used": false,
+      "skoltech_reference_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Random weights, three samples, artificial diagnostic gradient objective, not a training loss. uCO3D train loader reads pseudo-targets but does not pass them into model. Entropy normalized by log supported count; singleton entropy/dispersion zero does not imply reliability. Relative depth std uses arithmetic mean. Support is not visibility. No calibrated uncertainty, physical error or full-resolution upsampling. CUDA peak is not full training VRAM."
+    },
+    "keys": [
+      "status",
+      "device",
+      "torch",
+      "cuda_version",
+      "gpu",
+      "seed",
+      "cnn_parameters",
+      "uncertainty_parameters",
+      "uncertainty_calibrated",
+      "decoder_parameters",
+      "regularizer_parameters",
+      "total_trainable_parameters",
+      "file_sha256",
+      "samples",
+      "weights_and_buffers_unchanged",
+      "pretrained_weights_used",
+      "skoltech_reference_targets_loaded",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/overfit_v1/20261203T134248_442971Z/report.json",
+    "sha256": "66d4ad8be6cbf86e2efc405ab9aef257f04af819c370e018fe47a6f9cf2fdfd0",
+    "scalars": {
+      "status": "mechanical_mvs_overfit_complete",
+      "overfit_passed": true,
+      "device": "cuda",
+      "amp": true,
+      "total_trainable_parameters": 40241,
+      "unique_train_triplets": 4,
+      "epochs": 40,
+      "optimizer_steps": 80,
+      "empty_microbatches": 0,
+      "overflows": 0,
+      "support_identical": true,
+      "max_weight_change": 0.018079355359077454,
+      "peak_cuda_allocated_bytes": 257970176,
+      "peak_cuda_reserved_bytes": 291504128,
+      "elapsed_seconds": 16.95852049998939,
+      "training_performed": true,
+      "diagnostic_only": true,
+      "pretrained_weights_used": false,
+      "validation_or_test_targets_loaded": false,
+      "skoltech_reference_targets_loaded": false,
+      "caveats": "Fixed four train triplets, pseudo-targets not metric ground truth. Macro averages weight each sample equally; metrics only on fixed intersection of positive supervision and prediction support; coverage reported. FP32 evaluation; AMP training on CUDA. Uniform supported inverse-depth baseline. Gate is provisional engineering diagnostic, not scientific accuracy or generalization. No occlusion-aware geometry. Native quarter-resolution prediction. Diagnostic checkpoints must not initialize formal experiments. No resume CLI for this short diagnostic; trainer checkpoints include optimizer and RNG."
+    },
+    "keys": [
+      "status",
+      "diagnostic_gate",
+      "overfit_passed",
+      "device",
+      "amp",
+      "config",
+      "provenance",
+      "total_trainable_parameters",
+      "unique_train_triplets",
+      "epochs",
+      "optimizer_steps",
+      "empty_microbatches",
+      "overflows",
+      "initial",
+      "final",
+      "history",
+      "support_identical",
+      "max_weight_change",
+      "peak_cuda_allocated_bytes",
+      "peak_cuda_reserved_bytes",
+      "elapsed_seconds",
+      "checkpoint_sha256",
+      "training_performed",
+      "diagnostic_only",
+      "pretrained_weights_used",
+      "validation_or_test_targets_loaded",
+      "skoltech_reference_targets_loaded",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/provenance.json",
+    "sha256": "7e5eedeb1756b86ec41d49141b3d60415ed88d63091d76e25142c1aad4a418fc",
+    "scalars": {
+      "synthetic": true,
+      "train_count": 4,
+      "val_count": 4,
+      "effective_epochs": 2,
+      "torch": "2.14.1+cu130",
+      "device": "cuda",
+      "amp": true,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "keys": [
+      "synthetic",
+      "train_count",
+      "val_count",
+      "config",
+      "effective_epochs",
+      "torch",
+      "device",
+      "amp",
+      "gpu",
+      "file_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/report.json",
+    "sha256": "5c5619e9b574b514356f5e4861448da46b0f79b03cd836505150edde10dc45d8",
+    "scalars": {
+      "status": "mechanical_mvs_train_synthetic_complete",
+      "synthetic": true,
+      "completed_epochs": 2,
+      "planned_epochs": 2,
+      "optimizer_steps": 4,
+      "empty_microbatches": 0,
+      "overflows": 0,
+      "total_trainable_parameters": 40241,
+      "best_epoch": 2,
+      "beats_uniform_baseline": true,
+      "improved_over_initial": true,
+      "training_performed": true,
+      "pretrained_weights_used": false,
+      "test_targets_loaded": false,
+      "skoltech_reference_targets_loaded": false,
+      "validation_targets_loaded": false,
+      "caveats": "Epoch-boundary resume only; interrupted pending directories retained. Pseudo-depth validation, macro triplet metrics on fixed target/prediction intersection, out-of-range targets included in primary metric; raw RMSE not comparable across scene scales. No calibrated metric accuracy. Equal-weight accepted microbatch accumulation. Best trained epoch selected by validation AbsRel; not a held-out test. No occlusion-aware geometry. CUDA not bitwise deterministic."
+    },
+    "keys": [
+      "status",
+      "synthetic",
+      "completed_epochs",
+      "planned_epochs",
+      "optimizer_steps",
+      "empty_microbatches",
+      "overflows",
+      "total_trainable_parameters",
+      "initial_validation",
+      "best_epoch",
+      "best_validation",
+      "best_checkpoint",
+      "last_validation",
+      "beats_uniform_baseline",
+      "improved_over_initial",
+      "training_performed",
+      "pretrained_weights_used",
+      "test_targets_loaded",
+      "skoltech_reference_targets_loaded",
+      "validation_targets_loaded",
+      "provenance",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_000/summary.json",
+    "sha256": "714e1bcac03cf3d554d4a9f00aff74ee07b0655c0ba3fa8bd5aa0ec8586aeae1",
+    "scalars": {
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "elapsed_seconds": 1.827355599962175
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_001/summary.json",
+    "sha256": "c14608dd9c45dfcfebb243a52c6dfefd1e67f20bc18bb5cda090ddb279eb8f64",
+    "scalars": {
+      "epoch": 1,
+      "optimizer_steps": 2,
+      "elapsed_seconds": 2.7028387000318617
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_002/summary.json",
+    "sha256": "4ed4b54a1593fe6434d7d91f7b868ace68ee20f20e1ab8bdfaf312c328e85392",
+    "scalars": {
+      "epoch": 2,
+      "optimizer_steps": 4,
+      "elapsed_seconds": 0.841645099921152
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/provenance.json",
+    "sha256": "5a4e77fd98eb78f24f81bcf2253ea81282ae53e88cd8c2d31d52411fbc6a6253",
+    "scalars": {
+      "synthetic": false,
+      "train_count": 3372,
+      "val_count": 449,
+      "train_sequences": 269,
+      "val_sequences": 28,
+      "effective_epochs": 3,
+      "torch": "2.14.1+cu130",
+      "device": "cuda",
+      "amp": true,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "keys": [
+      "synthetic",
+      "train_count",
+      "val_count",
+      "train_sequences",
+      "val_sequences",
+      "train_rows_sha256",
+      "val_rows_sha256",
+      "uco3d_release_sha256",
+      "loader_sha256",
+      "loss_report_sha256",
+      "config",
+      "effective_epochs",
+      "torch",
+      "device",
+      "amp",
+      "gpu",
+      "file_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/report.json",
+    "sha256": "f5c10d3aaaf07095f223d1dcce882acb34a64390a6d03c191c0854313a1f5908",
+    "scalars": {
+      "status": "mechanical_mvs_train_v1_complete",
+      "synthetic": false,
+      "completed_epochs": 3,
+      "planned_epochs": 3,
+      "optimizer_steps": 5058,
+      "empty_microbatches": 0,
+      "overflows": 0,
+      "total_trainable_parameters": 40241,
+      "best_epoch": 3,
+      "beats_uniform_baseline": true,
+      "improved_over_initial": true,
+      "training_performed": true,
+      "pretrained_weights_used": false,
+      "test_targets_loaded": false,
+      "skoltech_reference_targets_loaded": false,
+      "validation_targets_loaded": true,
+      "caveats": "Epoch-boundary resume only; interrupted pending directories retained. Pseudo-depth validation, macro triplet metrics on fixed target/prediction intersection, out-of-range targets included in primary metric; raw RMSE not comparable across scene scales. No calibrated metric accuracy. Equal-weight accepted microbatch accumulation. Best trained epoch selected by validation AbsRel; not a held-out test. No occlusion-aware geometry. CUDA not bitwise deterministic."
+    },
+    "keys": [
+      "status",
+      "synthetic",
+      "completed_epochs",
+      "planned_epochs",
+      "optimizer_steps",
+      "empty_microbatches",
+      "overflows",
+      "total_trainable_parameters",
+      "initial_validation",
+      "best_epoch",
+      "best_validation",
+      "best_checkpoint",
+      "last_validation",
+      "beats_uniform_baseline",
+      "improved_over_initial",
+      "training_performed",
+      "pretrained_weights_used",
+      "test_targets_loaded",
+      "skoltech_reference_targets_loaded",
+      "validation_targets_loaded",
+      "provenance",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_000/summary.json",
+    "sha256": "12b612fcad798039084cf5da332111fbbd848ab684d9af3720996fb9a60133af",
+    "scalars": {
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "elapsed_seconds": 472.12709399999585
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_001/summary.json",
+    "sha256": "f115cff8eef5785181f8275f88d0faa717d1678ea2cf00bf02c98c8d5f0d7ec3",
+    "scalars": {
+      "epoch": 1,
+      "optimizer_steps": 1686,
+      "elapsed_seconds": 5925.98983700003
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_002/summary.json",
+    "sha256": "ca4c3d28ed21dbfdb75e9db2b5c3dd803756d46525dd9fde574ca5845f8d5846",
+    "scalars": {
+      "epoch": 2,
+      "optimizer_steps": 3372,
+      "elapsed_seconds": 5895.205291499966
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_003/summary.json",
+    "sha256": "27e8be4a337ff6d51701de609f5bb0c5379d9d111f3c4badd2a579fe5d02c78d",
+    "scalars": {
+      "epoch": 3,
+      "optimizer_steps": 5058,
+      "elapsed_seconds": 6659.1033162999665
+    },
+    "keys": [
+      "epoch",
+      "optimizer_steps",
+      "training",
+      "validation",
+      "elapsed_seconds",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/trainer_smoke/20261203T133429_957611Z/report.json",
+    "sha256": "1a12d4e8542d5624a79a895863ffe4900cce93d9965109a93722295c7578b75a",
+    "scalars": {
+      "status": "mechanical_mvs_trainer_smoke_complete",
+      "device": "cuda",
+      "amp": true,
+      "total_trainable_parameters": 40241,
+      "optimizer_steps": 2,
+      "unique_train_triplets": 4,
+      "first_step_max_weight_change": 0.0003000497817993164,
+      "total_max_weight_change": 0.0006005167961120605,
+      "checkpoint_replay_max_parameter_difference": 1.4784745872020721e-06,
+      "checkpoint_replay_max_loss_difference": 0.0,
+      "checkpoint_replay_tolerance": 0.0001,
+      "checkpoint_resume_passed": true,
+      "training_performed": true,
+      "smoke_only": true,
+      "pretrained_weights_used": false,
+      "validation_or_test_targets_loaded": false,
+      "skoltech_reference_targets_loaded": false,
+      "caveats": "Two optimizer updates on the main trajectory, second update replayed for checkpoint verification. Equal weight per nonempty microbatch, not global pixel-weighted accumulation. Four fixed train triplets, not a learning or generalization benchmark. No full epoch, validation or LR tuning. CUDA replay tolerance is not a guarantee of bitwise determinism. Source geometry is not occlusion-aware. Smoke weights must not initialize formal experiments."
+    },
+    "keys": [
+      "status",
+      "device",
+      "amp",
+      "config",
+      "provenance",
+      "total_trainable_parameters",
+      "optimizer_steps",
+      "unique_train_triplets",
+      "windows",
+      "replayed_window",
+      "first_step_max_weight_change",
+      "total_max_weight_change",
+      "checkpoint_replay_max_parameter_difference",
+      "checkpoint_replay_max_loss_difference",
+      "checkpoint_replay_tolerance",
+      "checkpoint_sha256",
+      "checkpoint_resume_passed",
+      "training_performed",
+      "smoke_only",
+      "pretrained_weights_used",
+      "validation_or_test_targets_loaded",
+      "skoltech_reference_targets_loaded",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_tensor_audit_v1/config.json",
+    "sha256": "b496b070a5d774d412b3f505aeb4b22a7ff5d20b3ea3e19c31e348b7522c0202",
+    "scalars": {
+      "batch_size": 2,
+      "num_workers": 0,
+      "test_targets_loaded": false,
+      "val_targets_loaded": true
+    },
+    "keys": [
+      "variant",
+      "counts",
+      "sequence_counts",
+      "manifest_hashes",
+      "holdout_hashes",
+      "split_sha256",
+      "loader_sha256",
+      "runner_sha256",
+      "batch_size",
+      "num_workers",
+      "test_targets_loaded",
+      "val_targets_loaded",
+      "versions",
+      "metadata",
+      "media"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_tensor_audit_v1/report.json",
+    "sha256": "84fc58247f18633ae8fb7b0bd3a5d76b9f1a75b5e06ac5999b95fef69c4a3642",
+    "scalars": {
+      "status": "complete_tensor_audit",
+      "expected_samples": 4218,
+      "audited_samples": 4218,
+      "sequences_expected": 325,
+      "resumed_sequences": 0,
+      "total_batches": 2204,
+      "low_coverage_count": 46,
+      "test_targets_loaded": false,
+      "training_performed": false,
+      "caveats": "Technical tensor audit, not training or independent accuracy. Test input-only; validation target-empty cases retained and reported. H2 provisional. Pseudo-depth not metric ground truth. Sequence IDs and exact video checks do not prove physical-object independence. Low coverage retained. Failed sequences excluded from audit success totals, never removed from manifests. Resume verifies configuration and checkpoint identities; media signatures are size/mtime, not full content hashes."
+    },
+    "keys": [
+      "status",
+      "variant",
+      "config_sha256",
+      "loader_sha256",
+      "expected_samples",
+      "audited_samples",
+      "sequences_expected",
+      "resumed_sequences",
+      "split_stats",
+      "total_batches",
+      "failed_sequences",
+      "low_coverage_count",
+      "test_targets_loaded",
+      "training_performed",
+      "output_hashes",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/mechanical_mvs_uco3d_release_v1/release.json",
+    "sha256": "8d70fba1a7c45fd4ee60d1a5412c715e7e6004f6d5228b89905df3c0e0c8036e",
+    "scalars": {
+      "status": "frozen_uco3d_technical_release",
+      "checkpoints_verified": 325,
+      "caveats": "No image/depth decoding, no Test depth access, no training. Media size/mtime not content identity; optional SHA256 records current bytes only. No independent metric accuracy or physical-object deduplication."
+    },
+    "keys": [
+      "status",
+      "created_utc",
+      "variants",
+      "audit_summary",
+      "checkpoints_verified",
+      "documentation_sha256",
+      "file_sha256",
+      "media_signatures",
+      "media_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/acquisition_v1/core_plus_validation/config.json",
+    "sha256": "876bc3061ebad004b507d7684494d25620350ac0b3aadc02b43d303cc947e944",
+    "scalars": {
+      "include_validation_scans": true,
+      "reserve_bytes": 21474836480,
+      "margin_bytes": 536870912
+    },
+    "keys": [
+      "selection_sha256",
+      "plan_sha256",
+      "include_validation_scans",
+      "expected",
+      "runner_sha256",
+      "reserve_bytes",
+      "margin_bytes",
+      "reader"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/acquisition_v1/core_plus_validation/report.json",
+    "sha256": "b541ccbc71ff52a04d25d9bfed2d2039bc487c1cbdcd1573cbc36cbf0a08ba08",
+    "scalars": {
+      "status": "complete_selected_acquisition",
+      "scenes": 20,
+      "files_verified": 4131,
+      "new_files_this_run": 4050,
+      "archives_without_new_files": 1,
+      "bytes_on_disk": 14089486358,
+      "range_requested_bytes_this_run": 13875316262,
+      "free_disk_bytes": 49893990400,
+      "reserve_bytes": 21474836480,
+      "full_core_acquisition_complete": true,
+      "optional_validation_acquired": true,
+      "calibration_geometry_validated": false,
+      "reference_geometry_validated": false,
+      "reference_media_decoded": false,
+      "training_performed": false,
+      "caveats": "CRC and SHA256 verify acquisition bytes, not camera geometry or reference accuracy. SHA256 for newly acquired bytes is a local baseline, not an official checksum. References downloaded separately, not decoded or used for model inputs. Uncheckpointed existing files recovered against ZIP CRC/size. No uCO3D writes, no full ZIP download."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "selection_sha256",
+      "plan_sha256",
+      "scenes",
+      "files_verified",
+      "new_files_this_run",
+      "archives_without_new_files",
+      "files_by_modality",
+      "files_by_role",
+      "bytes_on_disk",
+      "range_requested_bytes_this_run",
+      "free_disk_bytes",
+      "reserve_bytes",
+      "full_core_acquisition_complete",
+      "optional_validation_acquired",
+      "calibration_geometry_validated",
+      "reference_geometry_validated",
+      "reference_media_decoded",
+      "training_performed",
+      "files",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/config.json",
+    "sha256": "9558119554701528cc4abf2a39f63bd105b5ebd5e6bf21a768cef0d810f1de6f",
+    "scalars": {
+      "neighbors": 3,
+      "margin_per_side": 0.15,
+      "min_margin_px": 32,
+      "reference_media_read": false
+    },
+    "keys": [
+      "anchor_config_sha256",
+      "anchor_report_sha256",
+      "anchor_hashes",
+      "camera_audit_sha256",
+      "scenes",
+      "working_size",
+      "neighbors",
+      "margin_per_side",
+      "min_margin_px",
+      "gate",
+      "opencv",
+      "numpy",
+      "runner_sha256",
+      "propagation_source_sha256",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/loo_report.json",
+    "sha256": "b9128700e344325bdaf66465e6021a53efe39fa72e944139118ebb24aff3992d",
+    "scalars": {
+      "status": "batch_loo_complete",
+      "scenes_processed": 19,
+      "anchors_verified": 114,
+      "scenes_gate_passed": 6,
+      "reference_media_read": false,
+      "auto_masks_approved": 0,
+      "caveats": "Six within-scene holdouts; manual masks are proxies, not independent truth. No reference media; official poses may be scanner-refined. All new masks require review."
+    },
+    "keys": [
+      "status",
+      "scenes_processed",
+      "anchors_verified",
+      "scenes_gate_passed",
+      "scenes_gate_failed",
+      "config_sha256",
+      "reference_media_read",
+      "auto_masks_approved",
+      "caveats",
+      "scenes"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/report.json",
+    "sha256": "e59826ac49bb03cabb9b998605c11627cd9a3eddb2f0fb2d0dba7babb9842858",
+    "scalars": {
+      "status": "batch_propagation_candidates_complete",
+      "scenes_processed": 19,
+      "anchors_verified": 114,
+      "scenes_gate_passed": 6,
+      "reference_media_read": false,
+      "auto_masks_approved": 0,
+      "caveats": "Six within-scene holdouts; manual masks are proxies, not independent truth. No reference media; official poses may be scanner-refined. All new masks require review.",
+      "new_views_processed": 564,
+      "new_candidates": 564,
+      "new_flagged": 285
+    },
+    "keys": [
+      "status",
+      "scenes_processed",
+      "anchors_verified",
+      "scenes_gate_passed",
+      "scenes_gate_failed",
+      "config_sha256",
+      "reference_media_read",
+      "auto_masks_approved",
+      "caveats",
+      "scenes",
+      "new_views_processed",
+      "new_candidates",
+      "new_flagged"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_anchor_review_v1/config.json",
+    "sha256": "343d00b2f1cef124158a72234fc36ab09542b6c87fb43470b015c79a8b074ebf",
+    "scalars": {
+      "anchors_per_scene": 6,
+      "reference_media_read": false
+    },
+    "keys": [
+      "working_size",
+      "scenes",
+      "plan",
+      "anchors_per_scene",
+      "camera_audit_sha256",
+      "hybrid_config_sha256",
+      "hybrid_report_sha256",
+      "sprinkler_manifest_sha256",
+      "source_sha256",
+      "opencv",
+      "numpy",
+      "reference_media_read",
+      "method"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_anchor_review_v1/report.json",
+    "sha256": "26c5f2f1679a478e74a631933ac3acaf5bb1441371ea662660731893cd6bbf53",
+    "scalars": {
+      "status": "anchor_review_complete",
+      "anchors_planned": 114,
+      "recorded": 114,
+      "mask_accepted": 114,
+      "roi_only": 0,
+      "unresolved": 0,
+      "remaining": 0,
+      "scenes_ready_for_loo": 19,
+      "reference_media_read": false,
+      "caveats": "Six anchors are a starting point. Human RGB masks are not independent ground truth. No new propagation or automatic approval performed."
+    },
+    "keys": [
+      "status",
+      "anchors_planned",
+      "recorded",
+      "mask_accepted",
+      "roi_only",
+      "unresolved",
+      "remaining",
+      "scenes_ready_for_loo",
+      "scenes",
+      "rows",
+      "config_sha256",
+      "reference_media_read",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/annotation_report.json",
+    "sha256": "ace8eb3e9db346ce984c98c8ba77a35d5435b7aef68b804ef2d9a65df9bf9730",
+    "scalars": {
+      "status": "fresh_annotations_recorded",
+      "planned": 28,
+      "recorded": 28,
+      "accepted": 28,
+      "roi_only": 0,
+      "unresolved": 0,
+      "reference_media_read": false
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "planned",
+      "recorded",
+      "accepted",
+      "roi_only",
+      "unresolved",
+      "reference_media_read",
+      "rows"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/config.json",
+    "sha256": "3a8eb986d88be0f8b926ed6c3aa956c5b69d6e9c0e962ccc5ef3996e5acbe9e2",
+    "scalars": {
+      "reference_media_read": false
+    },
+    "keys": [
+      "runner_sha256",
+      "v1_report_sha256",
+      "v2_report_sha256",
+      "anchor_config_sha256",
+      "anchor_report_sha256",
+      "camera_audit_sha256",
+      "camera_hashes",
+      "working_size",
+      "plan",
+      "gate",
+      "reference_media_read",
+      "excluded_views",
+      "selection",
+      "opencv",
+      "numpy"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/report.json",
+    "sha256": "51198a0b73664ecf66037d020bce52cb92ff1420ea4d31fdfc57e59af547c30d",
+    "scalars": {
+      "status": "fresh_holdout_checks_complete",
+      "scenes_processed": 14,
+      "views_recorded": 28,
+      "valid_comparisons": 28,
+      "scenes_gate_passed": 13,
+      "auto_masks_approved": 0,
+      "new_full_scene_candidates": 0,
+      "reference_media_read": false,
+      "caveats": "Two same-scene fresh holdouts per scene, not independent scenes or scanner truth. Human RGB masks are approximate. No tuning or source changes. A pass permits candidate generation, not automatic mask approval."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "annotation_report_sha256",
+      "scenes_processed",
+      "views_recorded",
+      "valid_comparisons",
+      "scenes_gate_passed",
+      "scenes_gate_failed",
+      "v2_scenes_ready_for_candidate_generation",
+      "auto_masks_approved",
+      "new_full_scene_candidates",
+      "reference_media_read",
+      "caveats",
+      "scenes"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/config.json",
+    "sha256": "1b603d3c36e4b956ac626f176d7a2e1c95d89be630d9425db022bce0398f08d0",
+    "scalars": {
+      "margin_per_side": 0.3,
+      "min_pad": 96,
+      "reference_media_read": false
+    },
+    "keys": [
+      "runner_sha256",
+      "source_sha256",
+      "camera_audit_sha256",
+      "working_size",
+      "native_size",
+      "review_scenes",
+      "margin_per_side",
+      "min_pad",
+      "reference_media_read",
+      "opencv",
+      "numpy"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/report.json",
+    "sha256": "2a5bc1558687f59989a585a348feecb618c60cae62c5fc7cac02d31ed6878350",
+    "scalars": {
+      "status": "frozen_skoltech3d_rgb_foreground_preparation",
+      "scenes": 20,
+      "views": 2000,
+      "archived_manual_masks": 46,
+      "strict_silhouette_constraints": 0,
+      "reference_media_read": false,
+      "geometry_validated": false,
+      "training_performed": false,
+      "caveats": "Crops reviewed for visible object coverage, not pixel-level silhouette accuracy. Automatic masks remain advisory candidates. ROI is not a visibility or depth label. Preserve full RGB; official poses may be scanner-refined."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "manifest_sha256",
+      "scenes",
+      "views",
+      "foreground_modes",
+      "mask_origins",
+      "crop_origins",
+      "archived_manual_masks",
+      "strict_silhouette_constraints",
+      "reference_media_read",
+      "geometry_validated",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_review_v1/config.json",
+    "sha256": "e6dcfd87f14fe4e954a7d5c2d28cb9bd008d2a400959686ce1770bceb681d846",
+    "scalars": {
+      "reference_media_read": false,
+      "crop_margin_per_side": 0.1,
+      "crop_min_margin": 16
+    },
+    "keys": [
+      "source_sha256",
+      "working_size",
+      "scenes",
+      "views",
+      "method",
+      "camera_audit_sha256",
+      "reference_media_read",
+      "opencv",
+      "numpy",
+      "crop_margin_per_side",
+      "crop_min_margin"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_review_v1/report.json",
+    "sha256": "29444209e7b06470b0da04f3579d44e8185f9fb7b6d8c02e25a09afa66debda1",
+    "scalars": {
+      "status": "foreground_review_partial",
+      "views_recorded": 20,
+      "mask_accepted": 20,
+      "roi_only": 0,
+      "unresolved": 0,
+      "remaining_unreviewed": 380,
+      "reference_media_read": false,
+      "points_3d_filtered": false,
+      "depth_ranges_generated": false,
+      "caveats": "Human RGB review, not independent ground truth. ROI-only and unresolved views have no approved silhouette. No scanner or training data changed."
+    },
+    "keys": [
+      "status",
+      "views_recorded",
+      "mask_accepted",
+      "roi_only",
+      "unresolved",
+      "remaining_unreviewed",
+      "reference_media_read",
+      "points_3d_filtered",
+      "depth_ranges_generated",
+      "rows",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/config.json",
+    "sha256": "284c1c03496d5bbe25bf4f8c9e894e6358ed7094450c561e6b72d64089603401",
+    "scalars": {
+      "margin_per_side": 0.3,
+      "min_margin_px": 96,
+      "reference_media_read": false
+    },
+    "keys": [
+      "runner_sha256",
+      "source_sha256",
+      "camera_audit_sha256",
+      "working_size",
+      "scenes",
+      "plan",
+      "margin_per_side",
+      "min_margin_px",
+      "opencv",
+      "numpy",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/preparation_report.json",
+    "sha256": "0ad42c9281375fc7d8a4949b053e5ee9521dc048d1a791691822388b935642a9",
+    "scalars": {
+      "status": "roi_fallback_prepared",
+      "scenes_processed": 7,
+      "views_prepared": 700,
+      "manual_masks_preserved": 46,
+      "new_masks": 0,
+      "sheets": 28,
+      "reference_media_read": false
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "scenes_processed",
+      "views_prepared",
+      "manual_masks_preserved",
+      "new_masks",
+      "sheets",
+      "reference_media_read",
+      "scenes"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/report.json",
+    "sha256": "0e259a5c8e8a069c0d9c269857332f7d6327a2863ea3495abbe242bd103d4adf",
+    "scalars": {
+      "status": "roi_fallback_review_complete",
+      "scenes_reviewed": 7,
+      "views_ready": 700,
+      "roi_visual_review_scenes": 7,
+      "full_frame_fallback_scenes": 0,
+      "manual_masks_preserved": 46,
+      "strict_silhouette_constraints": 0,
+      "reference_media_read": false,
+      "caveats": "Contact sheet review only; no exact silhouettes. Full RGB retained. ROI not a depth or visibility label. Official camera poses may be scanner-refined."
+    },
+    "keys": [
+      "status",
+      "scenes_reviewed",
+      "views_ready",
+      "roi_visual_review_scenes",
+      "full_frame_fallback_scenes",
+      "manual_masks_preserved",
+      "strict_silhouette_constraints",
+      "reference_media_read",
+      "manifest_sha256",
+      "config_sha256",
+      "scenes",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_v2_candidates_v1/config.json",
+    "sha256": "9099c13f671b863ffb7b6dccb79c813ff7341af5afb2ef2ee01316a63575ebbf",
+    "scalars": {
+      "reference_media_read": false
+    },
+    "keys": [
+      "runner_sha256",
+      "fresh_config_sha256",
+      "fresh_report_sha256",
+      "annotation_report_sha256",
+      "v2_config_sha256",
+      "v2_runner_sha256",
+      "camera_audit_sha256",
+      "plans",
+      "manual_hashes",
+      "params",
+      "working_size",
+      "opencv",
+      "numpy",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/foreground_v2_candidates_v1/report.json",
+    "sha256": "1fb3b723af967f03b1712d2b29bcd0e39b4befa65c442b96d07e405dc0e93198",
+    "scalars": {
+      "status": "v2_candidate_generation_complete",
+      "scenes_processed": 7,
+      "views_processed": 644,
+      "new_candidates": 644,
+      "flagged": 266,
+      "no_candidate": 0,
+      "manual_anchors_preserved": 42,
+      "fresh_annotations_preserved": 14,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "caveats": "Same locked V2; six original anchors only. Two fresh masks excluded from propagation and retained separately. All new masks require RGB review; heuristic flags are not accuracy. No source changes."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "scenes_processed",
+      "views_processed",
+      "new_candidates",
+      "flagged",
+      "no_candidate",
+      "manual_anchors_preserved",
+      "fresh_annotations_preserved",
+      "auto_masks_approved",
+      "reference_media_read",
+      "caveats",
+      "scenes"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/input_camera_audit_v1/config.json",
+    "sha256": "e355fa20fe64ec1bbfb9699fdf482afdd54ce51f6db5e8e12e34165c33add492",
+    "scalars": {
+      "quaternion_norm_tolerance": 0.0001,
+      "rotation_tolerance": 1e-10,
+      "synthetic_reprojection_tolerance_px": 1e-08,
+      "reference_media_read": false
+    },
+    "keys": [
+      "source_sha256",
+      "expected",
+      "image_size",
+      "convention",
+      "quaternion_norm_tolerance",
+      "rotation_tolerance",
+      "synthetic_reprojection_tolerance_px",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/input_camera_audit_v1/report.json",
+    "sha256": "f206cfd49da842549d777e6da3c919764430f1b867939592e9961dd84ecde1c4",
+    "scalars": {
+      "status": "complete_input_camera_audit",
+      "scenes_expected": 20,
+      "scenes_complete": 20,
+      "views_expected": 2000,
+      "views_passed": 2000,
+      "input_files_expected": 2021,
+      "quaternion_norm_error_max": 5.690870752417254e-08,
+      "rotation_orthogonality_error_max": 4.440892098500626e-16,
+      "synthetic_reprojection_max_px": 1.5215304380612038e-12,
+      "pixel_shift_error_max_px": 4.547473508864641e-13,
+      "reference_media_read": false,
+      "metric_calibration_validated": false,
+      "sparse_sfm_available": false,
+      "training_performed": false,
+      "free_disk_bytes": 49057558528,
+      "caveats": "Checks acquired input bytes, PNG decoding, pose syntax, rotation algebra and synthetic reprojection only. No measured RGB correspondences or scanner validation; official poses may be scanner-refined. Empty POINTS2D records are not a sparse reconstruction. No reference media accessed; no uCO3D changes. Dark/bright fractions are global descriptive samples only."
+    },
+    "keys": [
+      "status",
+      "scenes_expected",
+      "scenes_complete",
+      "views_expected",
+      "views_passed",
+      "input_files_expected",
+      "K_colmap",
+      "K_cv",
+      "quaternion_norm_error_max",
+      "rotation_orthogonality_error_max",
+      "synthetic_reprojection_max_px",
+      "pixel_shift_error_max_px",
+      "scenes",
+      "errors",
+      "reference_media_read",
+      "metric_calibration_validated",
+      "sparse_sfm_available",
+      "training_performed",
+      "free_disk_bytes",
+      "output_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/mvs_input_freeze_v1/release.json",
+    "sha256": "452e53f969260693a9fef953fdc33bf19e187d24e3dd12dcb2d7a1e55af6d5f7",
+    "scalars": {
+      "status": "frozen_skoltech3d_mvs_inputs",
+      "triplets": 2000,
+      "scenes": 20,
+      "views_per_triplet": 3,
+      "depth_hypotheses": 32,
+      "verified_input_files": 2021,
+      "reference_media_read": false,
+      "training_performed": false
+    },
+    "keys": [
+      "status",
+      "triplets",
+      "scenes",
+      "views_per_triplet",
+      "depth_hypotheses",
+      "verified_input_files",
+      "reference_media_read",
+      "training_performed",
+      "runner_sha256",
+      "sources_sha256",
+      "plan_manifest_sha256",
+      "policy"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/mvs_triplets_ranges_v1/config.json",
+    "sha256": "24f7dfde735ad66ccc830406467569801bd57cc24622a60c9ec2902a631f81bf",
+    "scalars": {
+      "reference_media_read": false,
+      "nbv_subset_safe": false
+    },
+    "keys": [
+      "runner_sha256",
+      "sparse_config_sha256",
+      "sparse_report_sha256",
+      "foreground_manifest_sha256",
+      "foreground_config_sha256",
+      "camera_audit_sha256",
+      "scenes",
+      "params",
+      "working_size",
+      "numpy",
+      "reference_media_read",
+      "nbv_subset_safe"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/mvs_triplets_ranges_v1/report.json",
+    "sha256": "4aabeb063260dd70f15d831888df76b0c1bcc01b58a003794de852efcd83fe41",
+    "scalars": {
+      "status": "mvs_triplets_and_depth_ranges_complete",
+      "scenes_processed": 20,
+      "triplets": 2000,
+      "views_per_triplet": 3,
+      "depth_hypotheses": 32,
+      "reference_media_read": false,
+      "metric_calibration_validated": false,
+      "training_performed": false,
+      "nbv_subset_safe": false,
+      "caveats": "One triplet per reference. Full-sequence tracks and scene prior are not NBV subset-safe. Scene projections are not visibility. Depth intervals are candidate search bounds in camera units, not validated metric or dense surface coverage. ROI may contain background; masks are advisory. Supplied poses may be scanner refined."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "manifest_sha256",
+      "scenes_processed",
+      "triplets",
+      "views_per_triplet",
+      "depth_hypotheses",
+      "summary",
+      "scene_receipt_sha256",
+      "scenes",
+      "reference_media_read",
+      "metric_calibration_validated",
+      "training_performed",
+      "nbv_subset_safe",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/pilot_v1/report.json",
+    "sha256": "9ecfed2745763c2bc011e811a271d270d6be29b4950dbc1c4181f3312082f9e3",
+    "scalars": {
+      "status": "pilot_input_complete",
+      "rgb_decoded": 60,
+      "pose_files": 20,
+      "intrinsics_files": 1,
+      "files_verified": 81,
+      "new_files": 81,
+      "bytes_on_disk": 220612352,
+      "range_requested_bytes": 225012332,
+      "reference_files_downloaded": 0,
+      "calibration_geometry_validated": false,
+      "free_disk_bytes": 59350151168,
+      "caveats": "RGB-only visual pilot, not final scene selection, camera or metric validation. CRC checks match inventoried archive members; local SHA256 records acquired bytes. No reference geometry/depth read. No uCO3D changes. No model tuning on these scenes."
+    },
+    "keys": [
+      "status",
+      "commit",
+      "light",
+      "scenes",
+      "views",
+      "rgb_decoded",
+      "pose_files",
+      "intrinsics_files",
+      "files_verified",
+      "new_files",
+      "bytes_on_disk",
+      "range_requested_bytes",
+      "reference_files_downloaded",
+      "calibration_geometry_validated",
+      "free_disk_bytes",
+      "inventory_hashes",
+      "preview_files",
+      "rgb_shapes",
+      "files",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/reference_depth_audit_v1/config.json",
+    "sha256": "e4fadb800b254b018d614df64712954c698cb1532e2b8c90e309a8aa06b4606e",
+    "scalars": {
+      "views": 2000
+    },
+    "keys": [
+      "input_freeze_sha256",
+      "runner_sha256",
+      "policy",
+      "views",
+      "working_native_size",
+      "numpy"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/reference_depth_audit_v1/report.json",
+    "sha256": "2e8958f2697bd8f25dda33dc55522db2cdee0cb7cddc77ddb0926d1a5b9205ee",
+    "scalars": {
+      "status": "reference_depth_coverage_audit_complete",
+      "depth_maps_verified": 2000,
+      "reference_media_read": true,
+      "meshes_read": false,
+      "metric_calibration_validated": false,
+      "training_performed": false,
+      "inputs_modified": false,
+      "caveats": "Raw numeric comparisons assume identical units and axial depth; mesh/pose consistency still to check. Reference valid pixels not filtered by RGB masks. Coverage is not MVS prediction accuracy. No reference-based input tuning."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "input_freeze_sha256",
+      "depth_maps_verified",
+      "reference_media_read",
+      "meshes_read",
+      "metric_calibration_validated",
+      "training_performed",
+      "inputs_modified",
+      "summary",
+      "by_range_origin",
+      "scenes",
+      "scene_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/reference_geometry_audit_v1/config.json",
+    "sha256": "41ad6469fab229c3f106917d996262125a8642713b43ad1c9be76e5595c42b39",
+    "scalars": {
+      "samples_per_view": 4096,
+      "reference_only": true,
+      "fit_scale": false
+    },
+    "keys": [
+      "runner_sha256",
+      "input_freeze_sha256",
+      "depth_report_sha256",
+      "camera_report_sha256",
+      "views",
+      "samples_per_view",
+      "gate",
+      "open3d",
+      "numpy",
+      "reference_only",
+      "fit_scale"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/reference_geometry_audit_v1/report.json",
+    "sha256": "582fc477a42f9acaa227ec8158579febda77d133883e9411585ce9fb344dc7ec",
+    "scalars": {
+      "status": "reference_geometry_consistency_audit_complete",
+      "ply_files_verified": 110,
+      "scenes": 20,
+      "sampled_views": 100,
+      "sampled_rays": 409600,
+      "rays_hitting_mesh": 409600,
+      "sampled_views_passed": 100,
+      "reference_media_read": true,
+      "mesh_depth_pose_consistency_sampled": true,
+      "metric_calibration_validated": false,
+      "inputs_modified": false,
+      "training_performed": false,
+      "caveats": "Raw axial Z compared to cleaned mesh in supplied world units, no fitted scale. Sampled agreement is internal consistency, not independent metric calibration. Occluding and validation meshes structurally checked only, not accuracy or occlusion evaluation. Reference masks may remove occluded surfaces. No reference-derived input tuning."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "input_freeze_sha256",
+      "ply_files_verified",
+      "ply_modalities",
+      "scenes",
+      "sampled_views",
+      "sampled_rays",
+      "rays_hitting_mesh",
+      "sampled_views_passed",
+      "scenes_with_warnings",
+      "scene_sha256",
+      "reference_media_read",
+      "mesh_depth_pose_consistency_sampled",
+      "metric_calibration_validated",
+      "inputs_modified",
+      "training_performed",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/skoltech3d_dataloader_smoke_v1/report.json",
+    "sha256": "d3c9f787ad64fb4c118d44dc22ee9b59ee3104c3df1765dbf53d1f5b0e1a9215",
+    "scalars": {
+      "status": "skoltech3d_dataloader_smoke_complete",
+      "samples": 60,
+      "scenes": 20,
+      "batch_size": 2,
+      "num_workers": 0,
+      "depth_hypotheses": 32,
+      "input_only_reference_media_read": false,
+      "explicit_evaluation_targets_loaded": true,
+      "training_performed": false,
+      "metric_calibration_validated": false,
+      "nbv_subset_safe": false,
+      "caveats": "Smoke only. Letterbox and nearest center sampling; reference valid pixels not intersected with advisory masks or depth range. ROI-only foreground equals image support, not object truth. No training or tuning."
+    },
+    "keys": [
+      "status",
+      "runner_sha256",
+      "source_hashes",
+      "samples",
+      "scenes",
+      "batch_size",
+      "num_workers",
+      "image_size",
+      "depth_hypotheses",
+      "stats",
+      "per_scene",
+      "input_only_reference_media_read",
+      "explicit_evaluation_targets_loaded",
+      "training_performed",
+      "metric_calibration_validated",
+      "nbv_subset_safe",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/skoltech3d_release_v1/release.json",
+    "sha256": "f8fe50aa2de99b264094f22301637f6222f13df072874a7231692899e45dfd36",
+    "scalars": {
+      "status": "frozen_skoltech3d_technical_release",
+      "scenes": 20,
+      "samples": 2000,
+      "views_per_triplet": 3,
+      "depth_hypotheses": 32,
+      "training_samples": 0,
+      "checkpoints_verified": 20,
+      "media_files": 4131,
+      "media_hashes_verified_at_freeze": 4131,
+      "reference_media_read_at_freeze": true,
+      "reference_media_decoded_at_freeze": false,
+      "training_performed": false,
+      "metric_calibration_validated": false,
+      "nbv_subset_safe": false,
+      "caveats": "Technical release only; full-sequence preprocessing; supplied poses may be scanner-refined. Hashes local baseline, no independent metric calibration, no external-reference-based tuning."
+    },
+    "keys": [
+      "status",
+      "role",
+      "scenes",
+      "samples",
+      "views_per_triplet",
+      "image_size",
+      "depth_hypotheses",
+      "training_samples",
+      "checkpoints_verified",
+      "media_files",
+      "media_hashes_verified_at_freeze",
+      "media_modalities",
+      "media_inventory",
+      "file_sha256",
+      "documentation_sha256",
+      "tensor_audit_summary",
+      "reference_media_read_at_freeze",
+      "reference_media_decoded_at_freeze",
+      "training_performed",
+      "metric_calibration_validated",
+      "nbv_subset_safe",
+      "source_hashes",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/skoltech3d_tensor_audit_v1/config.json",
+    "sha256": "df6a7757e2452c0850b062a50d02135f5361f52cfb256429e4e838f424be2ea2",
+    "scalars": {
+      "samples": 2000,
+      "batch_size": 2,
+      "num_workers": 0,
+      "depth_hypotheses": 32,
+      "torch": "2.14.1+cu130"
+    },
+    "keys": [
+      "runner_sha256",
+      "loader_sha256",
+      "source_hashes",
+      "smoke_report_sha256",
+      "scenes",
+      "samples",
+      "batch_size",
+      "num_workers",
+      "image_size",
+      "depth_hypotheses",
+      "torch",
+      "numpy",
+      "opencv",
+      "role",
+      "target_filter"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/skoltech3d_tensor_audit_v1/report.json",
+    "sha256": "4d1860c193aa266a600459c9590365e74faef95a2da55304219995982f3e27fd",
+    "scalars": {
+      "status": "skoltech3d_full_tensor_audit_complete",
+      "scenes": 20,
+      "samples": 2000,
+      "input_checks": 2000,
+      "target_checks": 2000,
+      "batches": 1000,
+      "range_coverage": 0.9997122315230897,
+      "outside_advisory_fraction": 0.00669043167033006,
+      "smoke_reproduced": true,
+      "input_only_reference_media_read": false,
+      "explicit_evaluation_targets_loaded": true,
+      "training_performed": false,
+      "metric_calibration_validated": false,
+      "nbv_subset_safe": false,
+      "caveats": "Audit at network resolution. Valid targets are not censored by masks/ranges. Per-scene checkpoints reused on resume; --verify checks receipts and metadata, not all media bytes again. Supplied poses may be scanner-refined. No input or target tuning."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "loader_sha256",
+      "source_hashes",
+      "scenes",
+      "samples",
+      "input_checks",
+      "target_checks",
+      "batches",
+      "stats",
+      "range_coverage",
+      "outside_advisory_fraction",
+      "smoke_reproduced",
+      "smoke_stats",
+      "by_range_origin",
+      "by_foreground_mode",
+      "scene_receipt_sha256",
+      "per_scene",
+      "input_only_reference_media_read",
+      "explicit_evaluation_targets_loaded",
+      "training_performed",
+      "metric_calibration_validated",
+      "nbv_subset_safe",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sparse_tracks_v1/config.json",
+    "sha256": "e8bd6f087d01de68594bf4d126e12a495c1a147f74f477247bbd1c9e6101d7bf",
+    "scalars": {
+      "reference_media_read": false
+    },
+    "keys": [
+      "runner_sha256",
+      "pilot_runner_sha256",
+      "foreground_manifest_sha256",
+      "foreground_config_sha256",
+      "camera_audit_sha256",
+      "working_size",
+      "scenes",
+      "params",
+      "opencv",
+      "numpy",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sparse_tracks_v1/report.json",
+    "sha256": "f6ec150c6e9c4873518834325660ae7b6fb53829950927935af23df5fc890df7",
+    "scalars": {
+      "status": "complete_sparse_tracks",
+      "scenes_processed": 20,
+      "views_processed": 2000,
+      "views_with_tracks": 2000,
+      "pairwise_triangulations": 696687,
+      "tracks": 83493,
+      "tracks_3plus": 38495,
+      "observations": 478144,
+      "advisory_supported_tracks": 50214,
+      "reference_media_read": false,
+      "depth_ranges_generated": false,
+      "metric_calibration_validated": false,
+      "training_performed": false,
+      "caveats": "Supplied poses may be scanner refined. Tracks are distinct feature tracks, not guaranteed unique physical points. ROI features can include background; mask labels are advisory, never a hard exclusion. Accepted reprojection is not independent accuracy. No visibility inferred for unobserved views."
+    },
+    "keys": [
+      "status",
+      "config_sha256",
+      "scenes_processed",
+      "views_processed",
+      "views_with_tracks",
+      "pairwise_triangulations",
+      "tracks",
+      "tracks_3plus",
+      "observations",
+      "advisory_supported_tracks",
+      "reference_media_read",
+      "depth_ranges_generated",
+      "metric_calibration_validated",
+      "training_performed",
+      "scene_receipt_sha256",
+      "scenes",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sprinkler_cleanup_v1/report.json",
+    "sha256": "77c934adf928e526c82d90a7ab34b33b8c12a15a3b53c819c522281b6d46536d",
+    "scalars": {
+      "status": "targeted_cleanup_candidates_complete",
+      "views": 100,
+      "manual_anchors": 20,
+      "automatic_candidates": 80,
+      "corrected_candidates": 3,
+      "auto_masks_approved": 0,
+      "reference_media_read": false,
+      "caveats": "Targeted cleanup only; automatic masks not independently validated. Border contact is not proof of truncation. No source mask modified."
+    },
+    "keys": [
+      "status",
+      "views",
+      "manual_anchors",
+      "automatic_candidates",
+      "corrected_candidates",
+      "fixes",
+      "border_views",
+      "candidate_border_views",
+      "auto_masks_approved",
+      "reference_media_read",
+      "source_config_sha256",
+      "source_report_sha256",
+      "manifest_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sprinkler_foreground_release_v1/report.json",
+    "sha256": "5bdd60ad6f6f8d6db30c83a2379cffde972df8a96bd86304bd25caf76dbf8e2b",
+    "scalars": {
+      "status": "frozen_rgb_foreground_scene",
+      "masks_verified": 100,
+      "reference_media_read": false,
+      "geometry_validated": false,
+      "training_performed": false,
+      "caveats": "Visual review is not pixel-level ground truth. Border contact is not confirmed truncation. Masks must not erase RGB or serve as strict geometric constraints."
+    },
+    "keys": [
+      "status",
+      "scene",
+      "masks_verified",
+      "origins",
+      "border_contact_views",
+      "reference_media_read",
+      "geometry_validated",
+      "training_performed",
+      "source_manifest_sha256",
+      "source_cleanup_report_sha256",
+      "manifest_sha256",
+      "runner_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sprinkler_propagation_v1/config.json",
+    "sha256": "e5b918750ffaf3e3de9e0a005408c690650f429ef00b1cd4b0a8598838835c92",
+    "scalars": {
+      "neighbors": 3,
+      "margin_per_side": 0.15,
+      "min_margin_px": 32,
+      "reference_media_read": false
+    },
+    "keys": [
+      "scene",
+      "anchors",
+      "working_size",
+      "neighbors",
+      "margin_per_side",
+      "min_margin_px",
+      "gate",
+      "review_config_sha256",
+      "anchor_hashes",
+      "camera_audit_sha256",
+      "hybrid_report_sha256",
+      "runner_sha256",
+      "opencv",
+      "reference_media_read"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/sprinkler_propagation_v1/report.json",
+    "sha256": "bf8f54e3152d8997fdebbaa8aa78b4673d77fadb6bf14508f501133b2c508c73",
+    "scalars": {
+      "status": "propagation_candidates_complete",
+      "anchors_verified": 20,
+      "loo_views": 20,
+      "loo_iou_median": 0.9994140488113449,
+      "loo_iou_min": 0.95269703662584,
+      "loo_coverage_min": 0.9527307946706983,
+      "gate_passed": true,
+      "new_views_processed": 80,
+      "new_candidates": 80,
+      "new_flagged": 32,
+      "new_auto_approved": 0,
+      "reference_media_read": false,
+      "caveats": "Same-scene leave-one-out against human RGB masks, not independent ground truth. Official poses may be scanner-refined. New masks require visual review; no old masks changed."
+    },
+    "keys": [
+      "status",
+      "anchors_verified",
+      "loo_views",
+      "loo_iou_median",
+      "loo_iou_min",
+      "loo_coverage_min",
+      "gate_passed",
+      "new_views_processed",
+      "new_candidates",
+      "new_flagged",
+      "new_auto_approved",
+      "reference_media_read",
+      "config_sha256",
+      "loo",
+      "new",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/skoltech3d_preflight_v1/zip_inventory_v1/report.json",
+    "sha256": "6818942149aef7e613b2aa6cc01aec951394806508dc624811e1b9ad613ac15e",
+    "scalars": {
+      "status": "inventory_complete",
+      "archives_expected": 25,
+      "archives_read": 25,
+      "all_members": 40407,
+      "directory_requested_bytes": 6066013,
+      "free_disk_bytes": 59573788672,
+      "proposed_reserve_bytes": 21474836480,
+      "core_fits_with_reserve": true,
+      "core_plus_optional_fits_with_reserve": true,
+      "caveats": "Central-directory metadata only; no member decoded, CRC not yet verified. Compressed member sizes exclude HTTP/local header overhead; extracted sizes exclude filesystem overhead. Optional validation scans not expected for all scenes. No automatic download or scene selection. ETag/Last-Modified not a content SHA256. Proposed 20 GiB reserve is adjustable, not a guarantee of training storage."
+    },
+    "keys": [
+      "status",
+      "commit",
+      "source_inventory_sha256",
+      "light_candidate",
+      "archives_expected",
+      "archives_read",
+      "all_members",
+      "directory_requested_bytes",
+      "core",
+      "optional_validation",
+      "core_by_modality",
+      "free_disk_bytes",
+      "proposed_reserve_bytes",
+      "core_fits_with_reserve",
+      "core_plus_optional_fits_with_reserve",
+      "missing",
+      "errors",
+      "archives",
+      "per_scene",
+      "caveats",
+      "csv_sha256"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/audit_53_v1/config.json",
+    "sha256": "b380c30ccc721d88e9920f1d3b6894650d01d20b5d9f1aeb6a3a7f1119313d94",
+    "scalars": {
+      "include_extra_bolt": true
+    },
+    "keys": [
+      "frozen_hashes",
+      "preflight_sha256",
+      "sources",
+      "metadata",
+      "media",
+      "candidate_ids",
+      "blocked",
+      "metadata_differences",
+      "include_extra_bolt",
+      "sampling"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/audit_53_v1/report.json",
+    "sha256": "c24cff830729c4c6d0a78aaeebf2641ac107efe5fb137f63f64d0cda9bc245a2",
+    "scalars": {
+      "status": "review_required",
+      "candidates": 53,
+      "audited": 1,
+      "frames_tested": 17,
+      "frames_ok": 17,
+      "pairs_tested": 24,
+      "pairs_support_ge_100": 0,
+      "median_sequence_overlap": 0.6403562653562653,
+      "debug_metadata_exact": 0,
+      "caveats": "Original raw sampled V3 triage; no metric ground truth. C is review, not deletion. Exact SQL value equality is conservative, not physical-object deduplication. A/B are candidates only; H2 triplet/range audit and domain relevance review still required. Frozen splits unchanged; no original media modified."
+    },
+    "keys": [
+      "status",
+      "candidates",
+      "audited",
+      "blocked",
+      "technical_errors",
+      "frames_tested",
+      "frames_ok",
+      "pairs_tested",
+      "pairs_support_ge_100",
+      "median_sequence_abs_rel",
+      "median_sequence_overlap",
+      "debug_metadata_exact",
+      "tier_counts",
+      "sequence_ids",
+      "primary_category_AB",
+      "other_category_AB",
+      "extra_bolt",
+      "config_sha256",
+      "triage_csv_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/audit_53_v2/config.json",
+    "sha256": "aefe2253746db723714405c29fefb2e69d7dca998c0b5724adeb8abe700230ff",
+    "scalars": {
+      "include_extra_bolt": true
+    },
+    "keys": [
+      "frozen_hashes",
+      "preflight_sha256",
+      "sources",
+      "metadata",
+      "media",
+      "candidate_ids",
+      "blocked",
+      "metadata_differences",
+      "include_extra_bolt",
+      "metadata_policy",
+      "sampling"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/audit_53_v2/report.json",
+    "sha256": "a31baf9d15e9cee692c04516ea623d47d404b47ae47f6be5e9c9f80200f4d1da",
+    "scalars": {
+      "status": "complete_provisional_triage",
+      "candidates": 53,
+      "audited": 53,
+      "frames_tested": 901,
+      "frames_ok": 901,
+      "pairs_tested": 1272,
+      "pairs_support_ge_100": 1215,
+      "median_sequence_abs_rel": 0.024241611349490516,
+      "median_sequence_overlap": 0.9296517115108403,
+      "debug_metadata_exact": 0,
+      "debug_metadata_video_mode_compatible": 52,
+      "caveats": "Original raw sampled V3 triage; no metric ground truth. C is review, not deletion. Only three unused per-frame paths may differ under the documented video/HDF5 rule; all other compared fields are exact. No physical-object deduplication. A/B are candidates only; H2 triplet/range audit and domain relevance review still required. Frozen splits unchanged; no original media modified."
+    },
+    "keys": [
+      "status",
+      "candidates",
+      "audited",
+      "blocked",
+      "technical_errors",
+      "frames_tested",
+      "frames_ok",
+      "pairs_tested",
+      "pairs_support_ge_100",
+      "median_sequence_abs_rel",
+      "median_sequence_overlap",
+      "debug_metadata_exact",
+      "debug_metadata_video_mode_compatible",
+      "allowed_path_difference_counts",
+      "tier_counts",
+      "sequence_ids",
+      "primary_category_AB",
+      "other_category_AB",
+      "extra_bolt",
+      "config_sha256",
+      "triage_csv_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/depth_ranges_v1/config.json",
+    "sha256": "c00ff6029e09ad213218700c06b41911a369060add95f4d4b71e9b74fe216c56",
+    "scalars": {
+      "planes": 32
+    },
+    "keys": [
+      "index_sha256",
+      "index_config_sha256",
+      "index_report_sha256",
+      "checkpoint_sha256",
+      "frozen_hashes",
+      "media",
+      "metadata",
+      "sources",
+      "sampling",
+      "planes",
+      "thresholds",
+      "policy"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/depth_ranges_v1/report.json",
+    "sha256": "d57d2df6d496848cb0a40c5f0b9b46bd61c3374eb1a41373b0a6afcc2334c476",
+    "scalars": {
+      "status": "complete_candidate_ranges",
+      "triplets": 677,
+      "ranges_available": 677,
+      "evaluated": 677,
+      "median_weighted_coverage": 1.0,
+      "median_valid_coverage": 1.0,
+      "ranges_with_coverage_ge_95pct": 661,
+      "ranges_with_coverage_ge_99pct": 652,
+      "median_relative_range_width": 0.6732583824332429,
+      "median_linear_nearest_rel_p95": 0.011555614384966582,
+      "median_inverse_nearest_rel_p95": 0.009377691883849024,
+      "caveats": "No merge or holdout processing. H2 provisional. Full-sequence aligned sparse SfM and masks required at inference; silhouette overlap is not visibility. Target coverage is diagnostic, not metric ground truth. Low coverage never widens bounds. Unavailable ranges and zero covered confidence require explicit review before merge.",
+      "sequences": 51,
+      "resumed": 0
+    },
+    "keys": [
+      "status",
+      "triplets",
+      "ranges_available",
+      "evaluated",
+      "range_modes",
+      "median_weighted_coverage",
+      "median_valid_coverage",
+      "ranges_with_coverage_ge_95pct",
+      "ranges_with_coverage_ge_99pct",
+      "median_relative_range_width",
+      "median_linear_nearest_rel_p95",
+      "median_inverse_nearest_rel_p95",
+      "errors",
+      "thresholds",
+      "caveats",
+      "sequences",
+      "resumed",
+      "sampling",
+      "config_sha256",
+      "index_sha256",
+      "unavailable",
+      "zero_covered_confidence",
+      "by_domain",
+      "ranges_csv_sha256"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/mvs_index_v1/config.json",
+    "sha256": "73244ef142ac653e145c664edc674fded44ad4968294706f284b37e08e99355f",
+    "scalars": {
+      "stride": 10,
+      "min_source_angle": 2.0
+    },
+    "keys": [
+      "frozen_hashes",
+      "audit_report_sha256",
+      "audit_config_sha256",
+      "triage_sha256",
+      "audit_checkpoint_sha256",
+      "upstream_sources",
+      "audit_sources",
+      "runner_sha256",
+      "metadata",
+      "media",
+      "candidate_ids",
+      "stride",
+      "offsets",
+      "min_source_angle",
+      "policy"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_debug_extension_v1/mvs_index_v1/report.json",
+    "sha256": "51962eb83ea56f19c623edcd0efdbfe83a9a0dea3f4a7dc0ffcbdafb380f6988",
+    "scalars": {
+      "status": "complete_candidate_index",
+      "candidates": 52,
+      "fully_loaded_sequences": 52,
+      "resumed": 0,
+      "frames_expected": 2028,
+      "frames_loaded": 2028,
+      "anchors": 884,
+      "accepted_triplets": 677,
+      "provisional_triplets_excluded": 0,
+      "sequences_with_triplets": 51,
+      "median_confidence_fraction": 0.8722388059701492,
+      "caveats": "Training candidates only. H2 provisional; pseudo-depth selection; no SfM intervals yet. Category membership not proof of physical rigidity or usefulness. No physical-object deduplication. Original train/val/test untouched; no merge."
+    },
+    "keys": [
+      "status",
+      "candidates",
+      "fully_loaded_sequences",
+      "resumed",
+      "frames_expected",
+      "frames_loaded",
+      "anchors",
+      "accepted_triplets",
+      "provisional_triplets_excluded",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "failed_sequences",
+      "errors",
+      "rejected_anchor_reasons",
+      "by_tier",
+      "by_domain",
+      "median_confidence_fraction",
+      "config_sha256",
+      "triplets_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_depth_ranges_train_v1/config.json",
+    "sha256": "863f3c9a9dbff882da33d5fdb66791ce62356d8abfa2f1f7f84e71c4fdf9036a",
+    "scalars": {},
+    "keys": [
+      "index_sha256",
+      "split_sha256",
+      "provenance_sha256",
+      "development_estimator_sha256",
+      "runner_sha256",
+      "upstream",
+      "sampling",
+      "thresholds"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_depth_ranges_train_v1/report_all_train.json",
+    "sha256": "bfde8f7f04b2b9ab4dafdfd762f16ba5a3bbf0b4db1752011bd233cf79d59dc3",
+    "scalars": {
+      "status": "complete",
+      "triplets": 2695,
+      "ranges_available": 2695,
+      "evaluated": 2695,
+      "median_weighted_coverage": 1.0,
+      "median_valid_coverage": 1.0,
+      "ranges_with_coverage_ge_95pct": 2665,
+      "ranges_with_coverage_ge_99pct": 2612,
+      "median_relative_range_width": 0.5237971907733425,
+      "median_linear_nearest_rel_p95": 0.008536219792397853,
+      "median_inverse_nearest_rel_p95": 0.007863442238712695,
+      "caveats": "Train V2 only. H2 provisional. SfM and masks required at inference. Full-sequence sparse SfM. Pseudo-depth coverage is diagnostic, not independent GT. Nearest-plane error conditional on covered pixels. No target-derived bounds. No validation/test processed. Low coverage is reported, not used to widen individual intervals or remove rows.",
+      "sequences": 218,
+      "unavailable_ranges": 0
+    },
+    "keys": [
+      "status",
+      "triplets",
+      "ranges_available",
+      "evaluated",
+      "range_modes",
+      "median_weighted_coverage",
+      "median_valid_coverage",
+      "ranges_with_coverage_ge_95pct",
+      "ranges_with_coverage_ge_99pct",
+      "median_relative_range_width",
+      "median_linear_nearest_rel_p95",
+      "median_inverse_nearest_rel_p95",
+      "errors",
+      "thresholds",
+      "caveats",
+      "sequences",
+      "sampling",
+      "unavailable_ranges",
+      "failed_sequences",
+      "index_sha256",
+      "split_sha256",
+      "config_sha256",
+      "ranges_csv_sha256"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v1/config.json",
+    "sha256": "6d75424445e9fd4f0f3da04956b1d0e4568254d0c092025e4d5d7b0019ed686b",
+    "scalars": {},
+    "keys": [
+      "rule",
+      "split_sha256",
+      "train_index_sha256",
+      "train_range_sha256",
+      "runner_sha256",
+      "range_estimator_sha256",
+      "upstream"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v1/development/report.json",
+    "sha256": "f0bf7275caae052d5603dc3e62561906c166f989c96b47877ca32a0e98d07199",
+    "scalars": {
+      "status": "complete",
+      "sequences": 10,
+      "sequences_with_triplets": 10,
+      "anchors": 170,
+      "accepted_triplets": 153,
+      "frames_expected": 390,
+      "frames_loaded": 390,
+      "caveats": "Input-only selection. No pseudo-depth or depth masks loaded. Sparse silhouette overlap is not measured visibility. H2 crop convention provisional. Full-sequence SfM required. Prior dataset triage used pseudo-depth; not a completely blind sample. No metric accuracy or training claim. Report rejected anchors when evaluating.",
+      "median_min_sparse_overlap": 0.9099471628761774,
+      "median_relative_range_width": 0.7456589937881264
+    },
+    "keys": [
+      "status",
+      "split",
+      "sequences",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "frames_expected",
+      "frames_loaded",
+      "errors",
+      "config_sha256",
+      "triplets_sha256",
+      "caveats",
+      "median_min_sparse_overlap",
+      "median_relative_range_width"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v1/test/report.json",
+    "sha256": "7266e8bc8b1ce9e8d5560a32a93b84d1786cede695a7168dfae693493f58757b",
+    "scalars": {
+      "status": "incomplete_retry_required",
+      "sequences": 28,
+      "sequences_with_triplets": 28,
+      "anchors": 475,
+      "accepted_triplets": 397,
+      "frames_expected": 1090,
+      "frames_loaded": 1087,
+      "caveats": "Input-only selection. No pseudo-depth or depth masks loaded. Sparse silhouette overlap is not measured visibility. H2 crop convention provisional. Full-sequence SfM required. Prior dataset triage used pseudo-depth; not a completely blind sample. No metric accuracy or training claim. Report rejected anchors when evaluating.",
+      "median_min_sparse_overlap": 0.9395107590944137,
+      "median_relative_range_width": 0.5795009916284372
+    },
+    "keys": [
+      "status",
+      "split",
+      "sequences",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "frames_expected",
+      "frames_loaded",
+      "errors",
+      "config_sha256",
+      "triplets_sha256",
+      "caveats",
+      "median_min_sparse_overlap",
+      "median_relative_range_width"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v1/val/report.json",
+    "sha256": "322f7d296f6a77649789be6eb3eefb9209f0ad48e564a98bcadb4757d37d1359",
+    "scalars": {
+      "status": "complete",
+      "sequences": 28,
+      "sequences_with_triplets": 28,
+      "anchors": 476,
+      "accepted_triplets": 449,
+      "frames_expected": 1092,
+      "frames_loaded": 1092,
+      "caveats": "Input-only selection. No pseudo-depth or depth masks loaded. Sparse silhouette overlap is not measured visibility. H2 crop convention provisional. Full-sequence SfM required. Prior dataset triage used pseudo-depth; not a completely blind sample. No metric accuracy or training claim. Report rejected anchors when evaluating.",
+      "median_min_sparse_overlap": 0.9351434034416826,
+      "median_relative_range_width": 0.6270610442242993
+    },
+    "keys": [
+      "status",
+      "split",
+      "sequences",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "frames_expected",
+      "frames_loaded",
+      "errors",
+      "config_sha256",
+      "triplets_sha256",
+      "caveats",
+      "median_min_sparse_overlap",
+      "median_relative_range_width"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v2/test/provenance.json",
+    "sha256": "d72c304cc752b4e1b6d9a5e640ac2b2db46c0e1598d4e0474b145c0440420436",
+    "scalars": {},
+    "keys": [
+      "source_sha256",
+      "finalizer_sha256",
+      "validation"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_eval_index_v2/test/report.json",
+    "sha256": "95f79b84fa1b027cf4a51f5df808e02b936443762e4a8f501a1c268378b27ce2",
+    "scalars": {
+      "status": "complete_with_documented_frame_exclusions",
+      "sequences": 28,
+      "sequences_with_triplets": 28,
+      "anchors": 475,
+      "accepted_triplets": 397,
+      "frames_expected": 1090,
+      "frames_loaded": 1087,
+      "caveats": "Input-only selection. No pseudo-depth or depth masks loaded. Sparse silhouette overlap is not measured visibility. H2 crop convention provisional. Full-sequence SfM required. Prior dataset triage used pseudo-depth; not a completely blind sample. No metric accuracy or training claim. Report rejected anchors when evaluating. Three views confirmed unusable; original anchors and all 397 accepted triplets retained without reselection. Exclusions are not proof of physical object absence.",
+      "median_min_sparse_overlap": 0.9395107590944137,
+      "median_relative_range_width": 0.5795009916284372,
+      "frames_originally_scheduled": 1090,
+      "frames_excluded": 3,
+      "frames_eligible": 1087,
+      "selection_unchanged": true,
+      "anchors_excluded_as_reference": 2,
+      "original_anchor_denominator": 475
+    },
+    "keys": [
+      "status",
+      "split",
+      "sequences",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "frames_expected",
+      "frames_loaded",
+      "errors",
+      "config_sha256",
+      "triplets_sha256",
+      "caveats",
+      "median_min_sparse_overlap",
+      "median_relative_range_width",
+      "original_errors",
+      "frames_originally_scheduled",
+      "frames_excluded",
+      "frames_eligible",
+      "excluded_frames",
+      "selection_unchanged",
+      "anchors_excluded_as_reference",
+      "original_anchor_denominator"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_extended_v1/report.json",
+    "sha256": "5074d7195e1952b034fabfd2753f574e17b4147d1cd03b7a0957e2616206c0e2",
+    "scalars": {
+      "status": "complete_frozen_training_manifests",
+      "validation_triplets": 449,
+      "test_triplets": 397,
+      "all_triplets_extended": 4218,
+      "low_coverage_retained": 46,
+      "caveats": "Manifest freeze only; no tensor or model validation. Low coverage kept exactly as in base policy; use confidence times in-range mask. No target-derived bounds. H2 and pseudo-depth provisional. ID separation and prior exact RGB duplicate checks do not prove physical-object deduplication. No holdout targets loaded. No media copied. Base and holdouts unchanged."
+    },
+    "keys": [
+      "status",
+      "variants",
+      "debug",
+      "validation_triplets",
+      "test_triplets",
+      "all_triplets_extended",
+      "low_coverage_retained",
+      "mouse",
+      "zero_triplet_debug",
+      "review_extra",
+      "input_hashes",
+      "input_hash_modes",
+      "base_range_config_file_sha256",
+      "output_hashes",
+      "runner_sha256",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_index_v1/config.json",
+    "sha256": "2a0af104b5b0143abe17f0d0addb5198019f682feeae7f590a4f121d35c096d1",
+    "scalars": {
+      "stride": 10,
+      "min_source_angle": 2.0,
+      "metadata_size": 13426892800,
+      "metadata_mtime_ns": 1796031781173953600
+    },
+    "keys": [
+      "split_digest",
+      "stride",
+      "offsets",
+      "min_source_angle",
+      "sources",
+      "metadata_size",
+      "metadata_mtime_ns"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_index_v1/report_all_train.json",
+    "sha256": "dc5d46f3361f37ab3217f8ca092df07616fc81a3a0019b3e42ef9f7016063e33",
+    "scalars": {
+      "status": "incomplete_retry_required",
+      "requested_sequences": 222,
+      "fully_loaded_sequences": 221,
+      "sequences_with_triplets": 217,
+      "frames_expected": 8688,
+      "frames_loaded": 8687,
+      "anchors": 3789,
+      "accepted_triplets": 2693,
+      "median_confidence_fraction": 0.9013439522150324,
+      "caveats": "Pseudo-depth-selected training triplets only. No validation/test processing, depth ranges or calibrated confidence. H2 provisional. No tensors cached; reproduce masks later using same functions."
+    },
+    "keys": [
+      "status",
+      "requested_sequences",
+      "fully_loaded_sequences",
+      "sequences_with_triplets",
+      "frames_expected",
+      "frames_loaded",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "median_confidence_fraction",
+      "zero_triplet_sequences",
+      "failed_sequences",
+      "by_tier",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_index_v1/report_development.json",
+    "sha256": "5daf4b9ab0d9bb35b7cc31bc51f1155bde1a3611a210a30bf2238b60576e341e",
+    "scalars": {
+      "status": "complete",
+      "requested_sequences": 10,
+      "fully_loaded_sequences": 10,
+      "sequences_with_triplets": 10,
+      "frames_expected": 392,
+      "frames_loaded": 392,
+      "anchors": 171,
+      "accepted_triplets": 107,
+      "median_confidence_fraction": 0.9235939507759218,
+      "caveats": "Pseudo-depth-selected training triplets only. No validation/test processing, depth ranges or calibrated confidence. H2 provisional. No tensors cached; reproduce masks later using same functions."
+    },
+    "keys": [
+      "status",
+      "requested_sequences",
+      "fully_loaded_sequences",
+      "sequences_with_triplets",
+      "frames_expected",
+      "frames_loaded",
+      "anchors",
+      "accepted_triplets",
+      "rejected_anchor_reasons",
+      "median_confidence_fraction",
+      "zero_triplet_sequences",
+      "failed_sequences",
+      "by_tier",
+      "caveats"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_index_v2/provenance.json",
+    "sha256": "1176c507e362a6bbc881c5d8738c94f03f69e89ae9e74dba88b7d816f01798c8",
+    "scalars": {},
+    "keys": [
+      "v1_config",
+      "v1_csv_sha256",
+      "split_sha256",
+      "diagnostic_sha256",
+      "finalizer_sha256",
+      "checkpoint_sha256"
+    ]
+  },
+  {
+    "path": "outputs/uco3d_mvs_train_index_v2/report_all_train.json",
+    "sha256": "fd5ce06194c5cb5644aec85c4f804bc7840a44cc6f2cbed03e1c698e936571a7",
+    "scalars": {
+      "status": "complete_with_documented_frame_exclusion",
+      "requested_sequences": 222,
+      "fully_processed_sequences": 222,
+      "frames_originally_scheduled": 8688,
+      "frames_excluded": 1,
+      "frames_eligible": 8687,
+      "frames_loaded": 8687,
+      "anchors_original": 3789,
+      "anchors_excluded": 1,
+      "accepted_triplets": 2695,
+      "preserved_v1_triplets": 2693,
+      "recovered_triplets": 2,
+      "sequences_with_triplets": 218,
+      "median_confidence_fraction": 0.9011299435028248,
+      "caveats": "V1 verified against recorded configuration, not recomputed. H2 provisional; pseudo-depth selection; no holdout indexing or depth ranges."
+    },
+    "keys": [
+      "status",
+      "requested_sequences",
+      "fully_processed_sequences",
+      "frames_originally_scheduled",
+      "frames_excluded",
+      "frames_eligible",
+      "frames_loaded",
+      "anchors_original",
+      "anchors_excluded",
+      "accepted_triplets",
+      "preserved_v1_triplets",
+      "recovered_triplets",
+      "sequences_with_triplets",
+      "zero_triplet_sequences",
+      "median_confidence_fraction",
+      "by_tier",
+      "excluded_frames",
+      "caveats"
+    ]
+  }
+]

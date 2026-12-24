@@ -1,0 +1,49 @@
+{
+  "epoch": 0,
+  "optimizer_steps": 0,
+  "training": null,
+  "validation": {
+    "model": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5767264,
+      "absrel": 0.12975808676006073,
+      "rmse_relative": 0.15622668695548161,
+      "delta_125": 0.8470899899359356
+    },
+    "uniform": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5767264,
+      "absrel": 0.12780550985702013,
+      "rmse_relative": 0.1531465912511363,
+      "delta_125": 0.8513939311051919
+    },
+    "model_in_range": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5741179,
+      "absrel": 0.12839918703814862,
+      "rmse_relative": 0.15385653863175608,
+      "delta_125": 0.8495076530975665
+    },
+    "uniform_in_range": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5741179,
+      "absrel": 0.12641111395701418,
+      "rmse_relative": 0.15066038198109102,
+      "delta_125": 0.8538765233333798
+    },
+    "target_pixels": 5834872,
+    "prediction_target_pixels": 5767264,
+    "coverage": 0.9884131134324797,
+    "in_range_target_pixels": 5806515,
+    "in_range_prediction_pixels": 5741179,
+    "empty_target_samples": 0,
+    "empty_intersection_samples": 0,
+    "support_sha256": "99a4501ef29b40b899e86d3f0bb41a0ba79d7c75358e545e55ece927943ead7c"
+  },
+  "elapsed_seconds": 472.12709399999585,
+  "checkpoint_sha256": "1624ffb3f5e2babce17ef2216cda0c33f8f5a76c935bd302cb86811cafd6d2d6"
+}

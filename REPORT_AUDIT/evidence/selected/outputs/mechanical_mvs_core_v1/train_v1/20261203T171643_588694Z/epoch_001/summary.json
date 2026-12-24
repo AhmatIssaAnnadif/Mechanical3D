@@ -1,0 +1,80 @@
+{
+  "epoch": 1,
+  "optimizer_steps": 1686,
+  "training": {
+    "windows": 1686,
+    "accepted": 3372,
+    "empty": 0,
+    "overflows": 0,
+    "updates": 1686,
+    "target_pixels": 34570841,
+    "supervised_pixels": 34457276,
+    "peak_cuda_allocated_bytes": 257970176,
+    "peak_cuda_reserved_bytes": 291504128,
+    "mean_accepted_microbatch_loss": 0.027697956893943287,
+    "terms": {
+      "supervised": {
+        "numerator": 627314.5292868614,
+        "denominator": 28550990.0,
+        "count": 34457276,
+        "pooled_loss": 0.0219717259992337
+      },
+      "geometry": {
+        "numerator": 834466.2935004234,
+        "denominator": 15857495.0,
+        "count": 15857495,
+        "pooled_loss": 0.052622831884886194
+      },
+      "smoothness": {
+        "numerator": 172499.5176706314,
+        "denominator": 17088087.0,
+        "count": 17088087,
+        "pooled_loss": 0.010094723749395202
+      }
+    }
+  },
+  "validation": {
+    "model": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5767264,
+      "absrel": 0.07350053734986021,
+      "rmse_relative": 0.10470079470807468,
+      "delta_125": 0.9417271624733609
+    },
+    "uniform": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5767264,
+      "absrel": 0.12780550985702013,
+      "rmse_relative": 0.1531465912511363,
+      "delta_125": 0.8513939311051919
+    },
+    "model_in_range": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5741179,
+      "absrel": 0.07234329104113758,
+      "rmse_relative": 0.10248637937555485,
+      "delta_125": 0.944061300320789
+    },
+    "uniform_in_range": {
+      "samples": 449,
+      "nonempty_samples": 449,
+      "valid_predictions": 5741179,
+      "absrel": 0.12641111395701418,
+      "rmse_relative": 0.15066038198109102,
+      "delta_125": 0.8538765233333798
+    },
+    "target_pixels": 5834872,
+    "prediction_target_pixels": 5767264,
+    "coverage": 0.9884131134324797,
+    "in_range_target_pixels": 5806515,
+    "in_range_prediction_pixels": 5741179,
+    "empty_target_samples": 0,
+    "empty_intersection_samples": 0,
+    "support_sha256": "99a4501ef29b40b899e86d3f0bb41a0ba79d7c75358e545e55ece927943ead7c"
+  },
+  "elapsed_seconds": 5925.98983700003,
+  "checkpoint_sha256": "bc9610535a50d6caf6673ac96946286ab32c7abfc08175e509b3bad6732da811"
+}

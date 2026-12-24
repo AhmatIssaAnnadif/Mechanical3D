@@ -1,0 +1,91 @@
+{
+  "status": "plane_sweep_real_input_smoke_complete",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "module_sha256": "07e9302b9a52de7f250db27edb44d4369778769a79174508672b8eeec21f409f",
+  "samples": [
+    {
+      "sample": "uco3d_train_base",
+      "shape": [
+        1,
+        3,
+        32,
+        48,
+        64
+      ],
+      "sources": [
+        {
+          "source": 1,
+          "valid_projections": 24653,
+          "total_projections": 98304,
+          "valid_fraction": 0.2507832845052083,
+          "gradient_l1": 73959.0
+        },
+        {
+          "source": 2,
+          "valid_projections": 22546,
+          "total_projections": 98304,
+          "valid_fraction": 0.22934977213541666,
+          "gradient_l1": 67638.0
+        }
+      ]
+    },
+    {
+      "sample": "uco3d_train_debug",
+      "shape": [
+        1,
+        3,
+        32,
+        48,
+        64
+      ],
+      "sources": [
+        {
+          "source": 1,
+          "valid_projections": 77955,
+          "total_projections": 98304,
+          "valid_fraction": 0.792999267578125,
+          "gradient_l1": 233865.0
+        },
+        {
+          "source": 2,
+          "valid_projections": 77197,
+          "total_projections": 98304,
+          "valid_fraction": 0.7852884928385416,
+          "gradient_l1": 231591.0
+        }
+      ]
+    },
+    {
+      "sample": "skoltech3d_input_only",
+      "shape": [
+        1,
+        3,
+        32,
+        48,
+        64
+      ],
+      "sources": [
+        {
+          "source": 1,
+          "valid_projections": 72882,
+          "total_projections": 98304,
+          "valid_fraction": 0.74139404296875,
+          "gradient_l1": 218646.0
+        },
+        {
+          "source": 2,
+          "valid_projections": 72970,
+          "total_projections": 98304,
+          "valid_fraction": 0.7422892252604166,
+          "gradient_l1": 218910.0
+        }
+      ]
+    }
+  ],
+  "skoltech_reference_targets_loaded": false,
+  "training_performed": false,
+  "caveats": "Three samples only; pooled RGB proxy, not learned features. uCO3D train loader reads pseudo-targets for its own checks; warp receives only explicit inputs. Validity is projection support, not visibility or depth accuracy. No model VRAM benchmark."
+}

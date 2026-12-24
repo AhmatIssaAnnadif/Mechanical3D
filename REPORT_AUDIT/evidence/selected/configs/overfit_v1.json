@@ -1,0 +1,7 @@
+{
+  "epochs": 40,
+  "evaluate_every": 5,
+  "min_supervised_reduction": 0.30,
+  "min_absrel_reduction": 0.15,
+  "trainer": {"lr": 0.0003, "weight_decay": 0.0001, "accumulation": 2, "clip_norm": 1.0, "lambda_geo": 0.1, "lambda_smooth": 0.01, "seed": 2026}
+}

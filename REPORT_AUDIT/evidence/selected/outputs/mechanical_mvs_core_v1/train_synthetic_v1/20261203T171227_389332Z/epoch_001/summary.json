@@ -1,0 +1,80 @@
+{
+  "epoch": 1,
+  "optimizer_steps": 2,
+  "training": {
+    "windows": 2,
+    "accepted": 4,
+    "empty": 0,
+    "overflows": 0,
+    "updates": 2,
+    "target_pixels": 4608,
+    "supervised_pixels": 4608,
+    "peak_cuda_allocated_bytes": 21639168,
+    "peak_cuda_reserved_bytes": 27262976,
+    "mean_accepted_microbatch_loss": 0.13507142663002014,
+    "terms": {
+      "supervised": {
+        "numerator": 582.3823394775391,
+        "denominator": 4608.0,
+        "count": 4608,
+        "pooled_loss": 0.12638505631022984
+      },
+      "geometry": {
+        "numerator": 42.5313138961792,
+        "denominator": 512.0,
+        "count": 512,
+        "pooled_loss": 0.083068972453475
+      },
+      "smoothness": {
+        "numerator": 19.277127265930176,
+        "denominator": 508.0,
+        "count": 508,
+        "pooled_loss": 0.03794710091718539
+      }
+    }
+  },
+  "validation": {
+    "model": {
+      "samples": 4,
+      "nonempty_samples": 4,
+      "valid_predictions": 4608,
+      "absrel": 0.14141430177527498,
+      "rmse_relative": 0.15568139848788087,
+      "delta_125": 0.7743055555555556
+    },
+    "uniform": {
+      "samples": 4,
+      "nonempty_samples": 4,
+      "valid_predictions": 4608,
+      "absrel": 0.1767752420663656,
+      "rmse_relative": 0.17677524206636563,
+      "delta_125": 0.75
+    },
+    "model_in_range": {
+      "samples": 4,
+      "nonempty_samples": 4,
+      "valid_predictions": 4608,
+      "absrel": 0.14141430177527498,
+      "rmse_relative": 0.15568139848788087,
+      "delta_125": 0.7743055555555556
+    },
+    "uniform_in_range": {
+      "samples": 4,
+      "nonempty_samples": 4,
+      "valid_predictions": 4608,
+      "absrel": 0.1767752420663656,
+      "rmse_relative": 0.17677524206636563,
+      "delta_125": 0.75
+    },
+    "target_pixels": 4608,
+    "prediction_target_pixels": 4608,
+    "coverage": 1.0,
+    "in_range_target_pixels": 4608,
+    "in_range_prediction_pixels": 4608,
+    "empty_target_samples": 0,
+    "empty_intersection_samples": 0,
+    "support_sha256": "2927908e7e41a19fe4dbf6fd96be6349a96240f95dc105cc6853ed526b793e2c"
+  },
+  "elapsed_seconds": 2.7028387000318617,
+  "checkpoint_sha256": "91443bd2e9b93d5d3c4afb9b606f573bb80949e13eea7950a83ffa37de2c86ee"
+}

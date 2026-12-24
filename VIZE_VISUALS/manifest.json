@@ -1,0 +1,730 @@
+[
+  {
+    "file": "01/motor_sequence_preview.png",
+    "source": "archive/asama1_20261203/files/outputs/motor_sequence_preview.png",
+    "title": "Moteur • sélection de vues",
+    "note": "Les vues couleur, la profondeur et le masque permettent de vérifier la visibilité de la pièce selon l’angle.",
+    "size": "1675 × 3284",
+    "sha256": "ff86bdbab0a79a9488ddf702b3c8d621bb7a8796d0315bc8fbe992126dc4e590"
+  },
+  {
+    "file": "01/large_sprinkler__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/large_sprinkler/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "large_sprinkler • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "75b3b898e3acd5ea6feda51c835a5372f2834c1e7bbe353ad77ecd12ddf48285"
+  },
+  {
+    "file": "01/steel_grater__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/steel_grater/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "steel_grater • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "0a842e74b06cb2337c2dd14cb00899e7144d9db50a1680f06fd35e1f743ee2db"
+  },
+  {
+    "file": "01/vintage_camera__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/vintage_camera/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "vintage_camera • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "5bb599eed4494479d5f0548f031d091ebac8aa89fa5f9c228451e6313ed2b1db"
+  },
+  {
+    "file": "01/white_box__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/white_box/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "white_box • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "6eb3039357602b7115a9341961253df152311370d20e72507a6af98f6d54a278"
+  },
+  {
+    "file": "01/crane_toy__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/crane_toy/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "crane_toy • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "c719e0eb87b5edbb273dd092667a6e55ac2dd401f6e56001c6ea5260c40deb99"
+  },
+  {
+    "file": "01/yellow_bike_wheel__0000.png",
+    "source": "data/raw/skoltech3d/inputs/dataset/yellow_bike_wheel/tis_right/rgb/undistorted/ambient@best/0000.png",
+    "title": "yellow_bike_wheel • vue 0",
+    "note": "Entrée Skoltech3D corrigée de la distorsion. Cette vue montre les détails de forme avant application du masque ou de la région d’intérêt.",
+    "size": "2368 × 1952",
+    "sha256": "49dd84a9c8160ca509c05fbac1e7fda989198c93d571425515205ffe1a274ad8"
+  },
+  {
+    "file": "02/1-4012-53743_100.png",
+    "source": "archive/asama1_20261203/files/outputs/uco3d_crop_previews_batch_10/1-4012-53743_100.png",
+    "title": "Séquence 1-4012-53743",
+    "note": "Vue 100 avant et après recadrage. La superposition verte permet de contrôler les limites du masque et le fond conservé.",
+    "size": "768 × 216",
+    "sha256": "cfef9c36af2dd73205cc8cba7a257cfc4aeb8216c71b72a3e124f052630f2c93"
+  },
+  {
+    "file": "02/138-69871-64483_100.png",
+    "source": "archive/asama1_20261203/files/outputs/uco3d_crop_previews_batch_10/138-69871-64483_100.png",
+    "title": "Séquence 138-69871-64483",
+    "note": "Vue 100 avant et après recadrage. La superposition verte permet de contrôler les limites du masque et le fond conservé.",
+    "size": "768 × 216",
+    "sha256": "d873c8e12221e55f5902ed12a7988bac8aba436d1f3fd9cb46c44847c90a831a"
+  },
+  {
+    "file": "02/29-10688-47792_100.png",
+    "source": "archive/asama1_20261203/files/outputs/uco3d_crop_previews_batch_10/29-10688-47792_100.png",
+    "title": "Séquence 29-10688-47792",
+    "note": "Vue 100 avant et après recadrage. La superposition verte permet de contrôler les limites du masque et le fond conservé.",
+    "size": "768 × 216",
+    "sha256": "6a3b4b034e4e01e9c39175f25fd175a93a864385190c2b0802da641b1cdffa34"
+  },
+  {
+    "file": "02/30-27501-43406_100.png",
+    "source": "archive/asama1_20261203/files/outputs/uco3d_crop_previews_batch_10/30-27501-43406_100.png",
+    "title": "Séquence 30-27501-43406",
+    "note": "Vue 100 avant et après recadrage. La superposition verte permet de contrôler les limites du masque et le fond conservé.",
+    "size": "768 × 216",
+    "sha256": "fe9728e54405bc145cc5ad5dd45d5ef629d7bb7f68e5de7cc7f57c6fc02279c6"
+  },
+  {
+    "file": "02/30-86692-33618_100.png",
+    "source": "archive/asama1_20261203/files/outputs/uco3d_crop_previews_batch_10/30-86692-33618_100.png",
+    "title": "Séquence 30-86692-33618",
+    "note": "Vue 100 avant et après recadrage. La superposition verte permet de contrôler les limites du masque et le fond conservé.",
+    "size": "768 × 216",
+    "sha256": "ebe621931412488a3ad1ddadec4e33ecf15d0e2e65ae4bcc457a277c59e980f7"
+  },
+  {
+    "file": "03/vintage_camera__comparison.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/predictions/vintage_camera/comparison.jpg",
+    "title": "vintage_camera • contrôle sur vues réservées",
+    "note": "Comparer les contours verts à la silhouette de l’objet pour repérer les débordements et les parties manquantes.",
+    "size": "592 × 536",
+    "sha256": "fb85b6d0e96ab4ed0d357d2872389136395f9b0b6c65d8fd07b2d75e4705d156"
+  },
+  {
+    "file": "03/vintage_camera__mask.png",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/scenes/vintage_camera/leave_one_out/0000/mask.png",
+    "title": "vintage_camera • masque de la vue 0",
+    "note": "Estimation par propagation en excluant la vue cible des ancrages. Le blanc désigne le premier plan estimé.",
+    "size": "1184 × 976",
+    "sha256": "2d033d4dd8c18f841ca005b96013640ee0c9f26483484427e2415e40b4ab56ab"
+  },
+  {
+    "file": "03/steel_grater__comparison.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/predictions/steel_grater/comparison.jpg",
+    "title": "steel_grater • contrôle sur vues réservées",
+    "note": "Comparer les contours verts à la silhouette de l’objet pour repérer les débordements et les parties manquantes.",
+    "size": "592 × 536",
+    "sha256": "b717d010ce2ccd6499e18c2f1d07df4150776b517373643b3461ddfecca17a8c"
+  },
+  {
+    "file": "03/steel_grater__mask.png",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/scenes/steel_grater/leave_one_out/0000/mask.png",
+    "title": "steel_grater • masque de la vue 0",
+    "note": "Estimation par propagation en excluant la vue cible des ancrages. Le blanc désigne le premier plan estimé.",
+    "size": "1184 × 976",
+    "sha256": "e98a056fa111242859848a8109a8d44c54cfe2ef2cae7d19e52d74f93537f82c"
+  },
+  {
+    "file": "03/white_box__comparison.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_fresh_holdout_v1/predictions/white_box/comparison.jpg",
+    "title": "white_box • contrôle sur vues réservées",
+    "note": "Comparer les contours verts à la silhouette de l’objet pour repérer les débordements et les parties manquantes.",
+    "size": "592 × 536",
+    "sha256": "3e7529ed8bb69af879bf1a8d383e84d9cc183d3e75307133861fead8f7caf45a"
+  },
+  {
+    "file": "03/white_box__mask.png",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_anchor_propagation_v1/scenes/white_box/leave_one_out/0000/mask.png",
+    "title": "white_box • masque de la vue 0",
+    "note": "Estimation par propagation en excluant la vue cible des ancrages. Le blanc désigne le premier plan estimé.",
+    "size": "1184 × 976",
+    "sha256": "2fc9d168b3e1a3700beda909fc0d85b8be161f9a74c174f6c9b2f15b3ce122ec"
+  },
+  {
+    "file": "04/motor_camera_trajectory.png",
+    "source": "archive/asama1_20261203/files/outputs/motor_camera_trajectory.png",
+    "title": "Trajectoire autour du moteur",
+    "note": "La ligne relie les positions de caméra dans l’ordre des vues représentées.",
+    "size": "1500 × 1200",
+    "sha256": "2ea5ed3825fc7c7142c93b2bed335b038223cdc60dfab6f9fcc33948dfd767ce"
+  },
+  {
+    "file": "04/motor_cameras_pointcloud.png",
+    "source": "archive/asama1_20261203/files/outputs/motor_cameras_pointcloud.png",
+    "title": "Caméras et nuage de points",
+    "note": "La position des caméras par rapport au nuage permet de contrôler la couverture spatiale.",
+    "size": "1412 × 1424",
+    "sha256": "43192fa84c35d678094a14fe766585b25cb5945d040397e0d63869b0cfe4ad0b"
+  },
+  {
+    "file": "04/selected_camera_positions_3d.png",
+    "source": "research/uco3d-analysis/results/outputs/view_diversity/selected_camera_positions_3d.png",
+    "title": "Diversité des vues • positions 3D",
+    "note": "La répartition des points de vue aide à repérer les vues proches et les angles complémentaires.",
+    "size": "1760 × 1280",
+    "sha256": "ab46d95458c1673fdc759ae560cb03cc6e156330ae6b5ec8b9f34eaa323df75f"
+  },
+  {
+    "file": "04/selected_view_matrices.png",
+    "source": "research/uco3d-analysis/results/outputs/view_diversity/selected_view_matrices.png",
+    "title": "Diversité des vues • matrices",
+    "note": "La répartition des points de vue aide à repérer les vues proches et les angles complémentaires.",
+    "size": "2400 × 960",
+    "sha256": "90195cd25a81e8f02959ba99cd33bf5b0af22635b4a73bda1e8441941174cc04"
+  },
+  {
+    "file": "05/gallery_01_01.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_01",
+    "title": "uCO3D Base • Référence · vue 15",
+    "note": "Vue cible du triplet MVS.",
+    "size": "256 × 192",
+    "sha256": "46ea2e3aa50f1614d5caa6a91419326d84dd31fea4089e22edf7ab6264043c22"
+  },
+  {
+    "file": "05/gallery_01_02.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_02",
+    "title": "uCO3D Base • Source 1 · vue 5",
+    "note": "Premier angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "b32678695e9b89cd2d2d8ddc983959373e339d57d1437d1d88e068119cca1933"
+  },
+  {
+    "file": "05/gallery_01_03.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_03",
+    "title": "uCO3D Base • Source 2 · vue 20",
+    "note": "Deuxième angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "5aa2fb11f19f6265e2ab8b24767439bc3117cb602c2491f92d23837c60d6f066"
+  },
+  {
+    "file": "05/gallery_01_04.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_04",
+    "title": "uCO3D Base • Premier plan",
+    "note": "Zone d’intérêt approximative, sans garantie sur les contours.",
+    "size": "256 × 192",
+    "sha256": "1144b43f1ba40334ae2095c31fd15c8d96508b8983f33f323872e50edfe95267"
+  },
+  {
+    "file": "05/gallery_01_05.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_05",
+    "title": "uCO3D Base • Support image",
+    "note": "Le blanc indique les pixels de l’image réelle et le noir les marges invalides.",
+    "size": "256 × 192",
+    "sha256": "3c00f7a0c306540eddc31919cd7c32bb609e90baeadd800b6124d442d7eb858e"
+  },
+  {
+    "file": "05/gallery_01_06.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_06",
+    "title": "uCO3D Base • Pseudo-profondeur",
+    "note": "Du bleu proche au jaune lointain. Le noir indique les valeurs invalides. Ce signal provient du jeu de données.",
+    "size": "256 × 192",
+    "sha256": "0d160a4b6564f47948643e601601bf2c6832c4293e0b192ce4fbbf6dd1222d6e"
+  },
+  {
+    "file": "05/gallery_01_07.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_01_07",
+    "title": "uCO3D Base • Pondération",
+    "note": "Poids des pixels de 0 (noir) à 1 (blanc), avec un niveau intermédiaire à 0,5.",
+    "size": "256 × 192",
+    "sha256": "6271e7366ec563f9f5a446afcacae66392eda40a4fb5b580e43afab0982fa2ef"
+  },
+  {
+    "file": "05/gallery_02_01.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_01",
+    "title": "uCO3D Debug • Référence · vue 15",
+    "note": "Vue cible du triplet MVS.",
+    "size": "256 × 192",
+    "sha256": "ef3ce3522f607a04feba36fdbb1f5573d77781c3180fc72de35a383ebb9e891f"
+  },
+  {
+    "file": "05/gallery_02_02.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_02",
+    "title": "uCO3D Debug • Source 1 · vue 10",
+    "note": "Premier angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "aabc2dfd6c4abe6669ba7f7c9757e87147f86e7538da6443f4b5e5121902b2c3"
+  },
+  {
+    "file": "05/gallery_02_03.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_03",
+    "title": "uCO3D Debug • Source 2 · vue 20",
+    "note": "Deuxième angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "e39f6b9104151594827cf6264de6845682ca271de1550e335e893b69b9083b62"
+  },
+  {
+    "file": "05/gallery_02_04.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_04",
+    "title": "uCO3D Debug • Premier plan",
+    "note": "Zone d’intérêt approximative, sans garantie sur les contours.",
+    "size": "256 × 192",
+    "sha256": "5e649044797c36a01e6ef267a1885060a69245bee203ab75e1da8dd2dfe42e02"
+  },
+  {
+    "file": "05/gallery_02_05.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_05",
+    "title": "uCO3D Debug • Support image",
+    "note": "Le blanc indique les pixels de l’image réelle et le noir les marges invalides.",
+    "size": "256 × 192",
+    "sha256": "37af5ac3bc887e4d6232fdc9f4956ae66a3116aa0724fbdc245c70a2f79d52b3"
+  },
+  {
+    "file": "05/gallery_02_06.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_06",
+    "title": "uCO3D Debug • Pseudo-profondeur",
+    "note": "Du bleu proche au jaune lointain. Le noir indique les valeurs invalides. Ce signal provient du jeu de données.",
+    "size": "256 × 192",
+    "sha256": "e3b54531942731329da9aa30eb7d8ac9d8113f44e384e571ac020997240390d9"
+  },
+  {
+    "file": "05/gallery_02_07.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_02_07",
+    "title": "uCO3D Debug • Pondération",
+    "note": "Poids des pixels de 0 (noir) à 1 (blanc), avec un niveau intermédiaire à 0,5.",
+    "size": "256 × 192",
+    "sha256": "a0eb882fd86767003926388da4f8928ded7653aacc62b9580f9e6dc3db992b89"
+  },
+  {
+    "file": "05/gallery_03_01.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_03_01",
+    "title": "steel_grater • Référence · vue 0",
+    "note": "Vue cible du triplet MVS.",
+    "size": "256 × 192",
+    "sha256": "b20bf1baa005d467c27ce5f69298be1c7b7b6af9b506bd3b687f0aa8e1f97e18"
+  },
+  {
+    "file": "05/gallery_03_02.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_03_02",
+    "title": "steel_grater • Source 1 · vue 1",
+    "note": "Premier angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "8e6bec45126c6c5777263a731cb697e92a62e74326bf79f0aa1d8e6b29c18bbc"
+  },
+  {
+    "file": "05/gallery_03_03.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_03_03",
+    "title": "steel_grater • Source 2 · vue 23",
+    "note": "Deuxième angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "e65046f1034474ff5d60eb5bdb122b9e0cfe0b8d09cb686569c5d0a554b2f60c"
+  },
+  {
+    "file": "05/gallery_03_04.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_03_04",
+    "title": "steel_grater • Premier plan",
+    "note": "Zone d’intérêt approximative, sans garantie sur les contours.",
+    "size": "256 × 192",
+    "sha256": "efa466dac046815b77a222a0d04c10277e460b18209375b34d0d38dfcc378295"
+  },
+  {
+    "file": "05/gallery_03_05.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_03_05",
+    "title": "steel_grater • Support image",
+    "note": "Le blanc indique les pixels de l’image réelle et le noir les marges invalides.",
+    "size": "256 × 192",
+    "sha256": "95956f5026dfb91ddfa7accd50ed4f445045d822036006cfdd9c42e423a46ae0"
+  },
+  {
+    "file": "05/gallery_04_01.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_04_01",
+    "title": "vintage_camera • Référence · vue 0",
+    "note": "Vue cible du triplet MVS.",
+    "size": "256 × 192",
+    "sha256": "7ee1f4d7edf2031818d2fffa1b4657735b755ef7a3988e656ec6ab927548c375"
+  },
+  {
+    "file": "05/gallery_04_02.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_04_02",
+    "title": "vintage_camera • Source 1 · vue 1",
+    "note": "Premier angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "20cf343e728847d659e0df1c07ebb5425ca52a4b19290e3676ae5c2620662f33"
+  },
+  {
+    "file": "05/gallery_04_03.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_04_03",
+    "title": "vintage_camera • Source 2 · vue 25",
+    "note": "Deuxième angle complémentaire pour la mise en correspondance.",
+    "size": "256 × 192",
+    "sha256": "81989eb4c48414a0b66b123070584a7b76b5b2f82ac5b2850e2ea9f2437d5a50"
+  },
+  {
+    "file": "05/gallery_04_04.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_04_04",
+    "title": "vintage_camera • Premier plan",
+    "note": "Zone d’intérêt approximative, sans garantie sur les contours.",
+    "size": "256 × 192",
+    "sha256": "8952bdf995a256ad8b7b3575ca2aecd864160a49f3a4383a04d55ef6d4dcc302"
+  },
+  {
+    "file": "05/gallery_04_05.png",
+    "source": "outputs/dataset_demo/dataset_gallery.html # gallery_04_05",
+    "title": "vintage_camera • Support image",
+    "note": "Le blanc indique les pixels de l’image réelle et le noir les marges invalides.",
+    "size": "256 × 192",
+    "sha256": "bd4f8d3d03f16047086e567b78c5f2b35a1fce0ff9007bc19b3c18d288f4e622"
+  },
+  {
+    "file": "06/motor_frame_039_v2.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_visualizations_v2/motor_frame_039_v2.png",
+    "title": "Moteur • vue 039",
+    "note": "Les différentes représentations de profondeur permettent de comparer le relief de la pièce et les zones invalides.",
+    "size": "3134 × 1568",
+    "sha256": "a784b79d945b85d9577781d630d567b2a36933a717290d1a4e7c4ac21293a43b"
+  },
+  {
+    "file": "06/motor_frame_047_v2.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_visualizations_v2/motor_frame_047_v2.png",
+    "title": "Moteur • vue 047",
+    "note": "Les différentes représentations de profondeur permettent de comparer le relief de la pièce et les zones invalides.",
+    "size": "3134 × 1568",
+    "sha256": "91dbfa1f8d42f9e414b17b535810a370fa6b37d4a485443182ed755fc05d1580"
+  },
+  {
+    "file": "06/multiframe_depth_visual_comparison_v2.png",
+    "source": "archive/asama1_20261203/files/outputs/multiframe_depth_visual_comparison_v2.png",
+    "title": "Comparaison sur plusieurs vues",
+    "note": "Suivre les variations spatiales de profondeur et des écarts lorsque le point de vue change.",
+    "size": "3774 × 3823",
+    "sha256": "f94c71077e82f613089b0750ab00d28b5fa43d5958755a31ab9b0bdddacb26d8"
+  },
+  {
+    "file": "06/zbuffer_depth_comparison.png",
+    "source": "archive/asama1_20261203/files/outputs/zbuffer_depth_comparison.png",
+    "title": "Visibilité par tampon de profondeur",
+    "note": "La comparaison utilise le point projeté le plus proche lorsque plusieurs points occupent le même pixel.",
+    "size": "3979 × 1369",
+    "sha256": "2a3ddf8bd26cead07c8ee391de4180a086247dab25f46e0e3ae69c812d2c8e2f"
+  },
+  {
+    "file": "07/ScreenCapture_2026-11-29-18-51-07.png",
+    "source": "archive/asama1_20261203/files/ScreenCapture_2026-11-29-18-51-07.png",
+    "title": "Superposition 3D • angle 1",
+    "note": "Le nuage issu de la profondeur apparaît en vert et la référence en rouge. Les décalages visibles renseignent sur l’alignement.",
+    "size": "1400 × 900",
+    "sha256": "fa2d97160a7ad1cd8d7b836b8f7098bcd52a8f92cf475224da43344d43f4cfdd"
+  },
+  {
+    "file": "07/ScreenCapture_2026-11-29-18-51-47.png",
+    "source": "archive/asama1_20261203/files/ScreenCapture_2026-11-29-18-51-47.png",
+    "title": "Superposition 3D • angle 2",
+    "note": "Le nuage issu de la profondeur apparaît en vert et la référence en rouge. Les décalages visibles renseignent sur l’alignement.",
+    "size": "1400 × 900",
+    "sha256": "0401dc1192453a07cfd1689a759eb3179b2a9edf5908b2134d5118965d3835c2"
+  },
+  {
+    "file": "07/reconstructed_depth.ply",
+    "source": "archive/asama1_20261203/files/reconstructed_depth.ply",
+    "title": "reconstructed_depth",
+    "note": "Nuage 3D original à ouvrir dans un lecteur PLY. Reconstruction verte issue de la profondeur.",
+    "size": "",
+    "sha256": "5d4d612b52b160cd0cd48d34623eef7828cd1b2ded5175c3eae3b04e4fc3dfc9"
+  },
+  {
+    "file": "07/reference_cloud.ply",
+    "source": "archive/asama1_20261203/files/reference_cloud.ply",
+    "title": "reference_cloud",
+    "note": "Nuage 3D original à ouvrir dans un lecteur PLY. Référence rouge.",
+    "size": "",
+    "sha256": "51a621a4b5525c7f07de9abd886a1890c09f865538f9b1a42fee0412bccdcd92"
+  },
+  {
+    "file": "08/motor_reprojection_frame0.png",
+    "source": "archive/asama1_20261203/files/outputs/motor_reprojection_frame0.png",
+    "title": "Reprojection • vue 0",
+    "note": "Les points rouges projetés sur la photo permettent de contrôler leur position par rapport à la pièce.",
+    "size": "1270 × 1263",
+    "sha256": "1565f435f06fc5a593d1cf509bc09172254729c81df551724883ed3abb7c3186"
+  },
+  {
+    "file": "08/depth_pointcloud_geometry.png",
+    "source": "archive/asama1_20261203/files/outputs/depth_pointcloud_geometry.png",
+    "title": "Géométrie des profondeurs",
+    "note": "Comparer les distributions de profondeur de la carte et du nuage.",
+    "size": "2240 × 800",
+    "sha256": "6fb46433027d6506255a513aaa0c50969c556df7116c67c499adf44800d13314"
+  },
+  {
+    "file": "08/depth_pointcloud_validation.png",
+    "source": "archive/asama1_20261203/files/outputs/depth_pointcloud_validation.png",
+    "title": "Validation croisée",
+    "note": "Les distributions et la vue 3D permettent de vérifier si les deux sources couvrent la même plage de profondeur.",
+    "size": "2861 × 1961",
+    "sha256": "bd56acb410eef9fd5da81a3ae4b1a60ca3600aa26f06ad55f73376466973a1ab"
+  },
+  {
+    "file": "08/depth_alignment_analysis.png",
+    "source": "archive/asama1_20261203/files/outputs/depth_alignment_analysis.png",
+    "title": "Alignement des profondeurs",
+    "note": "Le nuage de points et l’histogramme révèlent la dispersion autour de la relation attendue.",
+    "size": "2779 × 1178",
+    "sha256": "4c62e91d2c7d471762290927c938160c02b991bce0819d80a3e376909680f9ce"
+  },
+  {
+    "file": "08/depth_error_structure.png",
+    "source": "archive/asama1_20261203/files/outputs/depth_error_structure.png",
+    "title": "Structure des erreurs",
+    "note": "Les graphiques et matrices permettent de rechercher des écarts systématiques.",
+    "size": "3764 × 2361",
+    "sha256": "d6d3974f4712d4daed816f303366a28d87c51d66b186f7a9079ff18baddd9536"
+  },
+  {
+    "file": "08/camera_depth_consistency_corrected.png",
+    "source": "archive/asama1_20261203/files/outputs/camera_depth_consistency_corrected.png",
+    "title": "Cohérence caméra–profondeur",
+    "note": "Diagnostic après correction. Les zones de désaccord restent à examiner avant toute conclusion sur la précision.",
+    "size": "3183 × 1961",
+    "sha256": "f9bb51b2e4423b9afa256acd1f3adc1828c15a80ce8de050906dbca0c78c25b8"
+  },
+  {
+    "file": "08/depth_regions_analysis.png",
+    "source": "archive/asama1_20261203/files/outputs/depth_regions_analysis.png",
+    "title": "Analyse par région",
+    "note": "Comparer les écarts selon la position dans l’image pour détecter un biais local.",
+    "size": "2804 × 2360",
+    "sha256": "5a3aa520f976aa78b69eb7bb70fd6d7ccd470836120a7fde578536abd9f28339"
+  },
+  {
+    "file": "08/cross_frame_calibration_v3.png",
+    "source": "archive/asama1_20261203/files/outputs/cross_frame_calibration_v3.png",
+    "title": "Calibrage entre vues",
+    "note": "Les courbes permettent de vérifier si le calibrage se maintient lorsque la vue change.",
+    "size": "3180 × 2165",
+    "sha256": "dc0b22da05bfa8794b1b874725905fcaa241fe6b8d22720ec96270797eb1743b"
+  },
+  {
+    "file": "08/geometry_audit_frame_047.png",
+    "source": "research/uco3d-analysis/results/outputs/geometry_audit/geometry_audit_frame_047.png",
+    "title": "Audit géométrique • vue 047",
+    "note": "Contrôle des correspondances géométriques sur une vue du moteur, à comparer aux deux autres vues auditées.",
+    "size": "2317 × 1477",
+    "sha256": "a2d1cea0bd547ecc6619a8d06c79cbc9cfafecda30972f903c1081dbb8084a09"
+  },
+  {
+    "file": "08/geometry_audit_frame_099.png",
+    "source": "research/uco3d-analysis/results/outputs/geometry_audit/geometry_audit_frame_099.png",
+    "title": "Audit géométrique • vue 099",
+    "note": "Contrôle des correspondances géométriques sur une vue du moteur, à comparer aux deux autres vues auditées.",
+    "size": "2317 × 1477",
+    "sha256": "891d1dbbcbf444b949bfafb1bc82c5858ca084f184b483e4cd5540774578f16a"
+  },
+  {
+    "file": "08/geometry_audit_frame_167.png",
+    "source": "research/uco3d-analysis/results/outputs/geometry_audit/geometry_audit_frame_167.png",
+    "title": "Audit géométrique • vue 167",
+    "note": "Contrôle des correspondances géométriques sur une vue du moteur, à comparer aux deux autres vues auditées.",
+    "size": "2317 × 1477",
+    "sha256": "14800dcfe7c7e6266c8f97f5ca59249ddc4305bd57ebfcd9db7a8f3ab44b6a25"
+  },
+  {
+    "file": "09/christmas_tree_stand__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/christmas_tree_stand/page_1.jpg",
+    "title": "christmas_tree_stand • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "10cfd1e0acf12455cea9ed175ad180fa43429c79daf126187a4e68a1333ac8db"
+  },
+  {
+    "file": "09/dumbbells__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/dumbbells/page_1.jpg",
+    "title": "dumbbells • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "2f4dda0d6463345f17f20210e57952b964440ca9aa034a5d3e804e7b312f008e"
+  },
+  {
+    "file": "09/green_funnels__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/green_funnels/page_1.jpg",
+    "title": "green_funnels • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "3fdfc7ba2c7c3a14cdf72a7d8f880e73d275423149ee7e780554fa07b02c044d"
+  },
+  {
+    "file": "09/large_sprinkler__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/large_sprinkler/page_1.jpg",
+    "title": "large_sprinkler • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "403f207dbce510a3e4b3aeecc88461d635b58d3776f833e0152777229a47a253"
+  },
+  {
+    "file": "09/plastic_micro_cover__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/plastic_micro_cover/page_1.jpg",
+    "title": "plastic_micro_cover • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "118e39dd4ad86d18eb557c8c253019883685185683c43a44d88ac57d2fcd021b"
+  },
+  {
+    "file": "09/round_box__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/round_box/page_1.jpg",
+    "title": "round_box • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "264d7ad10b15e5c337e41fa93da2e4814d24a3e21b4784e0e1c280aad538773e"
+  },
+  {
+    "file": "09/rubiks_cube__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/rubiks_cube/page_1.jpg",
+    "title": "rubiks_cube • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "a16b33557dfef48115d66ac5ec107958fe5af14dfe234325d5fa208f8433e6df"
+  },
+  {
+    "file": "09/steel_grater__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/steel_grater/page_1.jpg",
+    "title": "steel_grater • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "0e67fa26e7c9cc0b8ea96bcc0a4101d7248aedb78caa275af4690a6c39aac662"
+  },
+  {
+    "file": "09/steel_samovar__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/steel_samovar/page_1.jpg",
+    "title": "steel_samovar • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "7bd19927b164969b9050a12afd61849263f599ea90a0314d261cc7be3609c290"
+  },
+  {
+    "file": "09/vintage_camera__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/vintage_camera/page_1.jpg",
+    "title": "vintage_camera • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "cc2d3a3b4190774a3bc827f978dc3192bebe4295628bf8058fca7a9b9f3c85f0"
+  },
+  {
+    "file": "09/white_box__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/white_box/page_1.jpg",
+    "title": "white_box • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "1633326424df4fb5a11cea4555b11865771a8ea1c82031f44fef6a76670587c9"
+  },
+  {
+    "file": "09/yellow_toy_bus__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/yellow_toy_bus/page_1.jpg",
+    "title": "yellow_toy_bus • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "2926ef3c687d52c57681d759441e8a87ec5db86c2a6fdf9755f8d64445e24fee"
+  },
+  {
+    "file": "09/yellow_toy_truck__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_global_release_v1/sheets/yellow_toy_truck/page_1.jpg",
+    "title": "yellow_toy_truck • premier plan",
+    "note": "Première planche multivue de la scène. Observer la stabilité du premier plan au fil des angles.",
+    "size": "1000 × 925",
+    "sha256": "1bb04268509b0961b9a00b98699f4ef0fcc8eea50005d8e57235c5733eb3886e"
+  },
+  {
+    "file": "09/black_dewar__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/black_dewar/page_1.jpg",
+    "title": "black_dewar • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "dbd9533abc8df3bef425cb98e5a1c2bc612880012fec94b4c4e4ff0108418476"
+  },
+  {
+    "file": "09/colanders__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/colanders/page_1.jpg",
+    "title": "colanders • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "5ab5e158c1ddc0cc54e94e1a7d1a5ae91ef7b73eaffce22aadb4b4270d577d72"
+  },
+  {
+    "file": "09/crane_toy__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/crane_toy/page_1.jpg",
+    "title": "crane_toy • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "de520ea280f91e58916b28463955ff441de595816e02dd198af3fd6e7bf17a27"
+  },
+  {
+    "file": "09/orange_mini_vacuum__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/orange_mini_vacuum/page_1.jpg",
+    "title": "orange_mini_vacuum • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "f6b59c4344eb8c3f3d26f2eaa04596ca10ed75859694e3fdb3047ae616686894"
+  },
+  {
+    "file": "09/red_telescope__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/red_telescope/page_1.jpg",
+    "title": "red_telescope • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "39b23539eeb5d745191e90125475c5970e62a836592061cb3804c5f0e1de5fbb"
+  },
+  {
+    "file": "09/yellow_bike_wheel__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/yellow_bike_wheel/page_1.jpg",
+    "title": "yellow_bike_wheel • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "6ab49267fea022b5b86520dce6825edbac5071b1042ebb9a2d143b7133b3620f"
+  },
+  {
+    "file": "09/yellow_coffee_mill__page_1.jpg",
+    "source": "outputs/skoltech3d_preflight_v1/foreground_roi_fallback_v1/sheets/yellow_coffee_mill/page_1.jpg",
+    "title": "yellow_coffee_mill • région de repli",
+    "note": "Première planche multivue de la scène. La zone de repli délimite une région approximative.",
+    "size": "1000 × 925",
+    "sha256": "20f86bc1b88f77a7394beb67e049dbe400ac253326c83b05662b562c78d0a526"
+  },
+  {
+    "file": "10/coverage_vs_mae_scatter.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/coverage_vs_mae_scatter.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Chaque point associe couverture et erreur absolue moyenne pour une vue.",
+    "size": "1440 × 960",
+    "sha256": "e45a398060b340dafc9dd684a8845db18b3778729469b2a7614be4b296e2c860"
+  },
+  {
+    "file": "10/object_correlation_200frames.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/object_correlation_200frames.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Corrélation entre les profondeurs comparées sur l’objet.",
+    "size": "2250 × 750",
+    "sha256": "ba6411c2c1696c360e31b1ce214733c95c2d26d170f557ceb8f31827c919cb2d"
+  },
+  {
+    "file": "10/object_coverage_200frames.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/object_coverage_200frames.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Part de l’objet couverte par les observations comparées.",
+    "size": "2250 × 750",
+    "sha256": "a10fadd80267759a5cebdf76595d421da10fffde8475412691197278060638a2"
+  },
+  {
+    "file": "10/object_mae_200frames.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/object_mae_200frames.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Erreur absolue moyenne par vue sur l’objet.",
+    "size": "2250 × 750",
+    "sha256": "e6c4d1ebaa79a36ce5353856bf96a1d29263c4b575cd83bb659704ca46b4e2e6"
+  },
+  {
+    "file": "10/object_median_ae_200frames.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/object_median_ae_200frames.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Erreur absolue médiane, moins sensible aux écarts extrêmes.",
+    "size": "2250 × 750",
+    "sha256": "5b6fea1efd8324cb88bfa723ae113eef0b49f84747ae70086e2f5e43a24a960d"
+  },
+  {
+    "file": "10/object_rmse_200frames.png",
+    "source": "research/uco3d-analysis/results/outputs/depth_diagnostics_200frames_v2/object_rmse_200frames.png",
+    "title": "Moteur • série de 200 vues",
+    "note": "Erreur quadratique moyenne sous racine, sensible aux écarts importants.",
+    "size": "2250 × 750",
+    "sha256": "e590c62172ee06a6ddf2a1a284a7d5374bd47f78f0ed954ab748aac169156911"
+  }
+]

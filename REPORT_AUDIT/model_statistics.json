@@ -1,0 +1,334 @@
+{
+  "method": "CPU model instantiation, no forward or optimization",
+  "torch": "2.14.1+cu130",
+  "trainable_parameters": 40241,
+  "modules": {
+    "cnn": 33056,
+    "cost_volume": 0,
+    "regularizer": 7185,
+    "decoder": 0,
+    "uncertainty_estimator": 0
+  },
+  "parameters": [
+    {
+      "name": "cnn.half_stage.0.0.weight",
+      "shape": [
+        16,
+        3,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 432
+    },
+    {
+      "name": "cnn.half_stage.0.1.weight",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "cnn.half_stage.0.1.bias",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "cnn.half_stage.1.0.weight",
+      "shape": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 2304
+    },
+    {
+      "name": "cnn.half_stage.1.1.weight",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "cnn.half_stage.1.1.bias",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "cnn.quarter_stage.0.0.weight",
+      "shape": [
+        24,
+        16,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 3456
+    },
+    {
+      "name": "cnn.quarter_stage.0.1.weight",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.quarter_stage.0.1.bias",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.quarter_stage.1.0.weight",
+      "shape": [
+        24,
+        24,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 5184
+    },
+    {
+      "name": "cnn.quarter_stage.1.1.weight",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.quarter_stage.1.1.bias",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.eighth_stage.0.0.weight",
+      "shape": [
+        32,
+        24,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 6912
+    },
+    {
+      "name": "cnn.eighth_stage.0.1.weight",
+      "shape": [
+        32
+      ],
+      "trainable": true,
+      "numel": 32
+    },
+    {
+      "name": "cnn.eighth_stage.0.1.bias",
+      "shape": [
+        32
+      ],
+      "trainable": true,
+      "numel": 32
+    },
+    {
+      "name": "cnn.eighth_stage.1.0.weight",
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 9216
+    },
+    {
+      "name": "cnn.eighth_stage.1.1.weight",
+      "shape": [
+        32
+      ],
+      "trainable": true,
+      "numel": 32
+    },
+    {
+      "name": "cnn.eighth_stage.1.1.bias",
+      "shape": [
+        32
+      ],
+      "trainable": true,
+      "numel": 32
+    },
+    {
+      "name": "cnn.fusion.0.0.weight",
+      "shape": [
+        24,
+        72,
+        1,
+        1
+      ],
+      "trainable": true,
+      "numel": 1728
+    },
+    {
+      "name": "cnn.fusion.0.1.weight",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.fusion.0.1.bias",
+      "shape": [
+        24
+      ],
+      "trainable": true,
+      "numel": 24
+    },
+    {
+      "name": "cnn.fusion.1.0.weight",
+      "shape": [
+        16,
+        24,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 3456
+    },
+    {
+      "name": "cnn.fusion.1.1.weight",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "cnn.fusion.1.1.bias",
+      "shape": [
+        16
+      ],
+      "trainable": true,
+      "numel": 16
+    },
+    {
+      "name": "regularizer.stem.conv.weight",
+      "shape": [
+        8,
+        17,
+        3,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 3672
+    },
+    {
+      "name": "regularizer.stem.norm.weight",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.stem.norm.bias",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.context1.conv.weight",
+      "shape": [
+        8,
+        8,
+        3,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 1728
+    },
+    {
+      "name": "regularizer.context1.norm.weight",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.context1.norm.bias",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.context2.conv.weight",
+      "shape": [
+        8,
+        8,
+        3,
+        3,
+        3
+      ],
+      "trainable": true,
+      "numel": 1728
+    },
+    {
+      "name": "regularizer.context2.norm.weight",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.context2.norm.bias",
+      "shape": [
+        8
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.head.weight",
+      "shape": [
+        1,
+        8,
+        1,
+        1,
+        1
+      ],
+      "trainable": true,
+      "numel": 8
+    },
+    {
+      "name": "regularizer.head.bias",
+      "shape": [
+        1
+      ],
+      "trainable": true,
+      "numel": 1
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/overfit_v1/20261203T134248_442971Z/report.json",
+    "source_hashes_checked": 19,
+    "source_hash_mismatches": []
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/report.json",
+    "source_hashes_checked": 18,
+    "source_hash_mismatches": []
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_000/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 4,
+    "validation_absrel_recomputed": 0.19326787172101945,
+    "uniform_absrel_recomputed": 0.1767752420663656,
+    "target_pixels_recomputed": 4608,
+    "prediction_target_pixels_recomputed": 4608,
+    "window_rows": 0,
+    "microbatches": 0,
+    "updates": 0,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_001/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 4,
+    "validation_absrel_recomputed": 0.14141430177527498,
+    "uniform_absrel_recomputed": 0.1767752420663656,
+    "target_pixels_recomputed": 4608,
+    "prediction_target_pixels_recomputed": 4608,
+    "window_rows": 2,
+    "microbatches": 4,
+    "updates": 2,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_002/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 4,
+    "validation_absrel_recomputed": 0.11713856095059622,
+    "uniform_absrel_recomputed": 0.1767752420663656,
+    "target_pixels_recomputed": 4608,
+    "prediction_target_pixels_recomputed": 4608,
+    "window_rows": 2,
+    "microbatches": 4,
+    "updates": 2,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/report.json",
+    "source_hashes_checked": 18,
+    "source_hash_mismatches": []
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_000/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 449,
+    "validation_absrel_recomputed": 0.12975808676006062,
+    "uniform_absrel_recomputed": 0.12780550985702024,
+    "target_pixels_recomputed": 5834872,
+    "prediction_target_pixels_recomputed": 5767264,
+    "window_rows": 0,
+    "microbatches": 0,
+    "updates": 0,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_001/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 449,
+    "validation_absrel_recomputed": 0.07350053734986019,
+    "uniform_absrel_recomputed": 0.12780550985702024,
+    "target_pixels_recomputed": 5834872,
+    "prediction_target_pixels_recomputed": 5767264,
+    "window_rows": 1686,
+    "microbatches": 3372,
+    "updates": 1686,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_002/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 449,
+    "validation_absrel_recomputed": 0.06650100451424931,
+    "uniform_absrel_recomputed": 0.12780550985702024,
+    "target_pixels_recomputed": 5834872,
+    "prediction_target_pixels_recomputed": 5767264,
+    "window_rows": 1686,
+    "microbatches": 3372,
+    "updates": 1686,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_003/summary.json",
+    "history_summary_exact_match": true,
+    "validation_rows": 449,
+    "validation_absrel_recomputed": 0.06585480201714695,
+    "uniform_absrel_recomputed": 0.12780550985702024,
+    "target_pixels_recomputed": 5834872,
+    "prediction_target_pixels_recomputed": 5767264,
+    "window_rows": 1686,
+    "microbatches": 3372,
+    "updates": 1686,
+    "checkpoint_sha256_matches": true
+  },
+  {
+    "evidence": "outputs/mechanical_mvs_core_v1/trainer_smoke/20261203T133429_957611Z/report.json",
+    "source_hashes_checked": 6,
+    "source_hash_mismatches": []
+  }
+]

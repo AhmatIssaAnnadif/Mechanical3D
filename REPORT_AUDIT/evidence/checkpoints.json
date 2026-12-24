@@ -1,0 +1,79 @@
+[
+  {
+    "path": "outputs/mechanical_mvs_core_v1/overfit_v1/20261203T134248_442971Z/initial.pt",
+    "bytes": 184629,
+    "sha256": "6720a623319a8b45e76866e68111a3a94ff686dd7d11ac1e7955912d62781fab",
+    "zip_members": 43,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/overfit_v1/20261203T134248_442971Z/latest.pt",
+    "bytes": 535051,
+    "sha256": "dc2ce0dd05a42085fbb9776a1d67fe682fd8463676cc9fb87468a85de6ac77c9",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_000/checkpoint.pt",
+    "bytes": 183990,
+    "sha256": "e668b48125de65e3d94de9ca368e60ce498f4e09a4d5f0d07eb3d2546a5d744b",
+    "zip_members": 43,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_001/checkpoint.pt",
+    "bytes": 534875,
+    "sha256": "91443bd2e9b93d5d3c4afb9b606f573bb80949e13eea7950a83ffa37de2c86ee",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_synthetic_v1/20261203T171227_389332Z/epoch_002/checkpoint.pt",
+    "bytes": 534875,
+    "sha256": "92f8da86b3a1d9b2d2097ef6cce005f53cc88d3b8f045f2ee4f02b6d7ed3abd2",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_000/checkpoint.pt",
+    "bytes": 184502,
+    "sha256": "1624ffb3f5e2babce17ef2216cda0c33f8f5a76c935bd302cb86811cafd6d2d6",
+    "zip_members": 43,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_001/checkpoint.pt",
+    "bytes": 535451,
+    "sha256": "bc9610535a50d6caf6673ac96946286ab32c7abfc08175e509b3bad6732da811",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_002/checkpoint.pt",
+    "bytes": 535451,
+    "sha256": "7951598b004615ac23048a6e13422b9ae4e70c88913b1add0ce5fec4c14e8b5b",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/train_v1/20261203T171643_588694Z/epoch_003/checkpoint.pt",
+    "bytes": 535451,
+    "sha256": "5654fbaba939c17a1cd98a76d0f6cbd85a5a1339f9c152a40d94ed905f1b861c",
+    "zip_members": 148,
+    "declared_hash_matches": true
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/trainer_smoke/20261203T133429_957611Z/step_0001.pt",
+    "bytes": 533703,
+    "sha256": "099f6c2f977751ab439ffb2280b9a3be7cf663d6be9bf88e5a2b49f2c2dcabcc",
+    "zip_members": 148,
+    "declared_hash_matches": null
+  },
+  {
+    "path": "outputs/mechanical_mvs_core_v1/trainer_smoke/20261203T133429_957611Z/step_0002_smoke.pt",
+    "bytes": 534591,
+    "sha256": "0ede7fa4154719772711b01530f653de3b446cd873f52b50c96a2e017085fd94",
+    "zip_members": 148,
+    "declared_hash_matches": null
+  }
+]

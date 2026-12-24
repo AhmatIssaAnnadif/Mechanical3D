@@ -1,0 +1,9 @@
+{
+  "manifest_counts_and_files_verified": true,
+  "figure_files": 35,
+  "figure_originals": 34,
+  "duplicate_figure_copies_excluded_from_zip": 3,
+  "training_metrics_rows": 16,
+  "experiment_catalog_rows": 55,
+  "checkpoints_and_logs_reconciled": true
+}
